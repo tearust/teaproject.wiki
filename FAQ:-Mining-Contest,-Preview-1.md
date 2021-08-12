@@ -1,0 +1,54 @@
+This an FAQ for the TEA Project's mining contest. You can find the latest rules on our [Telegram](https://t.me/teaprojectorg).
+
+#### How are the assets evaluated?
+
+Your total T currency + your total USD currency + your future one week income (based on mining productivity) - your debt.
+This calculation is converted to USD at the current exchange rate and posted to the leader board. The winners will be those with the highest value of assets in their wallet at the end of the epoch.
+
+#### How many winners will be chosen per epoch?
+
+The winning contestants will be everyone who has earned more in assets beyond a certain cutoff point. The cutoff point will be selected in such a way that there will be multiple winners but not everybody who enters the contest will win.
+
+#### How do you distribute the award?
+
+At the end of each epoch, the winners will be sent a proportion of the USDT award amount in proportion to the overall asset value of all the winners: individual's total asset value / total overall asset value of all winners.
+
+#### Each contest lasts for one epoch - how long is an epoch?
+
+Approximately 2 weeks. If there are any major problems/bugs, we may adjust the end time.
+
+#### Is every epoch the same length?
+
+Every epoch will be adjusted in length to optimize the business model for miners.
+
+#### Why do you need my ERC20 address?
+
+The contest awards are distributed in USDT to your ERC20 address.
+
+#### Do I need to use my email address for verification?
+
+Yes an email is a required field on the signup form. This is how you'll be notified if you're among the winners.
+
+#### After an epoch, let's say my share of the award is calculated to be less than 1 USDT, do I still get the award?
+
+Yes you will still get it even if it's less than 1 USDT. That said, the miners who've accumulated assets past the cutoff point will share in that round's award and it's highly unlikely to ever be that small.
+
+#### Is there any front runners? how can we start at the same time to be fair?
+
+There will be no front running - every contestant gets alloted the same number of seeds and all contestants can begin mining & staking as soon as the epoch starts.
+
+#### What is the address for the hosted TEA browser wallet?
+
+You can access the hosted wallet and see the assets in your account by going to https://wallet.teaproject.org . You can also host the wallet locally [using these instructions](https://github.com/tearust/tea-docs/blob/main/FAQ/Running_the_Wallet.md).
+
+#### Are the mining machines real?
+
+No they are simulated. You don't need an actual mining machine to participate in the contest.
+
+#### Are the TEA and USD in the contest real tokens?
+
+No, they are part of the simulation. The USDT rewards at the end of the contest are real though.
+
+#### My bot army is going to pwn this contest!
+
+We reserve the right to blacklist contestants that try to cheat using multiple accounts, etc. Please keep in mind that you're being rewarded for testing our mining setup and we ask that you strategize using a single miner account so we can get useful data.
