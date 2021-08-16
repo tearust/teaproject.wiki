@@ -2,7 +2,7 @@ This an FAQ for the TEA Project's mining contest. You can find the latest rules 
 
 #### How are the assets evaluated?
 
-Your total T currency + your total USD currency + your future one week income (based on mining productivity) - your debt.
+Your total T currency + your total COFFEE valued in USD + your future one week income (based on mining productivity) - your debt.
 This calculation is converted to USD at the current exchange rate and posted to the leader board. The winners will be those with the highest value of assets in their wallet at the end of the epoch.
 
 #### How many winners will be chosen per epoch?
@@ -35,20 +35,27 @@ Yes you will still get it even if it's less than 1 USDT. That said, the miners w
 
 #### Is there any front runners? how can we start at the same time to be fair?
 
-There will be no front running - every contestant gets alloted the same number of seeds and all contestants can begin mining & staking as soon as the epoch starts.
+There will be no front running - every contestant gets allotted the same number of seeds and all contestants can begin mining & staking as soon as the epoch starts.
 
 #### What is the address for the hosted TEA browser wallet?
 
 You can access the hosted wallet and see the assets in your account by going to https://wallet.teaproject.org . You can also host the wallet locally [using these instructions](https://github.com/tearust/tea-docs/blob/main/FAQ/Running_the_Wallet.md).
 
+#### My bot army is going to pwn this contest!
+
+We reserve the right to blacklist contestants that try to cheat using multiple accounts, etc. Please keep in mind that you're being rewarded for testing our mining setup and we ask that you strategize using a single miner account so we can get useful data.
+
+#### Are the TEA and COFFEE in the contest real tokens?
+
+No, they are part of the simulation. COFFEE is a fictitious alternative to TEA that you may exchange your tokens into and designed to gauge how well an alternative interest-earning asset would compare to your mining profits. Even those these two coins are fictitious for the purposes of our mining contest, the USDT rewards at the end of the contest are real though.
+
 #### Are the mining machines real?
 
 No they are simulated. You don't need an actual mining machine to participate in the contest.
 
-#### Are the TEA and USD in the contest real tokens?
+The TEA Project requires mining machines to have TPM chips on-board and run a specially  designed NixOS. At this early stage, you cannot use your existing PC for mining even though your PC already has a TPM chip on the motherboard. Initially, AWS Nitro will be the first approved mining machine. The next available will be IoT mining machines such as a customized Raspberry Pi.
 
-No, they are part of the simulation. The USDT rewards at the end of the contest are real though.
+Setting up AWS Nitro is not only complicated but also expensive. We designed a simulator in our mining contest so that contestants don't need to setup and pay for their mining machines. They only need to click "plant".
 
-#### My bot army is going to pwn this contest!
+In real mining, the wallet is the same but the difference happens right before you click "Plant". There is a terminal in the UI showing the commands that need to be run on your AWS Nitro machine . Of course, you will need to customize your AWS machine setup before you can run the given commands. That will not be the focus of this first stage mining contest and the core setup steps will be explained in detail before we open public mining.
 
-We reserve the right to blacklist contestants that try to cheat using multiple accounts, etc. Please keep in mind that you're being rewarded for testing our mining setup and we ask that you strategize using a single miner account so we can get useful data.
