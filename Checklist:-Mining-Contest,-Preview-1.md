@@ -57,3 +57,6 @@ You can either select one of your non-staked and defrosted CML for staking, or l
 
 ![](https://github.com/tearust/tea-docs/blob/main/res/Try_the_demo/demo-staking.png?raw=true)
 
+### Mining Tutorial Video
+
+`<iframe width="560" height="315" src="https://www.youtube.com/embed/Gppp9c2UnR4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`
