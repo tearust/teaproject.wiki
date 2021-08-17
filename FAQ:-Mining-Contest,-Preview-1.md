@@ -47,13 +47,13 @@ We reserve the right to blacklist contestants that try to cheat using multiple a
 
 #### Are the TEA and COFFEE in the contest real tokens?
 
-No, they are part of the simulation. COFFEE is a fictitious alternative to TEA that you may exchange your tokens into and designed to gauge how well an alternative interest-earning asset would compare to your mining profits. Even those these two coins are fictitious for the purposes of our mining contest, the USDT rewards at the end of the contest are real though.
+No, they are part of the simulation. COFFEE is a fictitious alternative to TEA that you may exchange your tokens into and designed to gauge how well an alternative interest-earning asset would compare to your mining profits. Even though these two coins are fictitious for the purposes of our mining contest, the USDT rewards at the end of the contest are real though.
 
 #### Are the mining machines real?
 
 No they are simulated. You don't need an actual mining machine to participate in the contest.
 
-The TEA Project requires mining machines to have TPM chips on-board and run a specially  designed NixOS. At this early stage, you cannot use your existing PC for mining even though your PC already has a TPM chip on the motherboard. Initially, AWS Nitro will be the first approved mining machine. The next available will be IoT mining machines such as a customized Raspberry Pi.
+The TEA Project requires mining machines to have TPM chips on-board and run a specially designed NixOS. At this early stage, you cannot use your existing PC for mining even though your PC already has a TPM chip on the motherboard. Initially, AWS Nitro will be the first approved mining machine. The next available will be IoT mining machines such as a customized Raspberry Pi.
 
 Setting up AWS Nitro is not only complicated but also expensive. We designed a simulator in our mining contest so that contestants don't need to setup and pay for their mining machines. They only need to click "plant".
 
