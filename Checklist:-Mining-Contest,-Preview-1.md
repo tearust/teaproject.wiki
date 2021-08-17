@@ -59,4 +59,4 @@ You can either select one of your non-staked and defrosted CML for staking, or l
 
 ### Mining Tutorial Video
 
-`<iframe width="560" height="315" src="https://www.youtube.com/embed/Gppp9c2UnR4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`
+[![youtube mining tutorial video](https://user-images.githubusercontent.com/86096370/129814018-aa5ea379-4fdc-43dc-8e1d-9954756b6350.png)](https://www.youtube.com/watch?v=Gppp9c2UnR4)
