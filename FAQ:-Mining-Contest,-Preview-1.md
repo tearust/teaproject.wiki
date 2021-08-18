@@ -31,7 +31,7 @@ Yes an email is a required field on the signup form. This is how you'll be notif
 
 #### After an epoch, let's say my share of the award is calculated to be less than 1 USDT, do I still get the award?
 
-Yes you will still get it even if it's less than 1 USDT. That said, the miners who've accumulated assets past the cutoff point will share in that round's award and it's highly unlikely to ever be that small.
+Your award amount is net of the gas fee to send you your reward. If gwei is low enough, you will still get something it even if your due reward is less than 1 USDT. That said, the miners who've accumulated assets past the cutoff point will share in that round's award and it's highly unlikely to ever be that small.
 
 #### Is there any front runners? how can we start at the same time to be fair?
 
@@ -47,7 +47,7 @@ We reserve the right to blacklist contestants that try to cheat using multiple a
 
 #### Are the TEA and COFFEE in the contest real tokens?
 
-No, they are part of the simulation. COFFEE is a fictitious alternative to TEA that you may exchange your tokens into and designed to gauge how well an alternative interest-earning asset would compare to your mining profits. Even though these two coins are fictitious for the purposes of our mining contest, the USDT rewards at the end of the contest are real though.
+No, they are part of the simulation. COFFEE is a fictitious alternative to TEA that you may exchange your tokens into and designed to gauge how well an alternative interest-earning asset would compare to your mining profits. **Note** that the COFFEE interest rate can fluctuate throughout the competition. Even though these two coins are fictitious for the purposes of our mining contest, the USDT rewards at the end of the contest are real though.
 
 #### Are the mining machines real?
 
