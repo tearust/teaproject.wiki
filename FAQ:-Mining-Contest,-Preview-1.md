@@ -13,6 +13,8 @@ The winning contestants will be everyone who has earned more in assets beyond a 
 
 At the end of each epoch, the winners will be sent a proportion of the USDT award amount in proportion to the overall asset value of all the winners: individual's total asset value / total overall asset value of all winners.
 
+When we distribute USDT to the winners, winners are responsible for gas fee; if winning USDT amount is smaller than the gas fee, no USDT will be distributed.
+
 #### Each contest lasts for one epoch - how long is an epoch?
 
 Approximately 2 weeks. If there are any major problems/bugs, we may adjust the end time.
