@@ -4,7 +4,8 @@ The first step to entering the mining contest is to sign up for Camellia (CML) s
 
 | Epoch  | Signup Form |
 | ------------- | ------------- |
-| Private Epoch 2.0  | [Form](https://docs.google.com/forms/d/e/1FAIpQLSdNyJVmRjyYImTtTJ3AEzk8y6s3ZfCnoxMEzfbyYi_vVdIIzg/viewform)  |
+| Epoch 2.1  | _Completed_  |
+| Epoch 3.0  | [Form](https://docs.google.com/forms/d/e/1FAIpQLScJMFo3CuvCg1TQpDOaV6-2JsJ4tFAcX8iiio6VCt-ZI8779g/viewform)  |
 
 Coupons are accessible from the TEA browser wallet: https://wallet.teaproject.org
 
