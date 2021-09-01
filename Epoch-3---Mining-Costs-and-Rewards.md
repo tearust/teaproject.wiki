@@ -1,0 +1,1 @@
+## Mining costs and increased opportunities for rewards in epoch 3
