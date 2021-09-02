@@ -15,7 +15,7 @@ Epoch 3 brings with it many changes involving CML distribution, COFFEE interest 
 - [CML Coupons in epoch 3](https://github.com/tearust/teaproject/wiki/Epoch-3---CML-Coupons)
 - [Mining costs in epoch 3](https://github.com/tearust/teaproject/wiki/Epoch-3-Mining)
 - [COFFEE in epoch 3](https://github.com/tearust/teaproject/wiki/Epoch-3-COFFEE)
-- [TApps and bonding curves in epoch 3](https://github.com/tearust/teaproject/wiki/Epoch-3---Adding-TApps---Bonding-Curves-to-the-Platform)
+- [TApps and bonding curves in epoch 3](https://github.com/tearust/teaproject/wiki/Epoch-3-TApps-and-Bonding-Curves)
 
 ## TEA Project Social Media Links
 
