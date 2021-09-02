@@ -20,3 +20,17 @@ _Why do we need a max hosts limit?_
 
 2. **For cost**. Another consideration is the cost of hosting. The more hosts a TApp has, the more the TApp will need to pay for its hosting fee. So if there’s a popular and profitable TApp in the list, you’ll need to rush to host it before it reaches the max hosts number.
 
+# Host and Unhost TApp
+You can use the action button to host or unhost a TApp.
+
+Clicking on the icon will show you a listing of your CML mining machines.
+
+<img width="1013" alt="Screen Shot 2021-09-01 at 6 29 32 PM" src="https://user-images.githubusercontent.com/86096370/131767121-2e1a9de1-8827-4603-8f93-4910a81ff1d0.png">
+
+Available actions are in green, unavailable actions are greyed out.
+
+_Is there any cost to hosting or unhosting a TApp?_
+Currently there is no cost to hosting or electing to unhost a TApp you've previously hosted.
+
+_How many TApps can I host with my CML mining machine?_
+As long as your CML mining machine meets the performance requirements, you can host as many TApps as you wish on any mining machine.
