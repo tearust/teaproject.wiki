@@ -1,5 +1,13 @@
 # Mining in Epoch 3
 
+# Host Performance Requirement
+
+Your CML has to have enough remaining performance to cover the cost of the TApp’s Host performance requirement. Because your CML has limited performance, the TApps it can possibly host is also limited. With this limitation, you need to choose which TApps will make the most out of your CML’s performance.
+
+_The performance requirement for this TAPP says it's 15,000. Can I use a C seed CML mining machine to host this TApp?_
+
+Since C seeds usually top out around 10,000 performance, you probably can't use a C-seeded machine to host this kind of higher-performance TApp. You will likely need a B-seed or higher machine.
+
 # Current and Max hosts
 
 **Current / Max hosts** - the **Current** number refers to the current number of miners that are hosting a particular TApp. The **Max** number refers to the maximum number of miners that can host a TApp. If a TApp is at its maximum number of hosting slots, miners will not be allowed to host the TApp.
