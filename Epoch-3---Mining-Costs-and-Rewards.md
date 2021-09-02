@@ -1,1 +1,15 @@
-## Mining costs and increased opportunities for rewards in epoch 3
+# Mining costs and increased opportunities for rewards in epoch 3
+
+
+# Current and Max hosts
+
+**Current / Max hosts** - the **Current** number refers to the current number of miners that are hosting a particular TApp. The **Max** number refers to the maximum number of miners that can host a TApp. If a TApp is at its maximum number of hosting slots, miners will not be allowed to host the TApp.
+
+If the number is currently 0, that means no one is currently hosting the TApp. This is a good opportunity to host as you will initially be earning all of the mining rewards when people use the TApp.
+
+_Why do we need a max hosts limit?_
+
+1. **For performance**. For most TApps, as long as the hosting CML reaches a minimum threshold, the application performance will be good enough. More hosting CMLs for the TApp won’t increase performance past a point and sometimes might even cause the performance to degrade. So every TApp has to have an upper limit called Max hosts.
+
+2. **For cost**. Another consideration is the cost of hosting. The more hosts a TApp has, the more the TApp will need to pay for its hosting fee. So if there’s a popular and profitable TApp in the list, you’ll need to rush to host it before it reaches the max hosts number.
+
