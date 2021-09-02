@@ -1,5 +1,4 @@
-# Mining costs and increased opportunities for rewards in epoch 3
-
+# Mining in Epoch 3
 
 # Current and Max hosts
 
