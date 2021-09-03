@@ -1,3 +1,13 @@
+In epoch 3, there are two new ways to make TEA income besides mining and staking:
+1. You can be an investor of a TApp by buying into its bonding curve and investing in the project.
+2. You can host a TApp using your mining CML to earn a hosting fee. Just like Amazon charges you a cloud hosting fee, you're paid this fee when your machine works as a miner providing the cloud infrastructure.
+
+For epoch 3, each TApp will represent a particular YouTube video. A non-playing character account will check which YouTube video had the most views for each day and execute a consume action on the winning video's bonding curve commensurate with the increase in views. This action increases the price and supply of the token. In other words, the tokens you buy for any particular YouTube video's TApp will likely increase the more popular the video becomes. 
+
+When a consumer pays to use this YTB TApp, the funds will be distributed based on the bonding curve's predefined logic. This also holds true for the expenses, such as paying for hosting fees.
+
+The bonding curve is constantly changing. Every consumption and expense event will make the price change a little.
+
 # TApps List
 
 The [TApps list in your browser wallet](https://wallet.teaproject.org/#/tapps_list) shows all of the TApps on the platform. You will see the **TApp Name** and the **Ticker** symbol for the TApp. The other columns include:
