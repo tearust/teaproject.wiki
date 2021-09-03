@@ -10,7 +10,7 @@ The bonding curve is constantly changing. Every consumption and expense event wi
 
 # TApps List
 
-The [TApps list in your browser wallet](https://wallet.teaproject.org/#/tapps_list) shows all of the TApps on the platform. You will see the **TApp Name** and the **Ticker** symbol for the TApp. The other columns include:
+The [TApps list in your browser wallet](https://wallet.teaproject.org/#/tapps_list) shows all of the TApps on the platform. You will see the **TApp Name** and the **Ticker** symbol for the TApp. There are four other columns showing the price and supply of any particular token:
 
 <img width="1170" alt="Screen Shot 2021-08-31 at 5 03 45 PM" src="https://user-images.githubusercontent.com/86096370/131926213-62236847-6304-48d9-9a3a-2dc659f241df.png">
 
