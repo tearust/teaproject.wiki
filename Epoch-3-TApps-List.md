@@ -14,7 +14,7 @@ Many actions can influence the supply of a TApp's token supply:
 - Anyone directly **buying** tokens on the bonding curve increases the token supply.
 - Anyone **selling** their tokens to the bonding curve causes that amount of tokens to be removed from the supply. The money comes directly from the reserve that funds the bonding curve.
 
-# Buy price (TEA)
+# Buy price
 > Price at which you can buy the token from the bonding curve.
 
 _How is the price related to the token supply?_
@@ -28,7 +28,7 @@ where **y** is the price and **x** is the supply. The constant **a** is 1 for th
 
 is used to calculate the TEA amount for the funding pool and the reserve pool.
 
-# Sell price (TEA)
+# Sell price
 > Price at which you can sell the token into the bonding curve.
 
 _The bonding curve doesn't need another party to buy when I want to sell my token. What exact mechanism is sending me TEA when I sell the TApp token?_
