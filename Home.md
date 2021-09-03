@@ -12,10 +12,10 @@ The TEA Project is now taking sign ups for our mining competition. Participants 
 ## Epoch 3 
 Epoch 3 brings with it many changes involving CML distribution, COFFEE interest rates, mining opportunities (and costs), and the introduction of TApps.
 
-- [CML Coupons in epoch 3](https://github.com/tearust/teaproject/wiki/Epoch-3---CML-Coupons)
-- [Mining costs in epoch 3](https://github.com/tearust/teaproject/wiki/Epoch-3-Mining)
+- [CML in epoch 3](https://github.com/tearust/teaproject/wiki/Epoch-3---CML-Coupons)
+- [Mining in epoch 3](https://github.com/tearust/teaproject/wiki/Epoch-3-Mining)
 - [COFFEE in epoch 3](https://github.com/tearust/teaproject/wiki/Epoch-3-COFFEE)
-- [TApps list in epoch 3](https://github.com/tearust/teaproject/wiki/Epoch-3-TApps-List)
+- [TApps in epoch 3](https://github.com/tearust/teaproject/wiki/Epoch-3-TApps-List)
 
 ## TEA Project Social Media Links
 
