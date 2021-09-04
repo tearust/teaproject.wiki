@@ -1,5 +1,5 @@
 
-# Genesis TEA Loan
+# Genesis TEA Loans
 The Genesis TEA Loan has a variable interest rate given by the AMM curve.
 
 In epoch 3.0, you can still use your frozen CML seeds as collateral for a Genesis Loan. The interest rate for our first mining contest in epoch 2 was 0.1 % flat. Now, the rate will change based on the remaining TEA in the liquidation pool of the Genesis Loan. This is calculated using the AMM curve. That means that the less TEA there is remaining in the liquidation pool, the higher the interest rate. This will be a flexible compound interest rate that is recalculated every 100 blocks. So no matter what the rate was when you took out the loan, the current interest rate you pay is whatever the rate is for the most recent 100-block recalculation.
