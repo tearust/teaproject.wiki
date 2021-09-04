@@ -1,5 +1,17 @@
 # Mining in Epoch 3
 
+# Mining machines are no longer free
+
+Contestants will need to use COFFEE to buy a mining machine.
+
+You will now not only need to pay the 1000 TEA stake (or 1 staked CML) to start mining, epoch 3 will also require paying COFFEE to buy a mining machine. Going forward, this is what’s needed to start a mining machine during epoch 3:
+
+- A defrosted CML seed to plant into the mining machine.
+- 1000 TEA for the initial staking slot.
+- An amount in COFFEE to pay for the mining machine itself.
+
+The mining machine price in COFFEE depends on the type of CML seed that’s being planted. We currently require any type A CML to pay 2000 COFFEE, any type B CML to pay 1000 COFFEE, and any type C CML to pay 500 COFFEE. The mining machine is not reusable. If you unplant a CML from a mining machine, that mining machine is also gone.
+
 # Host Performance Requirement
 
 Your CML has to have enough remaining performance to cover the cost of the TApp’s **host performance** requirement. Because your CML has limited performance, the TApps it can possibly host is also limited. With this limitation, you need to choose which TApps will make the most out of your CML’s performance.
