@@ -64,3 +64,7 @@ So it's hard to tell how much you'll earn as a miner on the TEA network. The amo
 During the contest, hosting a TApp is rewarded as a static number although this is just a simplification for testing purposes. During the epoch 3 competition, a mining machine hosting a TApp with a minimum performance requirement of **1000** will earn .1 TEA every 100 blocks. Note that the contest lasts for ~14 days, so  14 days * 24 hours * 60 minutes * 10 blocks every minute = the total number of blocks during the contest.
 
 When the real TEA network is operational, the actual mining revenue from hosting a TApp comes from the computer resources that are actually used by the TApp. This includes CPU time, RAM usage * time, network traffic etc.
+
+> _What's an optimal revenue generating strategy when choosing TApps to host?_
+
+Your CML has to have enough remaining performance to cover the cost of the TApp’s Host performance requirement. Because your CML has limited performance, the TApps it can possibly host is also limited. With this limitation, you should be smart enough to choose the TApps that make the most out of your CML’s performance.
