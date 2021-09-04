@@ -16,6 +16,7 @@ Epoch 3 brings with it many changes involving CML distribution, COFFEE interest 
 - [Mining in epoch 3](https://github.com/tearust/teaproject/wiki/Epoch-3-Mining)
 - [COFFEE in epoch 3](https://github.com/tearust/teaproject/wiki/Epoch-3-COFFEE)
 - [TApps in epoch 3](https://github.com/tearust/teaproject/wiki/Epoch-3-TApps-List)
+- [TEA loans in epoch 3](https://github.com/tearust/teaproject/wiki/Epoch-3-TEA-Loans)
 
 ## TEA Project Social Media Links
 
