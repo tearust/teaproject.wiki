@@ -88,4 +88,4 @@ The consumer usage and expenses will show up in the log for the TApp:
 
 ![](https://miro.medium.com/max/4800/1*TE-qum2Z4d6CWWoQ_JAB-w.png)
 
-When a consumer pays to use this YTB TApp, the funds will be distributed based on the bonding curve’s predefined logic. This also holds true for the expenses, such as paying for hosting fees.
+When a consumer pays to use this YTB TApp, the funds will be distributed based on the bonding curve’s predefined logic. This also holds true for expenses, such as paying for hosting fees.
