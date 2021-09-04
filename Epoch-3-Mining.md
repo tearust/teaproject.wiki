@@ -2,13 +2,13 @@
 
 # Host Performance Requirement
 
-Your CML has to have enough remaining performance to cover the cost of the TApp’s Host performance requirement. Because your CML has limited performance, the TApps it can possibly host is also limited. With this limitation, you need to choose which TApps will make the most out of your CML’s performance.
+Your CML has to have enough remaining performance to cover the cost of the TApp’s **host performance** requirement. Because your CML has limited performance, the TApps it can possibly host is also limited. With this limitation, you need to choose which TApps will make the most out of your CML’s performance.
 
-_The performance requirement for this TAPP says it's 15,000. Can I use a C seed CML mining machine to host this TApp?_
+> _The performance requirement for this TAPP says it's 15,000. Can I use a C seed CML mining machine to host this TApp?_
 
 Since C seeds usually top out around 10,000 performance, you probably can't use a C-seeded machine to host this kind of higher-performance TApp. You will likely need a B-seed or higher machine.
 
-_My CML is qualified to host this TApp now, but what happens when my CML grows old and becomes weak?_
+> _My CML is qualified to host this TApp now, but what happens when my CML grows old and becomes weak?_
 
 Your CML is qualified to host the TApp as long as its performance doesn't drop below the minimum performance threshold. If your seed ages and drops below this threshold, it gets kicked out automatically.
 
@@ -18,13 +18,14 @@ Your CML is qualified to host the TApp as long as its performance doesn't drop b
 
 If the number is currently 0, that means no one is currently hosting the TApp. This is a good opportunity to host as you will initially be earning all of the mining rewards when people use the TApp.
 
-_Why do we need a max hosts limit?_
+> _Why do TApps need a max hosts limit?_
 
 1. **For performance**. For most TApps, as long as the hosting CML reaches a minimum threshold, the application performance will be good enough. More hosting CMLs for the TApp won’t increase performance past a point and sometimes might even cause the performance to degrade. So every TApp has to have an upper limit called Max hosts.
 
 2. **For cost**. Another consideration is the cost of hosting. The more hosts a TApp has, the more the TApp will need to pay for its hosting fee. So if there’s a popular and profitable TApp in the list, you’ll need to rush to host it before it reaches the max hosts number.
 
-_But what if I want to host a popular TApp that is at the host limit?_
+> _But what if I want to host a popular TApp that is at the host limit?_
+
 You won't be able to host this TApp once it's at the host limit. The TApp owner will have to raise the max hosts or they can release a clone of their existing popular TApp if they want to attract more miners.
 
 # Host and Unhost TApp
@@ -36,11 +37,30 @@ Clicking on the icon will show you a listing of your CML mining machines.
 
 Available actions are in green, unavailable actions are greyed out.
 
-_Is there any cost to hosting or unhosting a TApp?_
+> _Is there any cost to hosting or unhosting a TApp?_
+
 Currently there is no cost to hosting or electing to unhost a TApp you've previously hosted.
 
-_How many TApps can I host with my CML mining machine?_
-As long as your CML mining machine meets the performance requirements, you can host as many TApps as you wish on any mining machine.
+> _How many TApps can I host with my CML mining machine?_
 
-_Can I host the same TApp twice to make double the rewards?_
-No, you a CML mining machine can only host any particular TApp once.
+The number of TApps that a mining machine can host depends on the existing TApps it's already hosting. Specifically, the **host performance requirement** number for every TApp a machine hosts is subtracted from the machine's current performance metric to get the remaining performance possible to host more TApps.
+
+For example, if a C seed machine is at 3500 performance and hosts a machine with a minimum performance requirement of 1000, then the machine only has 2700 left to host other TApps. If this machine were to host 3 **1000 minimum performance** TApps, it would then only have enough power left to host 1 more **500 minimum performance** TApp.
+
+> _Can I host the same TApp twice to make double the rewards?_
+
+No, a CML mining machine can only host any particular TApp once.
+
+> Hosting TApps is just another way to make TEA income for miners. What if I don't want to host TApps, how much TEA can I make just by doing regular mining?
+
+This "regular mining" means that you start mining your CML by planting it into a mining machine but don't bother hosting any TApps. In this case, your mining CML will only run public services like **remote attestation** (RA) which doesn't make much money. The blockchain will randomly select a node to run the RA function against another randomly selected TEA node. Due to the randomness, it's very hard to predict how much you'll earn by simply running RA. The amount you earn from public services like RA when the actual TEA network is up and running is hard to predict:
+
+- The more TEA nodes there are running, the less chances your particular node is selected. This is just simple math.
+- The RA selection process is not completely random: more powerful machines with a higher number of staking slots have a higher chance of being selected compared to newer, lower-performance, and sparsely-staked CML machines.
+- But on the other hand, the more TEA Nodes there are on the network, the more there's a need for RA. 
+
+So it's hard to tell how much you'll earn as a miner on the TEA network. The amount you earn during the contest phase is static and not indicative of how much you'll actually earn when the TEA network is finally up and running.
+
+During the contest, hosting a TApp is rewarded as a static number although this is just a simplification for testing purposes. During the epoch 3 competition, a mining machine hosting a TApp with a minimum performance requirement of **1000** will earn .1 TEA every 100 blocks.(_note: the contest lasts for ~14 days, so  14 days * 24 hours * 60 minutes * 10 blocks every minute = the total number of blocks during the contest_).
+
+When the real TEA network is operational, the actual mining revenue from hosting a TApp comes from the computer resources that are actually used by the TApp. This includes CPU time, RAM usage * time, network traffic etc.
