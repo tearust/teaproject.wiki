@@ -80,3 +80,12 @@ When the real TEA network is operational, the actual mining revenue from hosting
 > _What's an optimal revenue generating strategy when choosing TApps to host?_
 
 Your CML has to have enough remaining performance to cover the cost of the TApp’s Host performance requirement. Because your CML has limited performance, the TApps it can possibly host is also limited. With this limitation, you should be smart enough to choose the TApps that make the most out of your CML’s performance.
+
+# Dividend (consumer usage) and expenses (paying the hosting fee)
+The income and expenses of every TApp will go directly to and from its bonding curve. The TApp here is a simple DAO that is managed by code and not by the app developers. The bonding curve will automatically calculate how to distribute revenue to shareholders or take tokens from a wallet to pay for expenses.
+
+The consumer usage and expenses will show up in the log for the TApp:
+
+![](https://miro.medium.com/max/4800/1*TE-qum2Z4d6CWWoQ_JAB-w.png)
+
+When a consumer pays to use this YTB TApp, the funds will be distributed based on the bonding curve’s predefined logic. This also holds true for the expenses, such as paying for hosting fees.
