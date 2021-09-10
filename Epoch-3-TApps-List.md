@@ -61,6 +61,8 @@ Using your TEA to invest in the bonding curve of TApps is generally a smart inve
 
 Contestants can choose to invest in a YouTube video's TApp token and then use their social influence to increase the value of their YTB TApp investment. They can use curation marketing and their social media influence to pump up the views by sharing the YouTube link and spreading its popularity on social media. Each day the YouTube video with the highest increase in views will have TEA funds sent to it as a consume action.
 
+# TApp Tokens in Wallet Expand on Consume Contract on Expense
+
 > Why do my tokens keep increasing when I didn't even buy anymore?
 
 This is the magic of the bonding curve. The TEA project uses what's called an augmented bonding curve. It supports both "consume" and "expense" actions. Your token supply will increase when there are consume actions for the TApp and decrease when there are expense actions coming from the TApp.
