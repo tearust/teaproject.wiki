@@ -2,16 +2,28 @@
 
 Whoever creates a TApp is the owner. The owner can decide the host billing model and pricing. Of course, an initial funding amount (in TEA tokens) is required to start a TApp. The owner will take the 30% bonding curve incentive - every buy action on the token's bonding curve will 
 
-# Creating New TApp
-
+# Creating a New TApp
 The owner will choose the following parameters when creating new TApps:
 
-- Max CML hosts. This number has to be greater than the min requirement (3). But if it's too big, less dividend is shared to all investors, including the owner themselves. Suggested amount is 5 or 6.
-- Min CML hosts. This is fixed at 3. If there is ever less than 3 hosts, the TApp cannot start.
+# Create New TApp - Name
+This is where you give your TApp a name. You'll also choose a symbol for it in the space right below to uniquely identify it in the TApp list.
+
+# Create new TApp - Initial tokens
+The number of initial tokens you wish to fund for your TApp. You can click the **Calculate** button to see what your initial cost in TEA will be for funding your chosen number of tokens. Note that TApp creators are responsible for their TApp's initial token funding.
+
+# Create new TApp - YouTube Id
+The YouTube Id of your YouTube TApp. If the URL of your video is located at https://www.youtube.com/watch?v=qnZAsosHOTo , then the YouTube Id is **qnZAsosHOTo** .
+
+# Create new TApp - Min hosts
+The minimum number of hosts that must be hosting this TApp. If there are not enough mining machines to reach the **Min hosts** requirement, then the TApp won't run. The default value = 3.
+
+# Create new TApp - Max allowed hosts 
+The maximum number of CML miners who can host this TApp. Note that this number has to be greater than the **Min hosts** requirement. Note that if this number is too large, then the less dividend there is to be shared among all investors, which includes the owner. Suggested number is 5 or 6.
+
 - Host performance requirement. The minimum remaining performance number a CML must have to host this TApp. The default number is 3000.
 - Every hosting CML will receive a number of tokens. This number is the number of TApp tokens issued to the hosting CML. The higher this number, the more attractive it is to the miners. If this number is too low, miners would like to host other TApps instead.
 
-# More on the Minimum Hosting Performance Requirement
+# Minimum Hosting Performance Requirement
 The **Host performance requirement** is also a measure of how much performance is taken away from the CML's remaining performance. Consider the following scenario:
 
 - The **TApp A** has a hosting performance requirement of 5000.
