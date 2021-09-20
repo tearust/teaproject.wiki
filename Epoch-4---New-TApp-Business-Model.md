@@ -34,6 +34,26 @@ When this CML hosts **TApp A**, it will now have 10000 - 5000 = 5000 performance
 
 Note that that the performance level of a CML seed changes over its lifetime. As it grows old towards a less productive state, its performance level may drop below what's required by the TApps it's hosting. In our example above, when the CML performance dips below 8500, **TApp B** will remove the CML from its hosting roster. The performance level that was being used by the TApp is returned to the CML when it has been removed.
 
+# Create new TApp - Billing model
+The TApp creator can choose between two billing models:
+
+1. Fixed TEA payment per 100 blocks - the miners are paid a fixed amount per 100 blocks no matter if there are consume actions or not during the period. This guarantees the miners a set reward regardless of the success of the TApp. 
+
+Example: a landlord collects rent on a restaurant even during Covid-19 when there are no customers.
+
+2. Fixed TApp token and dividend payments per 100 blocks (recommended) - Miners are not entitled to a fixed mining fee in this model. Instead, the hosting miners will receive a number of **staked** tokens in exchange for their hosting services. These staked tokens benefit from the dividends resulting from the TApp getting tipped out. The tips will increase the total supply of the token. This new increased token supply is distributed to all token holders including the miners who own the staked token.
+
+Example: a food court offers its extra space to a restaurant and only collects a percentage of receipts instead of rent. The food court benefits when the restaurant is busy with customers, but doesn't receive anything when the restaurant doesn't have customers.
+
+Note that if option 1 (fixed TEA payment) is chosen, the TApp automatically sells TApp tokens to release the underlying TEA to pay the miners' fixed hosting fee. This causes the token holders' wallet amount to shrink over time. If the TApp does not win the tipping competition, then the investors' TApp tokens will continue to shrink. This could eventually lead to bankruptcy where the investors lose everything.
+
+# Create new TApp - Staked token amount
+
+In the new billing model **Fixed TApp token and dividend payments**, the hosting miners share the profit and risk with the TApp owners. There is no longer any fixed income for miners from hosting when the TApp creator chooses this new billing option. The host needs to use the CML's performance to host a TApp. In return, the miner gets staking TApp tokens which the miner stakes. The host miners are able to get a portion of the consume tip and share in the profits of the TApp. As long as the CML is still hosting the TApp, the staking tokens cannot be sold.
+
+If the miner unhosts the TApp, the performance value will be returned to the CML's remaining performance and the miner's staked tokens will be burned. 
+
+
 # TApps Topic List
 
 Everyone can create TApps, but the topics (the Youtube or Twitter links) have to be in the sudo list.
