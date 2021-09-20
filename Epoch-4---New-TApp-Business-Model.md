@@ -49,7 +49,7 @@ Note that if option 1 (fixed TEA payment) is chosen, the TApp automatically sell
 
 # Create new TApp - Staked token amount
 
-In the new billing model **Fixed TApp token and dividend payments**, the hosting miners share the profit and risk with the TApp owners. There is no longer any fixed income for miners from hosting when the TApp creator chooses this new billing option. The host needs to use the CML's performance to host a TApp. In return, the miner gets staking TApp tokens which the miner stakes. The host miners are able to get a portion of the consume tip and share in the profits of the TApp. As long as the CML is still hosting the TApp, the staking tokens cannot be sold.
+The amount of staked tokens set aside to be shared with miners who host the TApp. In the new billing model **Fixed TApp token and dividend payments**, the hosting miners share the profit and risk with the TApp owners. There is no longer any fixed income for miners from hosting when the TApp creator chooses this new billing option. The host needs to use the CML's performance to host a TApp. In return, the miner gets staking TApp tokens which the miner stakes. The host miners are able to get a portion of the consume tip and share in the profits of the TApp. As long as the CML is still hosting the TApp, the staking tokens cannot be sold.
 
 If the miner unhosts the TApp, the performance value will be returned to the CML's remaining performance and the miner's staked tokens will be burned. 
 
