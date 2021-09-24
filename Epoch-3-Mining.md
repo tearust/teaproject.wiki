@@ -24,11 +24,14 @@ Since C seeds usually top out around 10,000 performance, you probably can't use 
 
 Your CML is qualified to host the TApp as long as its performance doesn't drop below the minimum performance threshold. If your seed ages and drops below this threshold, it gets kicked out automatically.
 
-# Current and Max hosts
+# Current hosts
 
-**Current / Max hosts** - the **Current** number refers to the current number of miners that are hosting a particular TApp. The **Max** number refers to the maximum number of miners that can host a TApp. If a TApp is at its maximum number of hosting slots, miners will not be allowed to host the TApp.
+The **Current hosts** number refers to the current number of miners that are hosting a particular TApp. If the number is currently 0, that means no one is currently hosting the TApp. This is a good opportunity to host as you will initially be earning all of the mining rewards when people use the TApp.
 
-If the number is currently 0, that means no one is currently hosting the TApp. This is a good opportunity to host as you will initially be earning all of the mining rewards when people use the TApp.
+# Min and Max hosts
+The **Min/Max hosts** refers to the minimum number of miners required to host a TApp and the maximum number of miners that a TApp can accommodate. If the minimum number of miners is not reached, a TApp won't run until at least this number of miners hosts it.
+
+The **Max** number refers to the maximum number of miners that can host a TApp. If a TApp is at its maximum number of hosting slots, miners will not be allowed to host the TApp.
 
 > _Why do TApps need a max hosts limit?_
 
