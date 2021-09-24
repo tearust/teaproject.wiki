@@ -42,9 +42,9 @@ where **y** is the price and **x** is the supply. The constant **a** is 1 for th
 is used to calculate the TEA amount for the funding pool and the reserve pool.
 
 # Theta
-**Theta** is the percent used to fund the development of the TApp. If **theta** is set at 20%, then 1 - .20 = .8 is used to fund the sell side of the bonding curve (80%). The smaller the number for **theta**, the closer the buy and sell prices are on the bonding curve. For example, a **theta** value of 5% would mean the sell price is always at 95% of the buy price. But a small **theta** has drawbacks to the creator as they will get less of every buy and consume event.
+**Theta** is the percent used to fund the development of the TApp. If **theta** is set at .2 (20%), then 1 - .20 = .8 is used to fund the sell side of the bonding curve (80%). The smaller the number for **theta**, the closer the buy and sell prices are on the bonding curve. For example, a **theta** value of .05 (5%) would mean the sell price is always at 95% of the buy price. But a small **theta** has drawbacks to the creator as they will get less of every buy and consume event.
 
-A large **theta** of for example 40% may seem like a good deal for the creator. They'll see a large share of every bonding curve buy/consume event flow into their wallet. But a large **theta** makes it less attractive for token holders as they'll get proportionally less tokens as a dividend event on buy and consume events. Additionally, the sell curve will always be below the buy price by 40%, resulting in a possible scenario where nobody wants to invest in the TApp's token. Such a large **theta** value will force investors to wait a long time to ever be profitable.
+A large **theta** of, for example, .4 (40%) may seem like a good deal for the creator. They'll receive a large share of every bonding curve buy/consume event directly into their wallet. But a large **theta** makes it less attractive for token holders as they'll get proportionally less tokens as a dividend event on buy and consume events. Additionally, the sell curve will always be below the buy price by 40%, resulting in a possible scenario where nobody wants to invest in the TApp's token. Such a large **theta** value will force investors to wait a long time to ever be profitable.
 
 # Sell price
 > Price at which you can sell the token into the bonding curve.
