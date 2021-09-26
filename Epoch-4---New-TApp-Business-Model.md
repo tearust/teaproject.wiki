@@ -11,7 +11,7 @@ This is where you give your TApp a name. You'll also choose a symbol for it in t
 # Create new TApp - Initial tokens
 TApp creators are responsible for their TApp's initial token funding. The number of initial tokens you wish to fund for your TApp. You can click the **Calculate** button to see what your initial cost in TEA will be for funding your chosen number of tokens. 
 
-Note that you as the TApp creator receive the **theta** percentage of whatever funds enter into the bonding curve. When you add TEA for the initial funding, you'll receive **theta** % back in your wallet (e.g. if **theta** is 30% and the initial funding is quoted as 1000T, you'll receive 300T back in your wallet for a net cost of 700T). You will still need to have the entire quoted amount available in your wallet, and you'll receive the **theta** % back as part of the transaction.
+See https://github.com/tearust/teaproject/wiki/Bonding-Curve-Theta
 
 # Create new TApp - YouTube Id
 The YouTube Id of your YouTube TApp. If the URL of your video is located at https://www.youtube.com/watch?v=qnZAsosHOTo , then the YouTube Id is **qnZAsosHOTo** .
