@@ -25,9 +25,6 @@ At the beginning, you'll have the initial debt limit of 20k COFFEE. As time goes
 
 The debt cap is always checked every time a contestant tries to borrow COFFEE. The formula **max(0.5 * net_assets, time_based_debt_cap)** is checked to see if the contestant's debt is lower than this number. If not, they can't borrow anymore COFFEE. This formula is used up until the block number exceeds 200,000. At that point, which would be the last 2 days of the epoch, the contestant's debt cap is determined solely by using their net assets. If their COFFEE debt doesn't exceed **0.5 * net_assets** , then they'll be able to borrow COFFEE.
 
-# COFFEE debt DOES NOT need to be paid off for contestants to be qualified for the final rewards
-You will not need to pay off your debt. As long as your debt amount lower than your current debt cap, you are qualified. This means that you don't need to rush and sell your assets for COFFEE at contest-end.
-
 # Time line for the debt cap
 Contestants can borrow up to 20,000 COFFEE at the very beginning of the epoch. At the contest continues, this debt cap begins to lower.
 
@@ -41,3 +38,7 @@ Let's say a contestant has borrowed 16,500 COFFEE and after a couple days of .02
 The most obvious consequence of exceeding the debt limit is that the user won't be able to borrow any more COFFEE. The other consequence is that contestants over their debt limit will receive a penalty every 1000 blocks that affects their standing on the leaderboard.
 
 Every 1000 blocks, the system will check if there's anyone who has exceeded their debt cap. If so, one violation is added in the blockchain for this contestant. On the UI (including the leaderboard), it will show this violation. The next 1000 blocks, it will check again. If contestant is still beyond their debt limit, then a second violation will be levied against them. The violation will turn to a T penalty in the leader board, where 1 violation equals a 10T penalty. 
+
+
+# COFFEE debt DOES NOT need to be paid off for contestants to be qualified for the final rewards
+You will not need to pay off your debt. As long as your debt amount lower than your current debt cap, you are qualified. This means that you don't need to rush and sell your assets for COFFEE at contest-end.
