@@ -9,58 +9,6 @@ When a consumer pays to use this YouTube TApp, the funds will be distributed bas
 
 The bonding curve is constantly changing. Every consumption and expense event will make the price (and supply) change a bit.
 
-# TApps List
-
-The [TApps list in your browser wallet](https://wallet.teaproject.org/#/tapps_list) shows all of the TApps on the platform. You will see the **TApp Name** and the **Ticker** symbol for the TApp, as well as columns showing the price and supply of any particular token:
-
-<img width="1170" alt="Screen Shot 2021-08-31 at 5 03 45 PM" src="https://user-images.githubusercontent.com/86096370/131926213-62236847-6304-48d9-9a3a-2dc659f241df.png">
-
-# Total supply
-> Total number of tokens currently circulating for the TApp.
-
-_Every TApp has an initial supply once the TApp starts on the platform. How come the supply keeps going up? And why does it sometimes go down?_
-
-Many actions can influence the supply of a TApp's token supply:
-- Anyone using the TApp executes a **consume** action that buys and mints tokens on the bonding curve. A portion of the funds goes to the developer while the amount used to fund the reserve, those tokens get distributed to existing token holders.
-- Anyone directly **buying** tokens on the bonding curve increases the token supply.
-- Th miners hosting the TApp need to be compensated for their time, hardware, and energy costs. These expenses are paid by the TApp by selling some of its tokens on the bonding curve. The TApp token holders will notice a contraction of their token supply any time an expense event is executed by the TApp they've invested in.
-- Anyone **selling** their tokens to the bonding curve causes that amount of tokens to be removed from the supply. The money comes directly from the reserve that funds the bonding curve.
-
-# Buy price
-> Price at which you can buy the token from the bonding curve.
-
-_How is the price related to the token supply?_
-
-This is the bonding curve used by the TApps:
-
-![](https://miro.medium.com/max/176/1*mKaQYJBvAdLHfjbKZHNBzQ.png)
-
-where **y** is the price and **x** is the supply. The constant **a** is 1 for the buying curve, (1 - **theta**) for the selling curve. The integral
-
-![](https://miro.medium.com/max/174/1*o1np50lmOCanIu-5fcWZPw.png)
-
-is used to calculate the TEA amount for the funding pool and the reserve pool.
-
-# Theta
-
-See https://github.com/tearust/teaproject/wiki/Bonding-Curve-Theta 
-
-# Sell price
-> Price at which you can sell the token into the bonding curve.
-
-_The bonding curve doesn't need another party to buy when I want to sell my token. What exact mechanism is sending me TEA when I sell the TApp token?_
-
-Unlike traditional order book marketplaces, you don’t need a buyer when you sell your investment token. You’re actually selling it to the bonding curve. The selling price is based on the predefined rule that **the selling curve is a (1 - theta) multiple of the buying curve**. If you buy a token and sell it immediately, you’ll lose **theta** % as it goes to the TApps owners’ funding pool.
-
-![](https://miro.medium.com/max/700/1*eqhPz8WnHke67DY3sU9P-w.png)
-
-# Market cap
-> The current sell price multiplied by the number of tokens outstanding.
-
-_How is the market cap calculated?_
-
-The market cap for a bonding curve is calculated as **tokens outstanding** x **sell price of token**. This result gives you the exact amount of funds in total that are in the reserve of the bonding curve.
-
 # TApp Token Strategy
 Using your TEA to invest in the bonding curve of TApps is generally a smart investment. If you invest in the correct TApp, it makes much more than the compound interest that you'd earn from holding COFFEE. Of course, if you don’t choose wisely, that will affect your standing on the leader board. That's because your total asset value is calculated based on how many TApp tokens you own multiplied by the current token sell price. Because the market cap of your bonding curve tokens is part of how your assets are evaluated on the leader board, it’s very important to choose your TApps wisely.
 
