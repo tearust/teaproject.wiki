@@ -2,8 +2,8 @@ This an FAQ for the TEA Project's mining contest. You can find the latest rules 
 
 #### How are the assets evaluated?
 
-Your total T currency + your total COFFEE valued in USD + your future one week income (based on mining productivity) - your debt.
-This calculation is converted to USD at the current exchange rate and posted to the leader board. The winners will be those with the highest value of assets in their wallet at the end of the epoch.
+Your total T currency + your total COFFEE valued in USD + your future one week income (based on mining productivity) + value of your TApp tokens - your debt.
+This calculation is converted to TEA at the current exchange rate and posted to the leader board. The winners will be those with the highest value of assets in their wallet at the end of the epoch.
 
 #### How many winners will be chosen per epoch?
 
@@ -15,9 +15,13 @@ At the end of each epoch, the winners will be sent a proportion of the USDT awar
 
 When we distribute USDT to the winners, winners are responsible for gas fee; if winning USDT amount is smaller than the gas fee, no USDT will be distributed.
 
+Starting with epoch 3, we have begun distributing rewards using the Binance Smart Chain. This makes gas costs negligible (usually less than $.40) but will require contestants to switch their wallets to the Binance Smart Chain network to receive their USDT reward. The contract address of USDT on BSC is 0x55d398326f99059ff775485246999027b3197955
+
 #### Each contest lasts for one epoch - how long is an epoch?
 
-Approximately 2 weeks. If there are any major problems/bugs, we may adjust the end time.
+Approximately 2 weeks. The epochs during contests are accelerated to last 14 days with an accelerate block schedule of 10 blocks every minute. The total number of blocks during the contest epoch is 14 (days) * 24 (hours) * 60 (minutes) * 10 (blocks per minute).
+
+If there are any major problems/bugs, we may adjust the end time.
 
 #### Is every epoch the same length?
 
@@ -25,11 +29,11 @@ Every epoch will be adjusted in length to optimize the business model for miners
 
 #### Why do you need my ERC20 address?
 
-The contest awards are distributed in USDT to your ERC20 address.
+The contest awards are distributed in USDT to your ERC20 address. This is the same address that is used on the Binance Smart Chain, the network we use to distribute the USDT rewards.
 
 #### Do I need to use my email address for verification?
 
-Yes an email is a required field on the signup form. This is how you'll be notified if you're among the winners.
+Yes an email is a required field on the signup form. This is also how you'll be notified if you're among the winners.
 
 #### After an epoch, let's say my share of the award is calculated to be less than 1 USDT, do I still get the award?
 
