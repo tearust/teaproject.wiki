@@ -9,14 +9,13 @@ The TEA Project is now taking sign ups for our mining competition. Participants 
 - [Getting started checklist](https://github.com/tearust/teaproject/wiki/Checklist:-Mining-Contest,-Preview-1)
 - [Mining contest FAQ](https://github.com/tearust/teaproject/wiki/FAQ:-Mining-Contest,-Preview-1)
 
-## Epoch 3 
-Epoch 3 brings with it many changes involving CML distribution, COFFEE interest rates, mining opportunities (and costs), and the introduction of TApps.
+## Epoch 4 
+Epoch 4 brings with it many changes involving new COFFEE debt structure, more mining opportunities (including profit sharing), and the ability of contestants to create their own TApps. Here are some topics with up to date information relevant to epoch 4:
 
-- [CML in epoch 3](https://github.com/tearust/teaproject/wiki/Epoch-3-CML)
-- [Mining in epoch 3](https://github.com/tearust/teaproject/wiki/Epoch-3-Mining)
-- [COFFEE in epoch 3](https://github.com/tearust/teaproject/wiki/Epoch-3-COFFEE)
-- [TApps in epoch 3](https://github.com/tearust/teaproject/wiki/Epoch-3-TApps-List)
-- [TEA loans in epoch 3](https://github.com/tearust/teaproject/wiki/Epoch-3-TEA-Loans)
+- [CML Coupons](https://github.com/tearust/teaproject/wiki/CML-Coupons)
+- [Mining](https://github.com/tearust/teaproject/wiki/Mining)
+- [COFFEE Loans](https://github.com/tearust/teaproject/wiki/Epoch-3-COFFEE-Loans)
+- [TApp business model in epoch 4](https://github.com/tearust/teaproject/wiki/Epoch-4---New-TApp-Business-Model)
 
 ## TEA Project Social Media Links
 
