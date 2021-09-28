@@ -1,4 +1,4 @@
-# A COFFEE loan is necessary to get started in epoch 4
+# A COFFEE loan is necessary to get started in the mining contest
 To redeem your CML coupons and plant your CML into mining machines, you'll need COFFEE and some TEA. To get COFFEE, you'll need to borrow it by taking out a COFFEE loan. To get an initial amount of TEA, you'll need to exchange some of your COFFEE for TEA. 
 
 # COFFEE Loans
