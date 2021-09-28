@@ -2,7 +2,7 @@
 To redeem your CML coupons and plant your CML into mining machines, you'll need COFFEE and some TEA. To get COFFEE, you'll need to borrow it by taking out a COFFEE loan. To get an initial amount of TEA, you'll need to exchange some of your COFFEE for TEA. 
 
 # COFFEE Loans
-You can now borrow COFFEE with some limitations, and you can convert your borrowed COFFEE into TEA at the prevailing exchange rate. But take note that this is a debt: COFFEE has a compound interest rate of 0.02% per 100 blocks (this number is subject to be changed by the DAO.)
+You can now borrow COFFEE with some limitations, and you can [convert your borrowed COFFEE into TEA](https://github.com/tearust/teaproject/wiki/TEA-and-COFFEE) at the prevailing exchange rate. But take note that this is a debt: COFFEE has a compound interest rate of 0.02% per 100 blocks (this number is subject to be changed by the DAO.)
 
 ![Screen Shot 2021-09-25 at 10 56 57 PM](https://user-images.githubusercontent.com/86096370/134797086-17f5a8af-cc7a-44a2-a4d8-3b99fc0eb225.png)
 
@@ -38,7 +38,6 @@ Let's say a contestant has borrowed 16,500 COFFEE and after a couple days of .02
 The most obvious consequence of exceeding the debt limit is that the user won't be able to borrow any more COFFEE. The other consequence is that contestants over their debt limit will receive a penalty every 1000 blocks that affects their standing on the leaderboard.
 
 Every 1000 blocks, the system will check if there's anyone who has exceeded their debt cap. If so, one violation is added in the blockchain for this contestant. On the UI (including the leaderboard), it will show this violation. The next 1000 blocks, it will check again. If contestant is still beyond their debt limit, then a second violation will be levied against them. The violation will turn to a T penalty in the leader board, where 1 violation equals a 10T penalty. 
-
 
 # COFFEE debt DOES NOT need to be paid off for contestants to be qualified for the final rewards
 You will not need to pay off your debt. As long as your debt amount lower than your current debt cap, you are qualified. This means that you don't need to rush and sell your assets for COFFEE at contest-end.
