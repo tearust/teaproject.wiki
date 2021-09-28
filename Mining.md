@@ -1,10 +1,8 @@
-# Mining in Epoch 3
-
 # Mining machines are no longer free
 
 Contestants will need to use COFFEE to buy a mining machine.
 
-You will now not only need to pay the 1000 TEA stake (or 1 staked CML) to start mining, epoch 3 will also require paying COFFEE to buy a mining machine. Going forward, this is what’s needed to start a mining machine during epoch 3:
+You will now not only need to pay the 1000 TEA stake (or 1 staked CML) to start mining, miners are also required paying COFFEE to buy a mining machine. Going forward, this is what’s needed to start a mining machine:
 
 - A defrosted CML seed to plant into the mining machine.
 - 1000 TEA for the initial staking slot.
@@ -72,11 +70,15 @@ This "regular mining" means that you start mining your CML by planting it into a
 
 - The more TEA nodes there are running, the less chances your particular node is selected. This is just simple math.
 - The RA selection process is not completely random: more powerful machines with a higher number of staking slots have a higher chance of being selected compared to newer, lower-performance, and sparsely-staked CML machines.
-- But on the other hand, the more TEA Nodes there are on the network, the more there's a need for RA. 
+- On the other hand, the more TEA Nodes there are on the network, the more there's a need for RA. 
 
 So it's hard to tell how much you'll earn as a miner on the TEA network. The amount you earn during the contest phase is static and not indicative of how much you'll actually earn when the TEA network is finally up and running.
 
-During the contest, hosting a TApp is rewarded as a static number although this is just a simplification for testing purposes. During the epoch 3 competition, a mining machine hosting a TApp with a minimum performance requirement of **1000** will earn .1 TEA every 100 blocks. Note that the contest lasts for ~14 days, so  14 days * 24 hours * 60 minutes * 10 blocks every minute = the total number of blocks during the contest.
+During the contest, hosting a TApp is rewarded through either a static number (which is a simplification for testing purposes) or through profit sharing. 
+- The static number option will pay out miners every 100 blocks no matter how many (if any) consume events happen during that block time. To give a concrete example for the epoch 3 competition, a mining machine hosting a TApp with a minimum performance requirement of 1000 will earn .1 TEA every 100 blocks. Note that the contest lasts for ~14 days, so 14 days * 24 hours * 60 minutes * 10 blocks every minute = the total number of blocks during the contest.
+- TApp creators can also elect to share their consume rewards to miners. Miners will take possession of the share of staked tokens for the TApp when they host it. They will then earn a portion of the consume events by holding these tokens. 
+
+Either of these two mining expense payout options will be selected by the TApp creator when initiating their TApp.
 
 When the real TEA network is operational, the actual mining revenue from hosting a TApp comes from the computer resources that are actually used by the TApp. This includes CPU time, RAM usage * time, network traffic etc.
 
