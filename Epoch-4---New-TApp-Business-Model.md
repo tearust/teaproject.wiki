@@ -26,7 +26,7 @@ The maximum number of CML miners who can host this TApp. Note that this number h
 - Every hosting CML will receive a number of tokens. This number is the number of TApp tokens issued to the hosting CML. The higher this number, the more attractive it is to the miners. If this number is too low, miners would like to host other TApps instead.
 
 # Minimum Hosting Performance Requirement
-The **Host performance requirement** is also a measure of how much performance is taken away from the CML's remaining performance. Consider the following scenario:
+The [Host performance requirement](https://github.com/tearust/teaproject/wiki/Mining#host-performance-requirement) is also a measure of how much performance is taken away from the CML's remaining performance. Consider the following scenario:
 
 - The **TApp A** has a hosting performance requirement of 5000.
 - The **TApp B** has a hosting performance requirement of 3500.
@@ -53,6 +53,8 @@ Note that if option 1 (fixed TEA payment) is chosen, the TApp automatically sell
 
 The amount of staked tokens set aside to be shared with miners who host the TApp. In the new billing model **Fixed TApp token and dividend payments**, the hosting miners share the profit and risk with the TApp owners. There is no longer any fixed income for miners from hosting when the TApp creator chooses this new billing option. The host needs to use the CML's performance to host a TApp. In return, the miner gets staking TApp tokens which the miner stakes. The host miners are able to get a portion of the consume tip and share in the profits of the TApp. As long as the CML is still hosting the TApp, the staking tokens cannot be sold.
 
+The amount of staked tokens are specified during the creation of the TApp and are paid for by the TApp creator.
+
 If the miner unhosts the TApp, the performance value will be returned to the CML's remaining performance and the miner's staked tokens will be burned. 
 
 # TApps Topic List
@@ -66,4 +68,4 @@ Every link can be used by only one TApp. If all links are used by other TApps, y
 
 # Staking TApp Tokens
 
-In this new model, the hosting miners share both the profit and the risk with the TApp owners. There is no fixed income from hosting service. The host need to use the CML's performance to host a TApp. In return, they'll get staking TApp tokens. Host miners can receive profit sharing (consuming profit). But as long as the CML is still hosting, the staking tokens cannot be sold.
+In this new model, the hosting miners share both the profit and the risk with the TApp owners and they no longer receive a fixed income from hosting. The host needs to use their CML's performance to host a TApp. In return, they'll get staking TApp tokens. Host miners will receive profit sharing as their staked tokens are in line to receive a part of every consume action profit. But as long as their CML is still hosting, the staking tokens cannot be sold.
