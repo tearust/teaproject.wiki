@@ -7,8 +7,8 @@ Once a TApp using the **TEAfluencer Social Influencer** template is running on t
 
 2. The tip amount depends on what social network platform the TApp is using. The amounts have been administratively set for epoch 4 as follows:
 
-- YouTube videos earn 100T per new view (10,000T cap per tipping round).
-- Reddit posts earn 10T per upvote (1,000T cap per tipping round).
+- YouTube videos earn 10T per new view (1000T cap per tipping round).
+- Reddit posts earn 10T per upvote (1000T cap per tipping round).
 - Twitter retweets earn 1T per retweet (100T cap per tipping round).
 
 "New" is the current number minus the previous number. Previous number is the number when it was at last tipping block.
