@@ -51,11 +51,11 @@ Note that if option 1 (fixed TEA payment) is chosen, the TApp automatically sell
 
 # Create new TApp - Staked token amount
 
-The amount of staked tokens set aside to be shared with miners who host the TApp. In the new billing model **Fixed TApp token and dividend payments**, the hosting miners share the profit and risk with the TApp owners. There is no longer any fixed income for miners from hosting when the TApp creator chooses this new billing option. The host needs to use the CML's performance to host a TApp. In return, the miner gets staking TApp tokens which the miner stakes. The host miners are able to get a portion of the consume tip and share in the profits of the TApp. As long as the CML is still hosting the TApp, the staking tokens cannot be sold.
+The amount of staked tokens set aside to be shared with miners who host the TApp. In the new billing model **Fixed TApp token and dividend payments**, the hosting miners share the profit and risk with the TApp owners. There is no longer any fixed income for miners from hosting when the TApp creator chooses this new billing option. The host needs to use their CML's performance to host a TApp. In return, the miner gets staking TApp tokens which give them a portion of the consume action whenever the TApp gets tipped. As long as the CML is still hosting the TApp, the staking tokens cannot be sold.
 
-The amount of staked tokens are specified during the creation of the TApp and are paid for by the TApp creator.
+The amount of staked tokens are specified during the creation of the TApp.
 
-If the miner unhosts the TApp, the performance value will be returned to the CML's remaining performance and the miner's staked tokens will be burned. 
+If the miner unhosts the TApp, the performance value will be returned to the CML's remaining performance and the miner's staked tokens will be burned. You can learn more about [staked tokens on this page](https://github.com/tearust/teaproject/wiki/Mining:-Staked-TApp-Tokens).
 
 # TApps Topic List
 
@@ -66,6 +66,3 @@ Every link can be used by only one TApp. If all links are used by other TApps, y
 
 - Anyone can propose new links in our Telegram channel. If it gets approved, the proposer has priority in creating this TApp.
 
-# Staking TApp Tokens
-
-In this new model, the hosting miners share both the profit and the risk with the TApp owners and they no longer receive a fixed income from hosting. The host needs to use their CML's performance to host a TApp. In return, they'll get staking TApp tokens. Host miners will receive profit sharing as their staked tokens are in line to receive a part of every consume action profit. But as long as their CML is still hosting, the staking tokens cannot be sold.
