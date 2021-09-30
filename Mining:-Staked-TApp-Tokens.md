@@ -1,0 +1,3 @@
+# Staked TApp Tokens
+
+In this new model, the hosting miners share both the profit and the risk with the TApp owners and they no longer receive a fixed income from hosting. The host needs to use their CML's performance to host a TApp. In return, they'll get staking TApp tokens. Host miners will receive profit sharing as their staked tokens are in line to receive a part of every consume action profit. But as long as their CML is still hosting, the staking tokens cannot be sold.
