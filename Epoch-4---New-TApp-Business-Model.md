@@ -47,7 +47,7 @@ Example: a landlord collects rent on a restaurant even during Covid-19 when ther
 
 Example: a food court offers its extra space to a restaurant and only collects a percentage of receipts instead of rent. The food court benefits when the restaurant is busy with customers, but doesn't receive anything when the restaurant doesn't have customers.
 
-Note that if option 1 (fixed TEA payment) is chosen, the TApp automatically sells TApp tokens to release the underlying TEA to pay the miners' fixed hosting fee. This causes the token holders' wallet amount to shrink over time. If the TApp does not win the tipping competition, then the investors' TApp tokens will continue to shrink. This could eventually lead to bankruptcy where the investors lose everything.
+Note that if option 1 (fixed TEA payment) is chosen, the TApp automatically sells TApp tokens to release the underlying TEA to pay the miners' fixed hosting fee. This causes the token holders' wallet amount to shrink over time. If the TApp does not gain any consume action tips during the tipping rounds, the investors' TApp tokens will continue to shrink. This could eventually lead to bankruptcy where the investors lose their entire investment in the TApp token.
 
 # Create new TApp - Staked token amount
 
