@@ -10,7 +10,8 @@ The COFFEE that you have in your wallet earns a credit interest rate equal to th
 
 # COFFEE debt limits
 Contestants may carry an **initial debt limit** = 20000 COFFEE. After that level is reached, the formula to determine if a contestant can borrow more COFFEE becomes **market coefficient** x **net assets**, where **market coefficient** is initially set at 0 and **net assets** is equal to **total assets** - **debt**. The market coefficient can be administratively set to a higher value to incentivize users to take on more debt. This would allow users to purchase more CML and mining machines as well as speculate on more TApp tokens.
-After the initial 20K COFFEE debt limit is reached, **market coefficient** x **net assets** is checked to see if the contestant's debt is lower than this number. If not, they can't borrow anymore COFFEE. 
+After the initial 20K COFFEE debt limit is reached, **market coefficient** x **net assets** is checked. If it's higher than this number, they can't borrow anymore COFFEE. 
 
 # COFFEE debt DOES NOT need to be paid off for contestants to be qualified for the final rewards
-You will not need to pay off your debt. As long as your debt amount lower than your current debt cap, you are qualified. This means that you don't need to rush and sell your assets for COFFEE at contest-end.
+You will not need to pay off your debt. As long as your debt amount is lower than your current debt cap, you're qualified. This means that you don't need to rush and sell your assets for COFFEE at contest-end. You will, however, still need to be among the top 20 finalists to receive rewards.
+
