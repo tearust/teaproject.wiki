@@ -9,9 +9,37 @@ You can plant a type A or type B CML seed into a mining machine to host TApps. T
 ## Plant Your Newly Purchased Seed into a Mining Machine
 You'll need a mining machine to plant your CML seeds into. This guide will use [Digitalocean's](https://digitalocean.com) 1GB droplet with Ubuntu 20.04 as the operating system.
 
+#### Create your droplet
+
+<img width="1040" alt="_12" src="https://user-images.githubusercontent.com/86096370/137818245-23ef2364-671e-4a39-8965-5b49a0304c49.png">
+
+#### Select Ubuntu 20.04 for the distribution
+
+<img width="798" alt="_13" src="https://user-images.githubusercontent.com/86096370/137818248-affd3718-a1a6-4b77-8e08-53d0ddcde1ae.png">
+
+#### Choose the droplet plan
+
+A 1GB droplet with shared CPU will work fine for our mining machine:
+
+<img width="936" alt="_14" src="https://user-images.githubusercontent.com/86096370/137818253-db436787-a75a-437b-8955-cdca84be7d5b.png">
+
+#### Choose a datacenter
+
+<img width="1157" alt="_15" src="https://user-images.githubusercontent.com/86096370/137818255-a739e70a-7258-4239-ad5c-ab065868ea70.png">
+
+#### Choose how you'll authenticate with your droplet
+The following screenshot is for password authentication. Using ssh key authentication is more secure and is worth setting up.
+
+<img width="1138" alt="_16" src="https://user-images.githubusercontent.com/86096370/137818256-0dff4d25-6239-4e9e-aff4-9b6dad3916cd.png">
+
 #### After creating your droplet, copy its IP address:
 
-<img width="1388" alt="Screen Shot 2021-10-18 at 10 50 18 AM" src="https://user-images.githubusercontent.com/86096370/137783298-d93cda3d-eb34-4e13-9db9-d596d2a3f040.png">
+<img width="935" alt="_11" src="https://user-images.githubusercontent.com/86096370/137818242-c8309ffd-8d20-427c-8f22-7ea9b1c7cab7.png">
+
+You can now login to your remote droplet using the terminal application on your home computer:
+`ssh root@ipaddress`
+where `ipaddress` is the IP address you've just copied to your clipboard from the Digitalocean dashboard. 
+It will prompt for your password. Your first login will also ask you `Are you sure you want to continue connecting (yes/no/[fingerprint])?` to which you can answer `yes`.
 
 #### Plant your A or B CML seed
 
