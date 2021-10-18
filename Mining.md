@@ -1,22 +1,18 @@
-# Mining machines are no longer free
+# Miners Must Setup Their Own Hardware
 
 Contestants will need to use COFFEE to buy a mining machine.
 
-You will now not only need to pay the 1000 TEA stake (or 1 staked CML) to start mining, miners are also required paying COFFEE to buy a mining machine. Going forward, this is what’s needed to start a mining machine:
+You will now not only need to pay the 1000 TEA stake (or 1 staked CML) to start mining, miners are also required to supply a mining machine. Going forward, this is what’s needed to start a mining machine:
 
-- A defrosted CML seed to plant into the mining machine.
+- A defrosted A or B CML seed to plant into the mining machine.
 - 1000 TEA for the initial staking slot.
-- An amount in COFFEE to pay for the mining machine itself.
+- A mining machine to host the CML.
 
-The mining machine price in COFFEE depends on the type of CML seed that’s being planted. We currently require any type A CML to pay 2000 COFFEE, any type B CML to pay 1000 COFFEE, and any type C CML to pay 500 COFFEE. The mining machine is not reusable. If you unplant a CML from a mining machine, that mining machine is also gone.
+Contestants can use a variety of cloud hosting providers for their mining machines. Here's a [guide on setting up your miner on Digitalocean](https://github.com/tearust/teaproject/wiki/Mining-With-Your-Own-Hardware).
 
 # Host Performance Requirement
 
 Your CML has to have enough remaining performance to cover the cost of the TApp’s **host performance** requirement. Because your CML has limited performance, the TApps it can possibly host is also limited. With this limitation, you need to choose which TApps will make the most out of your CML’s performance.
-
-> _The performance requirement for this TAPP says it's 15,000. Can I use a C seed CML mining machine to host this TApp?_
-
-Since C seeds usually top out around 10,000 performance, you probably can't use a C-seeded machine to host this kind of higher-performance TApp. You will likely need a B-seed or higher machine.
 
 > _My CML is qualified to host this TApp now, but what happens when my CML grows old and becomes weak?_
 
