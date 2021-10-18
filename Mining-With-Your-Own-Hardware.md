@@ -9,37 +9,47 @@ You can plant a type A or type B CML seed into a mining machine to host TApps. T
 ## Plant Your Newly Purchased Seed into a Mining Machine
 You'll need a mining machine to plant your CML seeds into. This guide will use [Digitalocean's](https://digitalocean.com) 1GB droplet with Ubuntu 20.04 as the operating system.
 
-
-
-
-
+#### After creating your droplet, copy its IP address:
 
 <img width="1388" alt="Screen Shot 2021-10-18 at 10 50 18 AM" src="https://user-images.githubusercontent.com/86096370/137783298-d93cda3d-eb34-4e13-9db9-d596d2a3f040.png">
 
+#### Plant your A or B CML seed
 
 <img width="1150" alt="St-1" src="https://user-images.githubusercontent.com/86096370/137788027-63f90793-f89d-43a5-808f-22bdb74bc6a7.png">
 
+#### Click "Generate scripts" to create the install commands
 
-<img width="1120" alt="St-2" src="https://user-images.githubusercontent.com/86096370/137788039-426a906d-bfe1-4a7f-8f5c-f5a6beff590e.png">
+<img width="1104" alt="St-2" src="https://user-images.githubusercontent.com/86096370/137790454-ae00badd-3093-4457-b5cd-81982620a853.png">
 
+#### Click the clipboard icon to copy the script
 
 <img width="1161" alt="St-3" src="https://user-images.githubusercontent.com/86096370/137788041-9964cd98-962b-4375-ba57-c1bb913dc784.png">
 
+#### Use your terminal application to ssh into your droplet and run the installation script
+
+Paste the script and press `return`. The script will download and install various packages and should complete within a minute.
 
 <img width="687" alt="St-4" src="https://user-images.githubusercontent.com/86096370/137788045-a7376b43-1a6f-45d6-9a1c-0014f1b7d9d7.png">
 
+#### After the installation has finished, click "Verify my miner" in the TEA browser wallet
 
 <img width="1295" alt="St-4 1" src="https://user-images.githubusercontent.com/86096370/137788048-6870ff36-5024-4dce-a374-6c0b6f46534e.png">
 
+#### Click the resulting success link
+The success link is confirmation that your miner was installed correctly. Click the link to continue:
 
 <img width="965" alt="St-5" src="https://user-images.githubusercontent.com/86096370/137788050-6ff2081c-3b01-42cf-8c03-8ec5acc78fc0.png">
 
+#### Click the "Activate miner" button
 
 <img width="778" alt="St-6" src="https://user-images.githubusercontent.com/86096370/137788052-1579c6d8-4b84-4ec7-a99d-30dd3cd4c4aa.png">
 
+#### Your new miner should be visible in your TEA browser wallet main page
 
 <img width="1101" alt="St-7" src="https://user-images.githubusercontent.com/86096370/137788054-7e218b4c-c60e-4705-a5cd-6ae52366f654.png">
 
+## You Can Now Host TApps With Your TEA Mining Machine
+Visit [the TApps list](https://wallet.teaproject.org/#/tapps_list) to find a TApp you want to host. Note that starting with epoch 5, miners will earn a larger share of the TApp and public service mining rewards: 50% will go to the miner, and 50% will be split between the miner and stakers. Keep in mind that the latter staker group also includes the miner staking at the 0 index slot.
 
 
 ## Managing Your TEA Mining Machine
