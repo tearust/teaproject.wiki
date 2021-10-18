@@ -31,19 +31,11 @@ Follow the instructions to generate your new key pair.
 
 Please keep your private key secret. During the preview stage, tokens in this account are not real TEA tokens and can only be used on the testnet. But it's still good practice to keep your private key as secure as possible.
 
-## Participating in the Mining Contest
-_If you've signed up for CML coupons, you can redeem them once the contest starts. Note that you must redeem them all your CML coupons at the same time. And since there's a COFFEE charge for redeeming each type of seed, contestants will have to borrow some COFFEE first to fund the redemption._
-
-Now that you have your wallet setup and your CML coupons in your wallet, it's time to exchange them for actual CML seeds and start mining.
-
-1. Click on **My assets** in the wallet. Here you'll be able to see your CML seed coupons and redeem them for seeds.
-2. You can use your TEA browser wallet to earn TEA tokens through mining or staking. Mining TEA requires planting a CML NFT into a mining machine and paying 1000 TEA for the initial staking slot.  Because TEA is only generated from mining rewards and contestants are all joining at the beginning, there's no TEA yet in the system. There are two ways to pay for the TEA necessary to secure the first stake of a mining machine:
+##  You Need Some Initial TEA to Participate in the Mining Contest
+Because TEA is only generated from mining rewards and contestants are all joining at the beginning, there's no TEA yet in the system. There are two ways to pay for the TEA necessary to secure the first stake of a mining machine:
 
 - We have a Genesis bank that issues contestants loans for 500T per CML pledged as collateral to cover the cost of the necessary staking slot. 
 - Contestants can convert some of there borrowed COFFEE into TEA at the prevailing exchange rate.
-3. Staking is a method similar to mining that can generate income for a contestant. Staking can be done on any mining machine operating on the TEA network. Each staking slot requires either 1000 or 1 defrosted CML seed. You may stake or unstake every 1000 blocks. Note that if you elect to stake with a CML seed, you gain a number of slots according to the strength of your seed: 4 for A seeds, 2 for B seeds, and 1 slot for C seeds.
-
-Note that all CML seeds have a defrost schedule visible in your wallet. Only CML seeds in the defrosted stage can be used to plant or stake in mining machines.
 
 ## TEA Browser Wallet Functions
 
@@ -51,15 +43,13 @@ The three ways to generate TEA are either to mine, stake, or invest in TApp toke
 
 ![](https://github.com/tearust/tea-docs/blob/main/res/Try_the_demo/demo-mining-plant.png?raw=true)
 
-The miner ID & IP will accept anything at this stage (again, these are imaginary machines):
-
-![](https://github.com/tearust/tea-docs/blob/main/res/Try_the_demo/demo-mining-machine-details.png?raw=true)
+For more information on setting up your mining machine, visit [the mining guide](https://github.com/tearust/teaproject/wiki/Mining-With-Your-Own-Hardware).
 
 ### Staking TEA
 
 Staking is a method of generating revenue without requiring the user to have a mining machine. Some people lack the knowledge, capital, or patience necessary to run a mining machine. Others may have TEA tokens but lack the CML NFT necessary to start up a mining machine. 
 
-Users can stake either 1 CML or 1000 TEA per staking slot. To start staking, select the "Mining Camellia" link in the header. Click on the **Stake** button for any miner you want to stake with:
+Staking is a method similar to mining that can generate income for a contestant. Staking can be done on any mining machine operating on the TEA network. Each staking slot requires either 1000 or 1 defrosted CML seed. You may stake or unstake every 1000 blocks. Note that if you elect to stake with a CML seed, you gain a number of slots according to the strength of your seed: 4 for A seeds, 2 for B seeds, and 1 slot for C seeds. To start staking, select the "Mining Camellia" link in the header. Click on the **Stake** button for any miner you want to stake with:
 
 ![](https://github.com/tearust/tea-docs/blob/main/res/Try_the_demo/demo-cml.png?raw=true)
 
@@ -67,6 +57,7 @@ You can either select one of your non-staked and defrosted CML for staking, or l
 
 ![](https://github.com/tearust/tea-docs/blob/main/res/Try_the_demo/demo-staking.png?raw=true)
 
-### Mining Tutorial Video
+Note that all CML seeds have a defrost schedule visible in your wallet. Only CML seeds in the defrosted stage can be used to plant or stake in mining machines.
 
-[![youtube mining tutorial video](https://user-images.githubusercontent.com/86096370/129814018-aa5ea379-4fdc-43dc-8e1d-9954756b6350.png)](https://www.youtube.com/watch?v=Gppp9c2UnR4)
+Besides mining and staking, contestants can increase their TEA assets by investing in TApp tokens. There's more information on TApp tokens [in our wiki](https://github.com/tearust/teaproject/wiki/TApp-Token-Supply-and-Demand). 
+
