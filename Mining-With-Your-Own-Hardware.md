@@ -28,7 +28,7 @@ A 1GB droplet with shared CPU will work fine for our mining machine:
 <img width="1157" alt="_15" src="https://user-images.githubusercontent.com/86096370/137818255-a739e70a-7258-4239-ad5c-ab065868ea70.png">
 
 #### Choose how you'll authenticate with your droplet
-The following screenshot is for password authentication. Using ssh key authentication is more secure and is worth setting up.
+Using ssh key authentication is more secure method of authentication. The following screenshot shows selecting password authentication: 
 
 <img width="1138" alt="_16" src="https://user-images.githubusercontent.com/86096370/137818256-0dff4d25-6239-4e9e-aff4-9b6dad3916cd.png">
 
@@ -39,7 +39,9 @@ The following screenshot is for password authentication. Using ssh key authentic
 You can now login to your remote droplet using the terminal application on your home computer:
 `ssh root@ipaddress`
 where `ipaddress` is the IP address you've just copied to your clipboard from the Digitalocean dashboard. 
-It will prompt for your password. Your first login will also ask you `Are you sure you want to continue connecting (yes/no/[fingerprint])?` to which you can answer `yes`.
+It will prompt you to enter your password if you're using password authentication.
+
+Your first login will also ask `Are you sure you want to continue connecting (yes/no/[fingerprint])?` to which you can answer `yes`.
 
 #### Plant your A or B CML seed
 
