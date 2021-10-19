@@ -83,7 +83,9 @@ Visit [the TApps list](https://wallet.teaproject.org/#/tapps_list) to find a TAp
 
 
 ## Managing Your TEA Mining Machine
-- If you need to temporarily stop your mining machine: `docker-compose down`
+If you need to temporarily stop (or restart) your mining machine, execute the following commands while you're in the `delegator-resources` directory:
+
+- To stop your mining machine: `docker-compose down`
 - After stopping it, you can bring it back online using this command: `docker-compose up -d`
 
 Note that your miner being offline could potentially cause TApps to go into **pending** status if it was required for reaching the minimum number of miners for that TApp. Also note that staying offline for 1000 blocks will cause you to lose your mining deposit (100T).
