@@ -1,16 +1,14 @@
 # Miners Must Setup Their Own Hardware
 
-Contestants will need to use COFFEE to buy a mining machine.
+Contestants will need to pay the initial 1000 TEA stake (or 1 staked CML) to start mining as well as a mining machine. Going forward, this is what’s needed to start a mining machine:
 
-You will now not only need to pay the 1000 TEA stake (or 1 staked CML) to start mining, miners are also required to supply a mining machine. Going forward, this is what’s needed to start a mining machine:
-
-- A defrosted A or B CML seed to plant into the mining machine.
+- A defrosted A or B CML seed to plant into the mining machine (C CML seeds won't be able to host TApps).
 - 1000 TEA for the initial staking slot.
 - A mining machine to host the CML.
 
 Contestants can use a variety of cloud hosting providers for their mining machines. Here's a [guide on setting up your miner on Digitalocean](https://github.com/tearust/teaproject/wiki/Mining-With-Your-Own-Hardware).
 
-# Host Performance Requirement
+# Hosting TApps: Performance Requirement
 
 Your CML has to have enough remaining performance to cover the cost of the TApp’s **host performance** requirement. Because your CML has limited performance, the TApps it can possibly host is also limited. With this limitation, you need to choose which TApps will make the most out of your CML’s performance.
 
