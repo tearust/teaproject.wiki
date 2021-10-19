@@ -1,5 +1,5 @@
 ## How to Mine With Your Own Hardware
-Starting in epoch 5, contestants will use their own hardware to mine on the TEA network. You can use your home computer (provided you have shell access to run docker and have [a way to get an IP address](https://help.edovia.com/hc/en-us/articles/115010872388-Making-your-computer-reachable-remotely-without-Screens-Connect) that is reachable from the outside world). For most people it will be easiest to use a cloud virtual server provider. In this guide we will use [Digitalocean's](https://digitalocean.com) smallest 1G droplet for our mining machine.
+Starting in epoch 5, contestants will use their own hardware to mine on the TEA network. You can use your home computer (provided you have shell access to run docker and have [a way to get an IP address](https://help.edovia.com/hc/en-us/articles/115010872388-Making-your-computer-reachable-remotely-without-Screens-Connect) that is reachable from the outside world). For most people it will be easiest to use a cloud virtual server provider. In this guide we'll use [DigitalOcean's](https://digitalocean.com) smallest 1G droplet for our mining machine.
 
 ## The More Powerful Camellia (CML) Seeds Are for Mining
 Note that Type C CML are not allowed to host TApps. You can setup miners for these to earn public service rewards (like remote attestation) though the ROI will likely not be worth the cost. Type C CML seeds are probably best used for either securing TEA loans or for staking into other mining machines.
@@ -7,7 +7,7 @@ Note that Type C CML are not allowed to host TApps. You can setup miners for the
 You can plant a type A or type B CML seed into a mining machine to host TApps. Type A or B Camellia seed can be purchased using the [marketplace](https://wallet.teaproject.org/#/auction_store).
 
 ## Plant Your Newly Purchased Seed into a Mining Machine
-You'll need a mining machine to plant your CML seeds into. This guide will use [Digitalocean's](https://digitalocean.com) 1GB droplet with Ubuntu 20.04 as the operating system.
+You'll need a mining machine to plant your CML seeds into. This guide will use [DigitalOcean's](https://digitalocean.com) 1GB droplet with Ubuntu 20.04 as the operating system.
 
 #### Create your droplet
 
@@ -100,3 +100,6 @@ cd ..
 rmdir delegator-resources/
 ```
 - You can now run the shell script provided in the TEA browser wallet to setup your miner.
+
+#### Video Guide
+A video tutorial of setting up a mining machine on DigitalOcean is [available on YouTube](https://www.youtube.com/watch?v=BejPdzbwkko)
