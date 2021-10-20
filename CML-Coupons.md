@@ -1,6 +1,11 @@
-# CML coupons are no longer free
+# CML Coupons Will Not Be Used Starting in Epoch 5
+Contestants will need to do the following to obtain Camellia seeds:
+- Borrow COFFEE and exchange into TEA.
+- Use their TEA to purchase CML seeds in the [Marketplace](https://wallet.teaproject.org/#/auction_store).
 
-Those registering before the start of the contest can still apply for CML coupons. But these users still need to pay COFFEE when redeeming their coupons. The price will be as follows:
+# Costs of Redeeming CML Coupons
+
+In epoch 4, those who registered before the start of the contest could still apply for CML coupons. But these users still need to pay the following amount of COFFEE when redeeming their coupons:
 
 - Type A: 2000 COFFEE
 - Type B: 1000 COFFEE
