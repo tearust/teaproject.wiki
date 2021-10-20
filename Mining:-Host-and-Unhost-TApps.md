@@ -9,21 +9,21 @@ Available actions are in green, unavailable actions are greyed out.
 
 > _Is there any cost to hosting or unhosting a TApp?_
 
-Currently there is no cost to hosting or electing to unhost a TApp you've previously hosted.
+Although there is no cost for hosting or unhosting a TApp, you must provide a 100T good-faith deposit. If your miner goes offline and stays offline for 1000 blocks, then your deposit will be forfeited.
 
 > _How many TApps can I host with my CML mining machine?_
 
 The number of TApps that a mining machine can host depends on the existing TApps it's already hosting. Specifically, the **host performance requirement** number for every TApp a machine hosts is subtracted from the machine's current performance metric to get the remaining performance possible to host more TApps.
 
-For example, if a C seed machine is at 3500 performance and hosts a machine with a minimum performance requirement of 1000, then the machine only has 2700 left to host other TApps. If this machine were to host 3 **1000 minimum performance** TApps, it would then only have enough power left to host 1 more **500 minimum performance** TApp.
+For example, if a B seed machine is at 9500 performance and hosts a TApp with a minimum performance requirement of 2000, then the machine only has 7500 power left to host other TApps.
 
 > _Can I host the same TApp twice to make double the rewards?_
 
 No, a CML mining machine can only host any particular TApp once.
 
-> Hosting TApps is just another way to make TEA income for miners. What if I don't want to host TApps, how much TEA can I make just by doing regular mining?
+> Hosting TApps is just another way to make TEA income for miners. What if I don't want to host TApps? How much TEA can I make just by doing regular mining?
 
-This "regular mining" means that you start mining your CML by planting it into a mining machine but don't bother hosting any TApps. In this case, your mining CML will only run public services like **remote attestation** (RA) which doesn't make much money. The blockchain will randomly select a node to run the RA function against another randomly selected TEA node. Due to the randomness, it's very hard to predict how much you'll earn by simply running RA. The amount you earn from public services like RA when the actual TEA network is up and running is hard to predict:
+This "regular mining" means that you start mining your CML by planting it into a mining machine but don't host any TApps. In this case, your mining CML will only run public services like **remote attestation** (RA) which doesn't make much money. The blockchain will randomly select a node to run the RA function against another randomly selected TEA node. Due to the randomness, it's very hard to predict how much you'll earn by simply running RA. The amount you earn from public services like RA when the actual TEA network is up and running is hard to predict:
 
 - The more TEA nodes there are running, the less chances your particular node is selected. This is just simple math.
 - The RA selection process is not completely random: more powerful machines with a higher number of staking slots have a higher chance of being selected compared to newer, lower-performance, and sparsely-staked CML machines.
