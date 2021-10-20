@@ -3,9 +3,9 @@ Besides public service mining and staking (e.g. remote attestation), users can t
 1. You can be an investor of a TApp by buying into its bonding curve and investing in the project.
 2. You can host a TApp using your mining CML to earn a hosting fee. Just like Amazon charges you a cloud hosting fee, you're paid this fee when your machine works as a miner to provide the cloud infrastructure.
 
-During the mining contest, some TApps will represent a particular YouTube video. A non-playing character (NPC) account will check which YouTube videos had the most increase in views for each day and execute a consume action to benefit these videos' bonding curves commensurate with their increase in views. These regular tipping rounds increase the price as well as the supply of the token. In other words, the tokens you buy for any particular YouTube video's TApp will likely increase the more popular the video becomes. 
+During the mining contest, some TApps will represent a particular YouTube video. A non-playing character (NPC) account will check the YouTube videos' increase in views for every 1000 blocks and execute a consume action to benefit these videos' bonding curves commensurate with their increase in views. These regular tipping rounds increase the price as well as the supply of the token. In other words, the tokens you buy for any particular YouTube video's TApp will likely increase the more popular the video becomes. 
 
-When a consumer pays to use this YouTube TApp, the funds will be distributed based on the bonding curve's predefined logic. This also holds true for the expenses, such as paying for hosting fees.
+These tipping round "consume actions" are meant to mimic how a consumer would pay TEA to use this YouTube TApp: the consumer pays with TEA and these funds are distributed based on the bonding curve's predefined logic. This also holds true for the expenses, such as paying for hosting fees.
 
 The bonding curve is constantly changing. Every consumption and expense event will make the price (and supply) change a bit.
 
@@ -29,17 +29,18 @@ The TEA they spend on the TApp is used to buy its TApp token. These newly minted
 
 Investors who own a TApp's token are stakeholders in that app. They're like stock holders own some percentage of the project and receive a dividend every time the TApp is used.
 
-#### Expense Action
-On the other hand, when the TApp pays the hosting fee to miners, this is called an "expense". This is the opposite operation of "consume": the TApp will sell the TApp token for TEA to pay for hosting services. The token comes from all TApp token holders, which will cause their token balance to decrease.
+#### Expense Action (Only Relevant for Fixed Hosting Cost TApps)
+
+TApp creators can choose to use a fixed hosting fee model where the hosting costs to miners is met by selling the TApp's tokens for TEA tokens. When the TApp pays the hosting fee to miners, this is called an "expense". This is the opposite operation of "consume": the TApp will sell the TApp token for TEA to pay for hosting services. The token comes from all TApp token holders, which will cause their token balance to decrease.
 
 There is a chance that a TApp is not popular and cannot earn enough money from consumers to support its payment to miners. In this case, the TApp's token price and total supply will drop to zero. This would be the death of the TApp. Of course, investors lose all of their investment in this scenario so choose your TApp tokens wisely.
 
-TApp creators can choose to use a fixed hosting fee model where the consume and expense dynamics which are as described above. There's also an option where hosts share TApp token revenue when the TApp does well but doesn't receive anything otherwise. This payout model has no expenses and potentially unlimited upside for miners. The only drawback is that there's no guaranteed regular payouts for miners using the TApp token revenue model for hosts.
+There's also an option for TApp creators where hosts share TApp token revenue when the TApp does well but doesn't receive anything otherwise. This payout model has no expenses and potentially unlimited upside for miners. The only drawback is that there's no guaranteed regular payouts for miners using the TApp token revenue model for hosts.
 
 #### Epoch 5 Consume Actions
 In epoch 5, the consume action automatically happens every 1000 blocks. The following amount of TApp tokens are purchased and distributed to hosters and TApp token investors according to the following formula:
 
-- YouTube TEAfluencer TApp:  100T worth of tokens per view, max of 2500T per 1000 blocks. Minimum of 5T per 1000 blocks.
-- Twitter TEAfluencer TApp:  100T worth of tokens per retweet, max of 2500T per 1000 blocks. Minimum of 5T per 1000 blocks.
+- YouTube TEAfluencer TApp:  100T worth of tokens per view, max of 2500T per 1000 blocks. Minimum of 10T per 1000 blocks.
+
 
 
