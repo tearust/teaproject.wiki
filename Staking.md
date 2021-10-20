@@ -1,0 +1,15 @@
+# Staking Percentages
+Note that starting with epoch 5, miners will earn a larger share of the TApp hosting and public service mining rewards: 
+- 50% will go to the miner
+- 50% will be split between the miner and stakers. This staker group also includes the miner staking at the 0 index slot.
+
+For example, let's say the address ending in **NNP9** is mining with CML 298. That machine has 1 staker, the address ending in **YfLd**. Here's what the staking distribution looks like:
+
+<img width="1086" alt="Screen Shot 2021-10-19 at 5 49 06 PM" src="https://user-images.githubusercontent.com/86096370/138010022-09c65996-7852-48ed-9451-fd70959fb872.png">
+
+Let's say there are 100T worth of mining rewards to be divvied up betweeen miner and stakers for CML 298. Noting that 50% of 100T is 50T, the mining rewards are distributed as follows:
+
+- **NNP9** earns 50T for the miner's share.
+- For the stakers' share of the 50T, **NNP9** earns 70.711% of 50T and **YfLd** earns 29.289% of 50T.
+
+So in total, **NNP9** earns (50T + 35.3555T) = 85.3555T and **YfLd** earns 14.6445T of the 100T mining rewards for that round.
