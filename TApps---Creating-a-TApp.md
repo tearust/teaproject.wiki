@@ -59,10 +59,10 @@ If the miner unhosts the TApp, the performance value will be returned to the CML
 
 # TApps Topic List
 
-Everyone can create TApps, but the topics (the Youtube or Twitter links) have to be in the sudo list.
+Everyone can create TApps, but the topics (the Youtube video) has to be in the sudo list.
 Every link can be used by only one TApp. If all links are used by other TApps, you'll have to wait until any of them die or new links are added to the list.
 
-- All topic in the list have to be preapproved by sudo. They must relate to and promote the TEA project on their social media network.
+- All topic in the list have to be preapproved by the sudo account and  must relate to and promote the TEA project.
 
 - Anyone can propose new links in our Telegram channel. If it gets approved, the proposer has priority in creating this TApp.
 
