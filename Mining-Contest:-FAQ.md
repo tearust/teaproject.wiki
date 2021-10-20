@@ -2,12 +2,12 @@ This an FAQ for the TEA Project's mining contest. You can find the latest rules 
 
 #### How are the assets evaluated?
 
-Your total T currency + your total COFFEE valued in USD + your future one week income (based on mining productivity) + value of your TApp tokens - your debt.
+Your total T currency + your total COFFEE valued in USD + value of your TApp tokens - your debt.
 This calculation is converted to TEA at the current exchange rate and posted to the leader board. The winners will be those with the highest value of assets in their wallet at the end of the epoch.
 
 #### How many winners will be chosen per epoch?
 
-The winning contestants will be everyone who has earned more in assets beyond a certain cutoff point. The cutoff point will be selected in such a way that there will be multiple winners but not everybody who enters the contest will win.
+The winning contestants will be everyone who has earned more in assets beyond a certain cutoff point. The cutoff point will be selected in such a way that there will be multiple winners but not everybody who enters the contest will win. For example, in epochs 3 - 5, the cutoff was set at the top 20 finishers.
 
 #### How do you distribute the award?
 
@@ -15,7 +15,7 @@ At the end of each epoch, the winners will be sent a proportion of the USDT awar
 
 When we distribute USDT to the winners, winners are responsible for gas fee; if winning USDT amount is smaller than the gas fee, no USDT will be distributed.
 
-Starting with epoch 3, we have begun distributing rewards using the Binance Smart Chain. This makes gas costs negligible (usually less than $.40) but will require contestants to switch their wallets to the Binance Smart Chain network to receive their USDT reward. The contract address of USDT on BSC is 0x55d398326f99059ff775485246999027b3197955
+Starting with epoch 3, we have begun distributing rewards using the Binance Smart Chain. This makes gas costs negligible (usually less than $.25) but will require contestants to switch their wallets to the Binance Smart Chain network to receive their USDT reward. The contract address of USDT on BSC is 0x55d398326f99059ff775485246999027b3197955
 
 #### Each contest lasts for one epoch - how long is an epoch?
 
@@ -37,7 +37,7 @@ Yes an email is a required field on the signup form. This is also how you'll be 
 
 #### After an epoch, let's say my share of the award is calculated to be less than 1 USDT, do I still get the award?
 
-Your award amount is net of the gas fee to send you your reward. If gwei is low enough, you will still get something it even if your due reward is less than 1 USDT. That said, the miners who've accumulated assets past the cutoff point will share in that round's award and it's highly unlikely to ever be that small.
+Your award amount is net of the gas fee to send you your reward. If gwei is low enough, you will still get something it even if your due reward is less than 1 USDT.
 
 #### Is there any front runners? how can we start at the same time to be fair?
 
@@ -53,15 +53,11 @@ We reserve the right to blacklist contestants that try to cheat using multiple a
 
 #### Are the TEA and COFFEE in the contest real tokens?
 
-No, they are part of the simulation. COFFEE is a fictitious alternative to TEA that you may exchange your tokens into and designed to gauge how well an alternative interest-earning asset would compare to your mining profits. **Note** that the COFFEE interest rate can fluctuate throughout the competition. Even though these two coins are fictitious for the purposes of our mining contest, the USDT rewards at the end of the contest are real though.
+No, they are part of the simulation. COFFEE is a fictitious alternative to TEA that you may exchange your tokens into and designed to gauge how well an alternative interest-earning asset would compare to your mining profits. **Note** that the COFFEE interest rate can fluctuate throughout the competition. Even though these two coins are fictitious for the purposes of our mining contest, the USDT rewards at the end of the contest are real.
 
 #### Are the mining machines real?
 
-No they are simulated. You don't need an actual mining machine to participate in the contest.
+No they are simulated. But starting in epoch 5, we will require miners to secure an actual machine to participate as a miner in the contest. Contestants not able to secure mining hardware can still stake their CML to mining machines to share in the profit.
 
 The TEA Project requires mining machines to have TPM chips on-board and run a specially designed NixOS. At this early stage, you cannot use your existing PC for mining even though your PC already has a TPM chip on the motherboard. Initially, AWS Nitro will be the first approved mining machine. The next available will be IoT mining machines such as a customized Raspberry Pi.
-
-Setting up AWS Nitro is not only complicated but also expensive. We designed a simulator in our mining contest so that contestants don't need to setup and pay for their mining machines. They only need to click "plant".
-
-In real mining, the wallet is the same but the difference happens right before you click "Plant". There is a terminal in the UI showing the commands that need to be run on your AWS Nitro machine . Of course, you will need to customize your AWS machine setup before you can run the given commands. That will not be the focus of this first stage mining contest and the core setup steps will be explained in detail before we open public mining.
 
