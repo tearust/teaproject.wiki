@@ -1,9 +1,5 @@
 ## Competitor's Guide to Getting Started
-Competitors can join the contest in different ways depending on when they sign up:
-1. _Before the start of the contest_: Contestants should use the the signup form linked below.
-2. _While contest is in progress_: Contestants should send a message on [Telegram](https://t.me/teaprojectorg) indicating they want to join. Note that no seed coupons will be issued to contestants joining while the contest is in progress.
-
-The first step to entering the mining contest is to sign up for Camellia (CML) seed coupons. You can sign up for these before the start of each epoch using the following form:
+Competitors can join the contest using the the signup form linked below:
 
 | Epoch  | Signup Form |
 | ------------- | ------------- |
@@ -35,7 +31,9 @@ Please keep your private key secret. During the preview stage, tokens in this ac
 Because TEA is only generated from mining rewards and contestants are all joining at the beginning, there's no TEA yet in the system. There are two ways to pay for the TEA necessary to secure the first stake of a mining machine:
 
 - We have a Genesis bank that issues contestants loans for 500T per CML pledged as collateral to cover the cost of the necessary staking slot. 
-- Contestants can convert some of there borrowed COFFEE into TEA at the prevailing exchange rate.
+- Contestants can borrow COFFEE and convert it into TEA at the prevailing exchange rate.
+
+After obtaining TEA funds, you can now buy some CML seeds on [the marketplace](https://wallet.teaproject.org/#/auction_store).
 
 ## TEA Browser Wallet Functions
 
@@ -53,7 +51,7 @@ Staking is a method similar to mining that can generate income for a contestant.
 
 ![](https://github.com/tearust/tea-docs/blob/main/res/Try_the_demo/demo-cml.png?raw=true)
 
-You can either select one of your non-staked and defrosted CML for staking, or leave the CML unselected and the system will automatically take 1000 TEA for your staked amount. The slot index is a slippage tolerance setting and can be safely ignored for now:
+You can either select one of your non-staked and defrosted CML for staking, or leave the CML unselected and the system will automatically take 1000 TEA for your staked amount. 
 
 ![](https://github.com/tearust/tea-docs/blob/main/res/Try_the_demo/demo-staking.png?raw=true)
 
