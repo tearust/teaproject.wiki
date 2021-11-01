@@ -6,7 +6,7 @@ Competitors can join the contest using the the signup form linked below:
 | Epoch 2.1  | _Completed_  |
 | Epoch 3  | _Completed_  |
 | Epoch 4  | _Completed_  |
-| Epoch 5  | [Form](https://forms.gle/Nh4vfRXEpcYK7K1B8) |
+| Epoch 5  | _Completed_ |
 
 Coupons are accessible from the TEA browser wallet: https://wallet.teaproject.org
 
