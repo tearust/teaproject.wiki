@@ -8,8 +8,6 @@ Competitors can join the contest using the the signup form linked below:
 | Epoch 4  | _Completed_  |
 | Epoch 5  | _Completed_ |
 
-Coupons are accessible from the TEA browser wallet: https://wallet.teaproject.org
-
 Competitors will need to first install the polkadot{.js} extension and setup a wallet account.
 
 #### Install the Polkadot{.js} Extension 
