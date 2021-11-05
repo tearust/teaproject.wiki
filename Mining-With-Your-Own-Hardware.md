@@ -12,6 +12,7 @@ You can use a type A or type B CML-planted mining machine to not only earn publi
 - **For A or B-planted CML mining machines**: A machine with a publicly-reachable IP address. You can use your home computer (provided you have shell access to run docker and have [a way to get an IP address](https://help.edovia.com/hc/en-us/articles/115010872388-Making-your-computer-reachable-remotely-without-Screens-Connect) that is reachable from the outside world). For most people it will be easiest to use a cloud virtual server provider. C-planted CML mining machines don't always need to be reachable 24/7 so can be run from home computers behind residential routers.
 - Minimum ram requirement for mining machine = 2gb.
 - Your machine must be able to run the mining machine installation script which requires a Unix subsystem. The script has been tested successfully on Ubuntu versions 18.04, 20.04, and 21.04. It will probably run on other Ubuntu versions as well. Note that because qemu emulation is used by the script, an X86 architecture is expected so it won't run on M1 Macs.
+- A Polkadot wallet account generated with the Polkadot{.js} browser extension. Each mining machine will have a wallet account separate from the user's main wallet.
 
 The following guide will use [DigitalOcean's](https://digitalocean.com) 2GB droplet with Ubuntu 20.04 as the operating system. 
 #### Create your droplet
