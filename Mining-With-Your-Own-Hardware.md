@@ -1,14 +1,19 @@
 ## How to Mine With Your Own Hardware
-Starting in epoch 5, contestants will use their own hardware to mine on the TEA network. You can use your home computer (provided you have shell access to run docker and have [a way to get an IP address](https://help.edovia.com/hc/en-us/articles/115010872388-Making-your-computer-reachable-remotely-without-Screens-Connect) that is reachable from the outside world). For most people it will be easiest to use a cloud virtual server provider. In this guide we'll use [DigitalOcean's](https://digitalocean.com) smallest 1G droplet for our mining machine.
+Contestants can now use their own computer hardware to mine on the TEA network. This will require running an installation script to setup your mining script as well as a public IP if you are mining with an A or B CML-planted machine.
 
 ## The More Powerful Camellia (CML) Seeds Are for Hosting TApps
-Note that Type C CML are not allowed to host TApps. You can setup miners for these to earn public service rewards (like remote attestation). Type C planted mining machines will cost 500 COFFEE in epoch 5 - you won't have to actually setup a physical mining machine to mine with a type C Camellia seed. Besides mining, type C CML seeds can also be used for securing TEA loans and staking into other mining machines.
+Note that Type C CML are not allowed to host TApps. You can setup miners for these to earn public service rewards (like remote attestation). Type C planted mining machines will cost 500 COFFEE plus 1000T for the first staking slot. You can use a home computer to setup your type C Camellia mining machine. Besides mining, type C CML seeds can also be used for securing TEA loans and staking into other mining machines.
 
-You can plant a type A or type B CML seed into a mining machine running Ubuntu. In epoch 5 there won't be any type A CML available for sale. Type B Camellia seeds can be purchased through the [marketplace](https://wallet.teaproject.org/#/auction_store). So if you want to host TApps in epoch 5, you'll need to purchase a B CML seed and plant it into a machine running Ubuntu with a publicly-accessible IP address.
+You can use a type A or type B CML-planted mining machine to not only earn public service mining rewards but also host TApps. In epoch 6 there won't be any type A CML available for sale. Type B Camellia seeds can be purchased through the [marketplace](https://wallet.teaproject.org/#/auction_store). So if you want to host TApps in epoch 6, you'll need to purchase a B CML seed and plant it into a machine with a publicly-accessible IP address.
 
 ## Plant Your Newly Purchased Seed into a Mining Machine
-You'll need a mining machine to plant your CML seeds into. This guide will use [DigitalOcean's](https://digitalocean.com) 1GB droplet with Ubuntu 20.04 as the operating system.
 
+### Minimum Mining Machine Requirements
+- **For A or B-planted CML mining machines**: A machine with a publicly-reachable IP address. You can use your home computer (provided you have shell access to run docker and have [a way to get an IP address](https://help.edovia.com/hc/en-us/articles/115010872388-Making-your-computer-reachable-remotely-without-Screens-Connect) that is reachable from the outside world). For most people it will be easiest to use a cloud virtual server provider. C-planted CML mining machines don't always need to be reachable 24/7 so can be run from home computers behind residential routers.
+- Minimum ram requirement for mining machine = 2gb.
+- Your machine must be able to run the mining machine installation script which requires a Unix subsystem. The script has been tested successfully on Ubuntu versions 18.04, 20.04, and 21.04. It will probably run on other Ubuntu versions as well. Note that because qemu emulation is used by the script, an X86 architecture is expected so it won't run on M1 Macs.
+
+The following guide will use [DigitalOcean's](https://digitalocean.com) 2GB droplet with Ubuntu 20.04 as the operating system. 
 #### Create your droplet
 
 <img width="1040" alt="_12" src="https://user-images.githubusercontent.com/86096370/137818245-23ef2364-671e-4a39-8965-5b49a0304c49.png">
