@@ -25,9 +25,9 @@ The following guide will use [DigitalOcean's](https://digitalocean.com) 2GB drop
 
 #### Choose the droplet plan
 
-A 1GB droplet with shared CPU will work fine for our mining machine:
+We'll choose a 2GB droplet with shared CPU for our mining machine:
 
-<img width="936" alt="_14" src="https://user-images.githubusercontent.com/86096370/137818253-db436787-a75a-437b-8955-cdca84be7d5b.png">
+<img width="967" alt="Screen Shot 2021-11-05 at 3 34 04 PM" src="https://user-images.githubusercontent.com/86096370/140590339-065a0235-e5f3-4fa5-be93-5aaaa1aa07a5.png">
 
 #### Choose a datacenter
 
@@ -40,7 +40,7 @@ Using ssh key authentication is more secure method of authentication. The follow
 
 #### After creating your droplet, copy its IP address:
 
-<img width="935" alt="_11" src="https://user-images.githubusercontent.com/86096370/137818242-c8309ffd-8d20-427c-8f22-7ea9b1c7cab7.png">
+<img width="732" alt="Screen Shot 2021-11-05 at 3 33 08 PM" src="https://user-images.githubusercontent.com/86096370/140590338-999e13cb-dea8-4710-9c1e-b448722876ea.png">
 
 You can now login to your remote droplet using the terminal application on your home computer:
 `ssh root@ipaddress`
@@ -49,7 +49,7 @@ It will prompt you to enter your password if you're using password authenticatio
 
 Your first login will also ask `Are you sure you want to continue connecting (yes/no/[fingerprint])?` to which you can answer `yes`.
 
-#### Plant your A or B CML seed
+#### Plant your Your B CML seed
 
 <img width="1150" alt="St-1" src="https://user-images.githubusercontent.com/86096370/137788027-63f90793-f89d-43a5-808f-22bdb74bc6a7.png">
 
