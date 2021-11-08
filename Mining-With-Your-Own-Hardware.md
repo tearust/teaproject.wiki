@@ -85,9 +85,10 @@ The success link is confirmation that your miner was installed correctly. Click 
 <img width="1101" alt="St-7" src="https://user-images.githubusercontent.com/86096370/137788054-7e218b4c-c60e-4705-a5cd-6ae52366f654.png">
 
 ## You Can Now Host TApps With Your TEA Mining Machine
-Visit [the TApps list](https://wallet.teaproject.org/#/tapps_list) to find a TApp you want to host. Note that starting with epoch 5, miners will earn a larger share of the TApp and public service mining rewards: 
-- 50% will go to the miner
-- 50% will be split between the miner and stakers. This staker group also includes the miner staking at the 0 index slot.
+Visit [the TApps list](https://wallet.teaproject.org/#/tapps_list) to find a TApp you want to host. Miners earn a larger share of the TApp and public service mining rewards compared to stakers: 
+
+- 50% of the mining rewards will go to the miner.
+- 50% of the rewards will be split between the miner and stakers. This staker group also includes the miner staking at the 0 index slot.
 
 For example, let's say the address ending in **NNP9** is mining with CML 298. That machine has 1 staker, the address ending in **YfLd**. Here's what the staking distribution looks like:
 
@@ -99,7 +100,6 @@ Let's say there are 100T worth of mining rewards to be divvied up betweeen miner
 - For the stakers' share of the 50T, **NNP9** earns 70.711% of 50T and **YfLd** earns 29.289% of 50T.
 
 So in total, **NNP9** earns (50T + 35.3555T) = 85.3555T and **YfLd** earns 14.6445T of the 100T mining rewards for that round.
-
 
 ## Managing Your TEA Mining Machine
 If you need to temporarily stop (or restart) your mining machine, execute the following commands while you're in the `delegator-resources` directory:
