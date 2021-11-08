@@ -1,6 +1,6 @@
 # Miners Must Setup Their Own Hardware
 
-Contestants will need to pay the initial 1000 TEA stake (or 1 staked CML) to start mining as well as a mining machine. Going forward, this is what’s needed to start a mining machine:
+To start mining, contestants will need the following:
 
 - A defrosted CML seed to plant into the mining machine. Contestants should stick with A or B CML as C seeds won't be able to host TApps.
 - 1000 TEA for the initial staking slot.
