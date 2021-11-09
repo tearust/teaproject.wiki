@@ -9,13 +9,19 @@ The TEA Project is now taking sign ups for our mining competition. Participants 
 - [Getting started checklist](https://github.com/tearust/teaproject/wiki/Mining-Contest:-Competitor's-Checklist) including sign up form.
 - [Mining contest FAQ](https://github.com/tearust/teaproject/wiki/Mining-Contest:-FAQ)
 
-## Epoch 5 
-Epoch 5 expands on the ability of contestants to create their own TApps to include the ability to run their own mining machines. Here are some topics with up to date information relevant to epoch 5:
+## Epoch 6 
+Epoch 6 does away with **COFFEE** funding, requiring contestants to pay to purchase CML seeds. Epoch 4 added the ability of contestants to create their own TApps. Epoch 5 made it so that people need to use their own mining machines. 
 
-- [COFFEE Loans](https://github.com/tearust/teaproject/wiki/COFFEE-Loans) are still necessary for initial funds along with [Genesis TEA loans](https://github.com/tearust/teaproject/wiki/Genesis-TEA-Loans). 
-- [CML Coupons](https://github.com/tearust/teaproject/wiki/CML-Coupons) will no longer be used in epoch 5 - contestants will need to exchange COFFEE funds into TEA and purchase CML seeds on the [Marketplace](https://wallet.teaproject.org/#/auction_store).
-- [Mining](https://github.com/tearust/teaproject/wiki/Mining) now includes [setting up actual mining hardware](https://github.com/tearust/teaproject/wiki/Mining-With-Your-Own-Hardware).
-- C CML seeds can only earn public service rewards and will not be powerful enough to host TApps.
+In epoch 6:
+
+- [COFFEE Loans](https://github.com/tearust/teaproject/wiki/COFFEE-Loans) are no longer necessary for initial funds - TEA is the only currency. Contestants will purchase CML coupons redeemable for seeds using their own crypto and can use [Genesis TEA loans](https://github.com/tearust/teaproject/wiki/Genesis-TEA-Loans) to obtain TEA funds necessary for staking slots and interacting with TApps. 
+- [Mining](https://github.com/tearust/teaproject/wiki/Mining) involves [setting up actual mining hardware](https://github.com/tearust/teaproject/wiki/Mining-With-Your-Own-Hardware).
+- C CML seeds are not powerful enough to host TApps, but they can earn public service rewards by verifying B CML machines' availability. An added benefit of running a C CML miner is that there's no need for a public IP and there's therefore no need to rent a cloud server. A typical home computer with a residential internet connection is sufficient to mine with a Type C CML.
+- [PoS staking and mining](https://support.polkadot.network/support/solutions/articles/65000168057-how-do-i-stake-nominate-on-polkadot-) are possible in layer-1, the same as Polkadot. Miners wishing to earn through PoS can [use this url](https://polkadot.js.org/apps/?rpc=wss%3A%2F%2Fwallet.teaproject.org%2Fwss1#/staking).
+- There's a new TApp, the TeaParty app. Anyone can create a TeaParty app and become a host of a TEA table. The host can invite other contestants to join their table to chat. The contest rounds will tip based on how many messages are in your table.
+- Contestants can now transfer funds and [CML Coupons](https://github.com/tearust/teaproject/wiki/CML-Coupons).
+- A negative balance is no longer possible because there's no COFFEE debt.
+- All contestants can share a portion of the $2000 total rewards. There is no longer a limit of only the top 20 finishers.
 
 ## TEA Project Social Media Links
 
