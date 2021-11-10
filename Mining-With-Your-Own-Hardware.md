@@ -70,10 +70,9 @@ You'll need to fill in the machine id, Polkadot wallet address (SSS8), and the m
 
 <img width="1129" alt="Screen Shot 2021-11-09 at 6 41 12 PM" src="https://user-images.githubusercontent.com/86096370/141040357-1b056c36-fa58-427d-8627-1a0d6a17cb50.png">
 
-
 #### Click the copy script button to copy the install script command to your clipboard
 
-<img width="1161" alt="St-3" src="https://user-images.githubusercontent.com/86096370/137788041-9964cd98-962b-4375-ba57-c1bb913dc784.png">
+<img width="1221" alt="Screen Shot 2021-11-09 at 6 48 50 PM" src="https://user-images.githubusercontent.com/86096370/141040689-a0b62700-a629-4988-8f1d-4e63d0efcb4f.png">
 
 #### Use your terminal application to ssh into your droplet and run the installation script
 
@@ -115,7 +114,23 @@ Let's say there are 100T worth of mining rewards to be divvied up betweeen miner
 
 So in total, **NNP9** earns (50T + 35.3555T) = 85.3555T and **YfLd** earns 14.6445T of the 100T mining rewards for that round.
 
-## Managing Your TEA Mining Machine
+## Managing Your TEA Mining Machine from the CML Info Page
+You can manage your active CML mining machine by clicking on its ID in your wallet:
+
+<img width="1210" alt="camellia_id" src="https://user-images.githubusercontent.com/86096370/141043039-b24c67fa-1cc0-45b0-b1ca-ecfebcab4959.png">
+
+These are the options you have available:
+
+<img width="1130" alt="camellia_options" src="https://user-images.githubusercontent.com/86096370/141043047-731de60f-3fca-4f28-9cd7-76733de77be7.png">
+
+- **Migrate miner** - Use this button to migrate your CML to a new machine (e.g. your old machine provider has unreliable uptime). The machine will have to be shut down first before this button becomes active. Note that if you sell your CML, the new miner has to run this command to migrate the CML to their own machine. 
+- **Start miner** - Start up a previously stopped miner.
+- **Shut down miner** - Shut down an active miner.
+- **Resume miner**  
+- **Apply to be a blockchain validator** - - [PoS staking and mining](https://support.polkadot.network/support/solutions/articles/65000168057-how-do-i-stake-nominate-on-polkadot-) are possible in layer-1, the same as Polkadot. Miners wishing to earn through PoS can click this button which will take them to [this url](https://polkadot.js.org/apps/?rpc=wss%3A%2F%2Fwallet.teaproject.org%2Fwss1#/staking).
+
+
+## Managing Your TEA Mining Machine From The Command Line
 If you need to temporarily stop (or restart) your mining machine, execute the following commands while you're in the `delegator-resources` directory:
 
 - To stop your mining machine: `docker-compose down`
@@ -134,7 +149,5 @@ rm -rf .*
 cd ..
 rmdir delegator-resources/
 ```
-- You can now run the shell script provided in the TEA browser wallet to setup your miner.
-
 #### Video Guide
 A video tutorial of setting up a mining machine on DigitalOcean is [available on YouTube](https://www.youtube.com/watch?v=BejPdzbwkko)
