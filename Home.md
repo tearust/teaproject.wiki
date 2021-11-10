@@ -1,6 +1,6 @@
 # Welcome to the TEA Project's Wiki
 
-## Announcements
+# Announcements
 
 [![Mining contest](https://user-images.githubusercontent.com/86096370/129148347-fd5c7b2c-fe25-4f8f-8b2a-ae312d5bae26.png?raw=true)](https://github.com/tearust/teaproject/wiki/Mining-Contest:-Competitor's-Checklist)
 
@@ -9,7 +9,7 @@ The TEA Project is now taking sign ups for our mining competition. Participants 
 - [Getting started checklist](https://github.com/tearust/teaproject/wiki/Mining-Contest:-Competitor's-Checklist) including sign up form.
 - [Mining contest FAQ](https://github.com/tearust/teaproject/wiki/Mining-Contest:-FAQ)
 
-## Epoch 6 
+# Epoch 6 
 Epoch 6 does away with **COFFEE** funding, requiring contestants to pay to purchase CML seeds. Epoch 4 added the ability of contestants to create their own TApps. Epoch 5 made it so that people need to use their own mining machines. 
 
 In epoch 6:
@@ -24,7 +24,17 @@ In epoch 6:
 - A negative balance is no longer possible because there's no COFFEE debt.
 - All contestants can share a portion of the $2000 total rewards. There is no longer a limit of only the top 20 finishers.
 
-## TEA Project Social Media Links
+# Epoch 6 - CML prices
+CML can now be purchased directly by contestants. The pricing is as follows:
+
+CML seeds  | Price  | Discount from full price
+------------------ | -----------------|---------------------------
+2 B CML + 4 C CML | $50 | 28.6%
+1 B CML + 2 C CML | $30 | 14.3%
+1 B CML | $20 | -
+2 C CML | $15 | -
+
+# TEA Project Social Media Links
 
 - [YouTube](https://www.youtube.com/channel/UChYmd52JIe0zTdIdXHLK7WQ)
 - [Twitter](https://twitter.com/teaprojectorg/)
