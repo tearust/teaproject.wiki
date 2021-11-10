@@ -11,7 +11,7 @@ Note that Type C CML are not allowed to host TApps. You can setup miners for the
 # Plant Your Newly Purchased Seed into a Mining Machine
 
 ### Minimum Mining Machine Requirements
-- **For A or B-planted CML mining machines**: A machine with a publicly-reachable IP address. You can use your home computer (provided you have shell access to run docker and have [a way to get an IP address](https://help.edovia.com/hc/en-us/articles/115010872388-Making-your-computer-reachable-remotely-without-Screens-Connect) that is reachable from the outside world). For most people it will be easiest to use a cloud virtual server provider. For C-planted CML mining machines, most home computers running a Unix-distro like Ubuntu should work fine. These C CML machines don't always need to be reachable 24/7 so can be run from home computers behind residential routers.
+- **For A or B-planted CML mining machines**: A machine with a publicly-reachable IP address. You can use your home computer (provided you have shell access to run docker and have [a way to get an IP address](https://help.edovia.com/hc/en-us/articles/115010872388-Making-your-computer-reachable-remotely-without-Screens-Connect) that is reachable from the outside world). For most people it will be easiest to use a cloud virtual server provider. **For C-planted CML mining machines**, most home computers running Ubuntu should work fine. These C CML machines don't always need to be reachable 24/7 so can be run from home computers behind residential routers.
 - Minimum ram requirement for mining machine = 2gb.
 - Your machine must be able to run the mining machine installation script which requires a Unix subsystem. The script has been tested successfully on Ubuntu versions 18.04, 20.04, and 21.04. It will probably run on other Ubuntu versions as well. Note that because qemu emulation is used by the script, an X86 architecture is expected so it won't run on M1 Macs.
 
@@ -54,9 +54,9 @@ Your first login will also ask `Are you sure you want to continue connecting (ye
 
 <img width="1150" alt="St-1" src="https://user-images.githubusercontent.com/86096370/137788027-63f90793-f89d-43a5-808f-22bdb74bc6a7.png">
 
-#### Click "Generate scripts" to create the install commands
+#### Click the copy script button to copy the install script command to your clipboard
 
-<img width="1104" alt="St-2" src="https://user-images.githubusercontent.com/86096370/137790454-ae00badd-3093-4457-b5cd-81982620a853.png">
+<img width="1262" alt="Screen Shot 2021-11-09 at 6 11 56 PM" src="https://user-images.githubusercontent.com/86096370/141036993-e2f8f5a6-f6a7-472c-925a-e7f3e03a78ca.png">
 
 #### Click the clipboard icon to copy the script
 
