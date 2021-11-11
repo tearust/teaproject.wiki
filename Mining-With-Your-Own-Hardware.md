@@ -8,14 +8,18 @@ You can use a type A or type B CML-planted mining machine to not only earn publi
 
 Note that Type C CML are not allowed to host TApps. You can setup miners for these to earn public service rewards (like remote attestation). Type C planted mining machines can be setup on a home computer and will require 1000T for the first staking slot. C CML-planted mining machines don't require a publicly accessible IP addresses. Besides mining, type C CML seeds can also be used for securing TEA loans and staking into other mining machines.
 
-# Plant Your Newly Purchased Seed into a Mining Machine
+# Minimum Mining Machine Requirements - OS
+The mining machine installation scripts were designed to be run on Ubuntu. 
+- **Linux:** The script has been tested successfully on Ubuntu versions 18.04, 20.04, and 21.04 and may run on other Ubuntu versions as well. 
+- **Windows:** [Ubuntu is available as an app](https://www.microsoft.com/en-us/p/ubuntu/9nblggh4msv6?activetab=pivot:overviewtab) from the Microsoft store.
+- **Mac:** Note that because qemu emulation is used by the script, an X86 architecture is expected so it won't run on M1 Macs.
 
-### Minimum Mining Machine Requirements
+# Minimum Mining Machine Requirements - Hardware
 - **For A or B-planted CML mining machines**: A machine with a publicly-reachable IP address. You can use your home computer (provided you have shell access to run docker and have [a way to get an IP address](https://help.edovia.com/hc/en-us/articles/115010872388-Making-your-computer-reachable-remotely-without-Screens-Connect) that is reachable from the outside world). For most people it will be easiest to use a cloud virtual server provider. 
 - **For C-planted CML mining machines**, most home computers running Ubuntu should work fine. These C CML machines don't always need to be reachable 24/7 so can be run from home computers behind residential routers.
 - Minimum ram requirement for mining machine = 2gb.
-- Your machine must be able to run the mining machine installation script which requires a Unix subsystem. The script has been tested successfully on Ubuntu versions 18.04, 20.04, and 21.04. It will probably run on other Ubuntu versions as well. Note that because qemu emulation is used by the script, an X86 architecture is expected so it won't run on M1 Macs.
 
+# Guide to Planting a B CML Seed into a Mining Machine
 The following guide will use [DigitalOcean's](https://digitalocean.com) 2GB droplet with Ubuntu 20.04 as the operating system. Because it has at least 2G of ram and a publicly accessible IP, we will be planting a B CML into this mining machine.
 #### Create your droplet
 
