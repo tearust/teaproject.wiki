@@ -22,7 +22,9 @@ The dialog will require 3 items to be filled out besides the CML ID:
 - The **Machine ID** and **Polkadot wallet (SS88) address** are copied from the last step.
 - The **Miner IP** is from the new machine you are transferring to.
 
-Moving onto the next step, you'll have to copy the shell script command and run it on the terminal of your new mining machine. After the script has finished running (the terminal output finishes with a `docker start completed` message), click the **Migrate** button. 
+Moving onto the final **Migrate** step, you'll have to copy the shell script command and run it on the terminal of your new mining machine. After the script has finished running (the terminal output finishes with a `docker start completed` message), click the **Migrate** button. 
+
+![Screenshot from 2021-11-10 20-02-59](https://user-images.githubusercontent.com/86096370/141237062-55f42031-3ba0-42df-9fff-9f3ab89cc754.png)
 
 ## CML transfer in the event of a sale
 
