@@ -65,7 +65,7 @@ Your first login will also ask `Are you sure you want to continue connecting (ye
 
 Run this command in the terminal of your mining machine. The output the script will give you includes the **machine id** as well as the Polkadot wallet address which you can copy down:
 
-<img width="862" alt="install script" src="http://134.209.69.224/img/step_1.9283c964.jpg">
+![step_1 88826e4b](https://user-images.githubusercontent.com/86096370/141545774-de4e826c-d94e-48ed-a9a7-f6fdfa2345ad.jpg)
 
 After you are done running the initial script on your mining machine, click the **Next step** button in the browser wallet.
 
