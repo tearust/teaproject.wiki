@@ -14,6 +14,8 @@ The mining machine installation scripts were designed to be run on Ubuntu.
 - **Windows:** [Ubuntu is available as an app](https://www.microsoft.com/en-us/p/ubuntu/9nblggh4msv6?activetab=pivot:overviewtab) from the Microsoft store.
 - **Mac:** Note that because qemu emulation is used by the script, an X86 architecture is expected so it won't run on M1 Macs.
 
+For C CML owners on Mac and Windows machines looking to run Ubuntu, Multipass is an easy option to setup Ubuntu easily in different host OS environments. Click over to our [C CML mining using Multipass guide](https://github.com/tearust/teaproject/wiki/Mining-With-Your-Own-Hardware---Virtual-Machines) to learn more.
+
 # Minimum Mining Machine Requirements - Hardware
 - **For A or B-planted CML mining machines**: A machine with a publicly-reachable IP address. You can use your home computer (provided you have shell access to run docker and have [a way to get an IP address](https://help.edovia.com/hc/en-us/articles/115010872388-Making-your-computer-reachable-remotely-without-Screens-Connect) that is reachable from the outside world). For most people it will be easiest to use a cloud virtual server provider. 
 - **For C-planted CML mining machines**, most home computers running Ubuntu should work fine. These C CML machines don't always need to be reachable 24/7 so can be run from home computers behind residential routers.
