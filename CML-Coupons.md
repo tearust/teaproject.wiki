@@ -1,15 +1,6 @@
-# CML Coupons Will Not Be Used Starting in Epoch 5
-Contestants will need to do the following to obtain Camellia seeds:
-- Borrow COFFEE and exchange into TEA.
-- Use their TEA to purchase CML seeds in the [Marketplace](https://wallet.teaproject.org/#/auction_store).
+# CML Coupons Are Issued in Exchange for BUSDT
+Contestants will need to purchase Camellia seeds using BUSDT (Binance Smart Chain) when they sign up for each epoch's mining contest. Note that in exchange for BUSDT, users will receive CML vouchers in return that can be redeemed for seeds. These seeds are only related to the contest and are not the same CML that will exist when the mainnet is live.
 
-# Costs of Redeeming CML Coupons
+Contestants can also use their TEA to purchase CML seeds in the [Marketplace](https://wallet.teaproject.org/#/auction_store). 
 
-In epoch 4, those who registered before the start of the contest could still apply for CML coupons. But these users still need to pay the following amount of COFFEE when redeeming their coupons:
-
-- Type A: 2000 COFFEE
-- Type B: 1000 COFFEE
-- Type C: 500 COFFEE
-
-Users can only redeem their coupons all at once. For example, you cannot redeem one type C seed while keeping your other CML coupons untouched. So when you fill in the registration form, make sure you’re OK paying that much COFFEE upfront for each type of seed. COFFEE can be borrowed by all contestants at an interest rate listed in the TEA browser wallet.
 
