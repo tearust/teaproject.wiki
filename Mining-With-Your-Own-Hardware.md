@@ -103,7 +103,7 @@ The success link is confirmation that your miner was installed correctly. Click 
 
 <img width="1101" alt="St-7" src="https://user-images.githubusercontent.com/86096370/137788054-7e218b4c-c60e-4705-a5cd-6ae52366f654.png">
 
-## You Can Now Host TApps With Your TEA Mining Machine
+# You Can Now Host TApps With Your TEA Mining Machine
 Visit [the TApps list](https://wallet.teaproject.org/#/tapps_list) to find a TApp you want to host. Miners earn a larger share of the TApp and public service mining rewards compared to stakers: 
 
 - 50% of the mining rewards will go to the miner.
@@ -120,7 +120,7 @@ Let's say there are 100T worth of mining rewards to be divvied up betweeen miner
 
 So in total, **NNP9** earns (50T + 35.3555T) = 85.3555T and **YfLd** earns 14.6445T of the 100T mining rewards for that round.
 
-## Managing Your TEA Mining Machine from the CML Info Page
+# Managing Your TEA Mining Machine from the CML Info Page
 You can manage your active CML mining machine by clicking on its ID in your wallet:
 
 <img width="1210" alt="camellia_id" src="https://user-images.githubusercontent.com/86096370/141043039-b24c67fa-1cc0-45b0-b1ca-ecfebcab4959.png">
@@ -138,17 +138,25 @@ These are the options you have available:
 - **Apply to be a blockchain validator** - - [PoS staking and mining](https://support.polkadot.network/support/solutions/articles/65000168057-how-do-i-stake-nominate-on-polkadot-) are possible in layer-1, the same as Polkadot. Miners wishing to earn through PoS can click this button which will take them to [this url](https://polkadot.js.org/apps/?rpc=wss%3A%2F%2Fwallet.teaproject.org%2Fwss1#/staking).
 
 
-## Managing Your TEA Mining Machine From The Command Line
-If you need to temporarily stop (or restart) your mining machine, execute the following commands while you're in the `delegator-resources` directory:
+# Managing Your TEA Mining Machine From The Command Line
+In your _delegator-resources_ directory, there's a script named `tools.sh`. You can use this script file to perform administrative tasks on your mining machine using the following arguments:
 
-- To stop your mining machine: `docker-compose down`
-- After stopping it, you can bring it back online using this command: `docker-compose up -d`
+`tools.sh logs`: Show the current running docker-compose logs
+`tools.sh stop`: Stop docker-compose
+`tools.sh clean`: Clean out legacy data
+`tools.sh health`: Check if current running docker-compose is healthy or not
+`tools.sh restart`: Restart current running docker-compose file. Replaces having to do `docker-compose down` & then `docker-compose up -d`.
 
-Note that your miner being offline could potentially cause TApps to go into **pending** status if it was required for reaching the minimum number of miners for that TApp. Also note that staying offline for 1000 blocks will cause you to lose your mining deposit (100T).
+For example, to clean out the current program files (e.g. a new epoch is starting), you can execute the following commands:
+```
+cd delegator-resources
+./tools.sh stop
+./tools.sh clean 
+```
 
-*If you've already run the script but need to start over from scratch (e.g. a new epoch is starting), follow the direction below to delete the current installation.*
+*If you've already run the installation script but need to start over from scratch, follow the direction below to delete the current installation.*
 
-- Stop the docker container: `docker-compose down`
+- Stop the docker container: `tools.sh stop`
 - Remove all the files in the *delegator-resources/* directory:
 ```
 cd delegator-resources/
@@ -157,5 +165,5 @@ rm -rf .*
 cd ..
 rmdir delegator-resources/
 ```
-#### Video Guide
+# Video Guide
 A video tutorial of setting up a mining machine on DigitalOcean is [available on YouTube](https://youtu.be/ooa8HNvnFsM)
