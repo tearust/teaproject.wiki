@@ -158,4 +158,4 @@ cd ..
 rmdir delegator-resources/
 ```
 #### Video Guide
-A video tutorial of setting up a mining machine on DigitalOcean is [available on YouTube](https://www.youtube.com/watch?v=BejPdzbwkko)
+A video tutorial of setting up a mining machine on DigitalOcean is [available on YouTube](https://youtu.be/ooa8HNvnFsM)
