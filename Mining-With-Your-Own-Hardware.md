@@ -141,11 +141,11 @@ These are the options you have available:
 # Managing Your TEA Mining Machine From The Command Line
 In your _delegator-resources_ directory, there's a script named `tools.sh`. You can use this script file to perform administrative tasks on your mining machine using the following arguments:
 
-`tools.sh logs`: Show the current running docker-compose logs
-`tools.sh stop`: Stop docker-compose
-`tools.sh clean`: Clean out legacy data
-`tools.sh health`: Check if current running docker-compose is healthy or not
-`tools.sh restart`: Restart current running docker-compose file. Replaces having to do `docker-compose down` & then `docker-compose up -d`.
+- `tools.sh logs`: Show the current running docker-compose logs
+- `tools.sh stop`: Stop docker-compose
+- `tools.sh clean`: Clean out legacy data
+- `tools.sh health`: Check if current running docker-compose is healthy or not
+- `tools.sh restart`: Restart current running docker-compose file. Replaces having to do `docker-compose down` & then `docker-compose up -d`.
 
 For example, to clean out the current program files (e.g. a new epoch is starting), you can execute the following commands:
 ```
