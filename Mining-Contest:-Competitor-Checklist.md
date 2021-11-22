@@ -2,13 +2,18 @@
 Competitors can join the contest using the the signup form linked below:
 
 | Epoch  | Signup Form |
-| ------------- | ------------- |
-| Epoch 2.1  | _Completed_  |
-| Epoch 3  | _Completed_  |
-| Epoch 4  | _Completed_  |
-| Epoch 5  | _Completed_ |
+| ------------- | ----------------------- |
+| Epoch 2.1  | _Completed_            |
+| Epoch 3  | _Completed_            |
+| Epoch 4  | _Completed_            |
+| Epoch 5  | _Completed_            |
+| Epoch 6  | [Epoch 6 contest](https://wallet.teaproject.org/#/leader_board) + [Buy CML](https://forms.gle/PYmqMD1fgsR6y2q17) |
 
-If the form is closed, please [visit our Telegram](https://t.me/teaprojectorg) to see when the next contest starts.
+In epoch 6, there are two forms for a contestant to fill in:
+1. The [epoch 6 competitor signup form](https://wallet.teaproject.org/#/leader_board)
+2. The hosted signup form specifically for buying the initial CML necessary to mine, stake, and use for Genesis loans.
+
+If you need any help signing up for the contest, please [visit our Telegram](https://t.me/teaprojectorg) to see when the next contest starts.
 
 Competitors will need to first install the polkadot{.js} extension and setup a wallet account.
 
@@ -27,17 +32,15 @@ Follow the instructions to generate your new key pair.
 
 Please keep your private key secret. During the preview stage, tokens in this account are not real TEA tokens and can only be used on the testnet. But it's still good practice to keep your private key as secure as possible.
 
-##  You Need Some Initial TEA to Participate in the Mining Contest
-Because TEA is only generated from mining rewards and contestants are all joining at the beginning, there's no TEA yet in the system. There are two ways to pay for the TEA necessary to secure the first stake of a mining machine:
+#  You Need Some Initial TEA to Participate in the Mining Contest
+Because TEA is only generated from mining rewards and contestants are all joining at the beginning, there's no TEA yet in the system. Contestants can put some of their CML seeds up for loans in order to get the TEA necessary to secure the first stake of their mining machines. We have a Genesis bank that issues contestants loans for the following amount:
 
-- We have a Genesis bank that issues contestants loans for 500T per CML pledged as collateral to cover the cost of the necessary staking slot. 
-- Contestants can borrow COFFEE and convert it into TEA at the prevailing exchange rate.
-
-After obtaining TEA funds, you can now buy some CML seeds on [the marketplace](https://wallet.teaproject.org/#/auction_store).
+- 1500T per C CML pledged as collateral.
+- 3000T per B CML used as collateral.
 
 ## TEA Browser Wallet Functions
 
-The three ways to generate TEA are either to mine, stake, or invest in TApp tokens. To begin mining, you would plant a CML seed into a TEA mining machine to generate TEA tokens. These machines are currently virtual simulated machines in place of real miners. Look for the little icon here in your CML seed's row to plant your seed into a miner:
+The three ways to generate TEA are either to mine, stake, or invest in TApp tokens. To begin mining, you would plant a CML seed into a TEA mining machine to generate TEA tokens. Look for the little icon here in your CML seed's row to plant your seed into a miner:
 
 ![](https://github.com/tearust/tea-docs/blob/main/res/Try_the_demo/demo-mining-plant.png?raw=true)
 
