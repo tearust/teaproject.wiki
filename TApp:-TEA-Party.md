@@ -11,8 +11,8 @@ From the image above, you can see what the TEA Table interface looks like.
 
 # TEA Party TApps Earn Tips
 During the mining contest epochs, TEA Party-based TApps will earn tips every 1000 blocks during contest rounds. The amount of the consume action is as follows:
-- 1T per message.
-- Maximum tip of 100T per 1000 blocks.
+- 10T per message.
+- Maximum tip of 1000T per 1000 blocks.
 - A minimum of 1T is tipped out every 1000 blocks (in case there are no messages during that block time).
 
 Keep in mind that this amount of TEA tipped out is used to buy the TApp's tokens which is then distributed proportionally to token holders and miners. For more information about tipping rounds, you can read more about that [here](https://github.com/tearust/teaproject/wiki/TApp:-TEAfluencer-Template#tapp-tipping-logic).
