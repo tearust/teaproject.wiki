@@ -11,6 +11,7 @@ Becoming a layer-1 validator is hardware-intensive and requires the following:
 ```
 sudo mkdir -p /opt/data/
 sudo mkdir -p /opt/compose/ 
+```
 
 2. Download the docker file:
 `curl -L https://github.com/tearust/delegator-resources/blob/master/docker-compose.yaml`
@@ -23,19 +24,23 @@ vi docker-compose.yaml
 ```
 
 4. Bring Up the Validator Node
+
 `docker-compose up -d`
 
 5. Generate new keys using `subkey`
 - Use the `--fast` flag to get the dependencies without needing to install the Substrate and Subkey binary:
+
 `curl https://getsubstrate.io -sSf | bash -s -- --fast`
 
 - Install only `subkey`, at a specific version:
+
 `cargo install --force subkey --git https://github.com/paritytech/substrate --version 2.0.1 --locked`
 
 - Generate your key:
-subkey generate
 
-6. Add keys to the keystore
+`subkey generate`
+
+6. Add key to the keystore
 
 Follow the [guide here](https://docs.substrate.io/tutorials/v3/private-network/#add-keys-to-the-keystore) to insert the `grandpa` private key.
 
