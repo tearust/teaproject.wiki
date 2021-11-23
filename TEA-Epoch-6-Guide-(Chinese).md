@@ -8,10 +8,11 @@
 
 <img width="828" alt="3" src="https://user-images.githubusercontent.com/86096370/142958115-b35817f2-b2c8-4284-89be-dd9a95dc3a06.png">
 
-4. [在CML purchase form 中购买CML种子](https://docs.google.com/forms/d/e/1FAIpQLSd8yTynDKxvAvKlUwQew6eWHPzB WxaIP3XUr4dyA7mT-pI16g/viewform)
+4. [在CML purchase form 中购买CML种子](https://docs.google.com/forms/d/e/1FAIpQLSd8yTynDKxvAvKlUwQew6eWHPzBWxaIP3XUr4dyA7mT-pI16g/viewform)
 5. TEAProject会将你购买的CMLcoupons发送到你的钱包，并通过email通知你。 
 6. 收到CML coupons 后，点击Redeem investor coupon，之后你就可以开始种植 CML。
 <img width="799" alt="4" src="https://user-images.githubusercontent.com/86096370/142958116-f55e2aea-bd6b-4d04-9ec1-d27592bae1e9.png">
+
 7. 用户刚开始需要抵押一个CML换取足够的TEA来种植CML。
 <img width="809" alt="5" src="https://user-images.githubusercontent.com/86096370/142958117-d2005903-561d-40a3-ba24-97095ad980fe.png">
 
