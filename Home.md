@@ -8,6 +8,7 @@ The TEA Project is now taking sign ups for our mining competition. Participants 
 
 - [Getting started checklist](https://github.com/tearust/teaproject/wiki/Mining-Contest:-Competitor's-Checklist) including sign up form.
 - [Mining contest FAQ](https://github.com/tearust/teaproject/wiki/Mining-Contest:-FAQ)
+- [Epoch 6 Mining Guide in Chinese](https://github.com/tearust/teaproject/wiki/TEA-Epoch-6-Guide-(Chinese)
 
 # Epoch 6 
 Epoch 6 does away with **COFFEE** funding, requiring contestants to pay to purchase CML seeds. Epoch 4 added the ability of contestants to create their own TApps. Epoch 5 made it so that people need to use their own mining machines. 
