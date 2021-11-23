@@ -10,7 +10,7 @@ Competitors can join the contest using the the signup form linked below:
 | Epoch 6  | [Epoch 6 contest](https://wallet.teaproject.org/#/leader_board) + [Buy CML](https://forms.gle/PYmqMD1fgsR6y2q17) |
 
 In epoch 6, there are two forms for a contestant to fill in:
-1. The [epoch 6 competitor signup form](https://wallet.teaproject.org/#/leader_board)
+1. The [epoch 6 competitor signup form](https://wallet.teaproject.org/#/leader_board) - click on the **Register for competition** button.
 2. The [hosted signup form]((https://forms.gle/PYmqMD1fgsR6y2q17)) specifically for buying the initial CML necessary to mine, stake, and use for Genesis loans.
 
 If you need any help signing up for the contest, please [visit our Telegram](https://t.me/teaprojectorg) to see when the next contest starts.
