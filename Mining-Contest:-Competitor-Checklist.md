@@ -1,4 +1,4 @@
-## Competitor's Guide to Getting Started
+# Competitor's Guide to Getting Started
 Competitors can join the contest using the the signup form linked below:
 
 | Epoch  | Signup Form |
@@ -17,7 +17,7 @@ If you need any help signing up for the contest, please [visit our Telegram](htt
 
 Competitors will need to first install the polkadot{.js} extension and setup a wallet account.
 
-#### Install the Polkadot{.js} Extension 
+# Install the Polkadot{.js} Extension 
 The polkadot{.js} extension is available for the [Chrome](https://chrome.google.com/webstore/detail/polkadot%7Bjs%7D-extension/mopnmbcafieddcagagdcbnhejhlodfdd), [Brave](https://chrome.google.com/webstore/detail/polkadot%7Bjs%7D-extension/mopnmbcafieddcagagdcbnhejhlodfdd), or [Firefox](https://addons.mozilla.org/en-US/firefox/addon/polkadot-js-extension/) browsers. Other browsers compatible with Chrome should be compatible with the Polkadot extension, check [github](https://github.com/polkadot-js/extension) for more information. 
 
 The Pokadot extension does not allow for full wallet capabilities. It's only focused on managing your accounts and providing signing capabilities to apps requesting access.
@@ -32,13 +32,13 @@ Follow the instructions to generate your new key pair.
 
 Please keep your private key secret. During the preview stage, tokens in this account are not real TEA tokens and can only be used on the testnet. But it's still good practice to keep your private key as secure as possible.
 
-#  You Need Some Initial TEA to Participate in the Mining Contest
+# You Need Some Initial TEA to Participate in the Mining Contest
 Because TEA is only generated from mining rewards and contestants are all joining at the beginning, there's no TEA yet in the system. Contestants can put some of their CML seeds up for loans in order to get the TEA necessary to secure the first stake of their mining machines. We have a Genesis bank that issues contestants loans for the following amount:
 
 - 1500T per C CML pledged as collateral.
 - 3000T per B CML used as collateral.
 
-## TEA Browser Wallet Functions
+# TEA Browser Wallet Functions
 
 The three ways to generate TEA are either to mine, stake, or invest in TApp tokens. To begin mining, you would plant a CML seed into a TEA mining machine to generate TEA tokens. Look for the little icon here in your CML seed's row to plant your seed into a miner:
 
@@ -46,7 +46,7 @@ The three ways to generate TEA are either to mine, stake, or invest in TApp toke
 
 For more information on setting up your mining machine, visit [the mining guide](https://github.com/tearust/teaproject/wiki/Mining-With-Your-Own-Hardware).
 
-### Staking TEA
+# Staking TEA
 
 Staking is a method of generating revenue without requiring the user to have a mining machine. Some people lack the knowledge, capital, or patience necessary to run a mining machine. Others may have TEA tokens but lack the CML NFT necessary to start up a mining machine. 
 
