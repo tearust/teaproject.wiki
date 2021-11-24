@@ -58,7 +58,9 @@ Paste in your wallet address and confirm:
 
 Congratulations, you've now logged into the TEA browser wallet and have enough gas for your first transactions on the blockchain.
 
-The next step is to actually register for the contest. From the **Leader Board** tab, click on the **Register for competition** button:
+# 3. Register for the Competition
+
+The next step is to actually register for the mining contest. From the **Leader Board** tab, click on the **Register for competition** button:
 
 
 <img width="1207" alt="3" src="https://user-images.githubusercontent.com/86096370/143185105-5f5da08b-841f-418b-a1bd-132b4ea00d75.png">
@@ -74,9 +76,11 @@ In the modal popup, fill in the following boxes:
 - **ERC20 address** is the address you will receive rewards at. We currently use the Binance Smart Chain to distribute rewards so make sure to have the [BSC chain added to your Metamask](https://academy.binance.com/en/articles/connecting-metamask-to-binance-smart-chain) or Web3 wallet.
 - **Email address** is for receiving payment receipts and contest notifications. Make sure to use a valid email address so you can be notified how to claim your contest rewards.
 
-Now that you've signed up for the contest, it's time to purchase some CML. CML is what you'll use to generate TEA revenue. The more TEA revenue you generate, the higher on the leader board you'll be. Your total TEA value in your wallet (which includes TApp tokens) is weighed proportional to the overall amount of TEA in the system and used to determine your reward. For example, if your wallet value is 1000T and there is a total of 10,000T in the system, then you'll earn 10% of the weekly $1000 prize amount ($100).
+# 4. Purchase Contest CML
 
-Let's go ahead and purchase the CML tokens by using the **Buy CML** link at the top of the [contest checklist](https://github.com/tearust/teaproject/wiki/Mining-Contest:-Competitor-Checklist).
+Now that you've signed up for the contest, it's time to purchase some contest CML. CML is what you'll use to generate TEA revenue. The more TEA revenue you generate, the higher on the leader board you'll be. Your total TEA value in your wallet (which includes TApp tokens) is weighed proportional to the overall amount of TEA in the system and used to determine your reward. For example, if your wallet value is 1000T and there is a total of 10,000T in the system, then you'll earn 10% of the weekly $1000 prize amount ($100).
+
+Let's go ahead and purchase the contest CML tokens by using the **Buy CML** link at the top of the [contest checklist](https://github.com/tearust/teaproject/wiki/Mining-Contest:-Competitor-Checklist).
 
 
 
@@ -89,14 +93,14 @@ Let's go ahead and purchase the CML tokens by using the **Buy CML** link at the 
 
 - After sending the amount to the above address, paste in the receipt for your transaction from bscscan.com. You can retrieve this URL from the **Activity** tab of your Metamask wallet.
 
-# Wait for your Contest CML Coupons to Arrive in your Wallet
+# 5. Wait for your Contest CML Coupons to Arrive in your Wallet
 
 After you have paid for your contest CML, it will take some time for us to manually transfer the CML to your wallet so keep an eye on your email for the notification. When you receive the CML vouchers, you can go back to the **My assets** tab in the TEA browser wallet and redeem them.
 
-# There is Now B and C CML in your Wallet
+# 6. There is Now B and C CML in your Wallet
 You've now bought your contest CML and redeemed the vouchers for them, and now you have B and C CML in your wallet. You can use one or more of these seeds to [take out Genesis loans](https://github.com/tearust/teaproject/wiki/Genesis-TEA-Loans). These loans are useful to gain the initial 1000T needed for a mining slot, but remember to pay them off within 3 days (or renew the loans) else you'll lose your collateral seed.
 
-# Start Generating TEA Revenue
+# 7. Start Generating TEA Revenue
 1. The first way to generate TEA revenue is through TEA mining. When you have at least 1000T from taking out a Genesis loan, you can start [mining TEA](https://github.com/tearust/teaproject/wiki/Mining-With-Your-Own-Hardware). B CML mining machines earn the most revenue and will require a virtual machine running in the cloud. C CML mining machines can be [run from home computers](https://github.com/tearust/teaproject/wiki/Mining-With-Your-Own-Hardware---Virtual-Machines#planting-c-cml-into-a-virtual-machine). 
 
 2. Mining is a technically involved process that might not be attractive to all contestants. For less tech-savvy users, [staking](https://github.com/tearust/teaproject/wiki/Staking) is another way of earning TEA revenue from B & C CML in a user's wallet.
