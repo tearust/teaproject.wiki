@@ -6,7 +6,7 @@
 
 The TEA Project is now taking sign ups for our mining competition. Participants will be rewarded based on the total asset value they're able to accumulate during each epoch. Join our [Telegram](https://t.me/teaprojectorg) for updated rules and use the guides below to get started:
 
-- [Getting started checklist](https://github.com/tearust/teaproject/wiki/Mining-Contest:-Competitor's-Checklist) including sign up form.
+- [Getting started checklist](https://github.com/tearust/teaproject/wiki/Mining-Contest:-Competitor's-Checklist) including sign up form. There's also a [getting started guide for newbies](https://github.com/tearust/teaproject/wiki/%5ENewbie-Mining-Contest-Getting-Started-Guide%5E)
 - [Mining contest FAQ](https://github.com/tearust/teaproject/wiki/Mining-Contest:-FAQ)
 - [Epoch 6 Mining Guide in Chinese](https://github.com/tearust/teaproject/wiki/TEA-Epoch-6-Guide---Chinese)
 
