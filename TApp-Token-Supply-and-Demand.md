@@ -10,7 +10,7 @@ These tipping round "consume actions" are meant to mimic how a consumer would pa
 The bonding curve is constantly changing. Every consumption and expense event will make the price (and supply) change a bit.
 
 # TApp Token Strategy
-Using your TEA to invest in the bonding curve of TApps is generally a smart investment. If you invest in the correct TApp, it makes much more than the compound interest that you'd earn from holding COFFEE. Of course, if you don’t choose wisely, that will affect your standing on the leader board. That's because your total asset value is calculated based on how many TApp tokens you own multiplied by the current token sell price. Because the market cap of your bonding curve tokens is part of how your assets are evaluated on the leader board, it’s very important to choose your TApps wisely.
+Using your TEA to invest in the bonding curve of TApps is generally a smart investment. If you invest in the correct TApp, it makes much more than just holding onto the TEA. Of course, if you don’t choose wisely, that will affect your standing on the leader board. That's because your total asset value is calculated based on how many TApp tokens you own multiplied by the current token sell price. Because the market cap of your bonding curve tokens is part of how your assets are evaluated on the leader board, it’s very important to choose your TApps wisely.
 
 > _Is there anything I can do to increase the value of my YouTube TApp tokens?_
 
