@@ -62,3 +62,5 @@ Note that all CML seeds have a defrost schedule visible in your wallet. Only CML
 
 Besides mining and staking, contestants can increase their TEA assets by investing in TApp tokens. There's more information on TApp tokens [in our wiki](https://github.com/tearust/teaproject/wiki/TApp-Token-Supply-and-Demand). 
 
+# Note that Each Mining Contest is Divided into Epochs
+Every mining contest happens within an epoch: the blockchain resets to **0** block time and the amount of TEA in the system is also 0. That is why we pay out rewards at the end of every epoch. Starting in epoch 7, we will move to a continuous contest model where the blockchain is not reset and rewards will accrue across epochs.
