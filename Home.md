@@ -5,6 +5,8 @@ The organization of this Wiki is based on short headings and links. The goal is 
 
 We encourage TEA Project community to contribute and maintain this Wiki.
 
+# Basic concept of TEA Project
+
 # Announcements
 
 [![Mining contest](https://user-images.githubusercontent.com/86096370/129148347-fd5c7b2c-fe25-4f8f-8b2a-ae312d5bae26.png?raw=true)](https://github.com/tearust/teaproject/wiki/Mining-Contest:-Competitor's-Checklist)
