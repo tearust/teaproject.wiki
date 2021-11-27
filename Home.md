@@ -38,7 +38,7 @@ Please get to know more according to your own interests:
 All contestants must read and agree [[Disclosures of Mining Contests]]
 
 ## Rules of Mining Contest
-Read rules from [here] (https://github.com/tearust/teaproject/wiki/%5ENewbie-Mining-Contest-Getting-Started-Guide%5E).
+Read rules from [here](https://github.com/tearust/teaproject/wiki/%5ENewbie-Mining-Contest-Getting-Started-Guide%5E).
 
 # Announcements
 
