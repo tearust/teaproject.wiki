@@ -3,14 +3,15 @@ Welcome to the TEA Project's Wiki
 # About this Wiki
 The organization of this Wiki is based on short headings and links. The goal is that the reader can quickly get a simple answer. For more details, you need to click on the link reference.
 
-We encourage TEA Project community to contribute and maintain this Wiki.
+We encourage TEA Project community to contribute and maintain this Wiki. Please read [[ Conduct of Code ]] to learn more. 
 
 # Basic concepts of TEA Project
 TEA Project includes a lot of innovative concepts which might be difficult to understand at once. Therefore, we need this Wike to help community members understand those concepts. 
 
 We will introduce a few concepts below:
 
-## TEA Project is a decentralized computing platform.
+## TEA Project is a decentralized computing platform
+
 
 # Announcements
 
