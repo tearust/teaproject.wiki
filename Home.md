@@ -5,7 +5,12 @@ The organization of this Wiki is based on short headings and links. The goal is 
 
 We encourage TEA Project community to contribute and maintain this Wiki.
 
-# Basic concept of TEA Project
+# Basic concepts of TEA Project
+TEA Project includes a lot of innovative concepts which might be difficult to understand at once. Therefore, we need this Wike to help community members understand those concepts. 
+
+We will introduce a few concepts below:
+
+## TEA Project is a decentralized computing platform sitting between blockchain and computing platform. 
 
 # Announcements
 
