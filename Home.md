@@ -10,7 +10,7 @@ TEA Project includes a lot of innovative concepts which might be difficult to un
 
 We will introduce a few concepts below:
 
-## TEA Project is a decentralized computing platform sitting between blockchain and computing platform. 
+## TEA Project is a decentralized computing platform.
 
 # Announcements
 
