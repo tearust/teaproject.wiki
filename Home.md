@@ -1,7 +1,8 @@
 Welcome to the TEA Project's Wiki
 
 # About this Wiki
-The organization of this wiki is based on short headings and links. The goal is that the reader can quickly get a simple answer. For more details, you need to click on the link reference.
+The organization of this Wiki is based on short headings and links. The goal is that the reader can quickly get a simple answer. For more details, you need to click on the link reference.
+We encourage TEA Project community to contribute and maintain this Wiki.
 
 # Announcements
 
