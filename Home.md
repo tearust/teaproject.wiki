@@ -12,6 +12,25 @@ We will introduce a few concepts below:
 
 ## TEA Project is a decentralized computing platform
 
+## Three roles in TEA Project
+
+There are three active roles in TEA ecosystem:
+- Miners: They own hardware mining machines, purchase CML (NFT, it's like software license), provide computing services and get rewarded with TEA.
+- Investors: They don't have to own mining machines or are not capable of doing such tasks. However, they have fund to participate investment, they could invest mining machines, TApps or even CML and TEA in order to get return. 
+- Developers: They use TEA framework to develop TApps which run on mining machines and provide services to earn revenue which would be distributed to investors and miners according to smart contract on bonding curve.
+
+In addition, there're consumers. They may not know TEA Project at all while they use TApps as they use other web or mobile apps, for example PayPal. We don't list them in our ecosystem as all members in the ecosystem will make money.  
+
+These three roles are not exclusive. Anyone can take two even three roles. For example, developers can run mining machines and also invest in their own TApps. 
+
+Please get to know more according to your own interests:
+
+[[Basic Concepts for Miners]]
+
+[[Basic Concepts for Investors]]
+
+[[Basic Concepts for Developers]]
+
 
 # Announcements
 
