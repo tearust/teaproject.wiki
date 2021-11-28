@@ -62,6 +62,15 @@ Everything you need to know about [[TApps]]
 
 [FAQ](https://github.com/tearust/teaproject/wiki/Mining-Contest:-FAQ)
 
+# Where to buy TEA token and CML?
+
+## TEA Token
+
+## CML
+
+# How to get CML NFT?
+
+# When Main-net is alive?
 
 # Announcements
 
