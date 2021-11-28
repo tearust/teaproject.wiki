@@ -42,6 +42,7 @@ Read rules from [here](https://github.com/tearust/teaproject/wiki/%5ENewbie-Mini
 
 ## More information about mining contest
 
+[CML Coupons](https://github.com/tearust/teaproject/wiki/CML-Coupons)
 
 
 # Announcements
