@@ -40,6 +40,8 @@ All contestants must read and agree [[Disclosures of Mining Contests]]
 ## Rules of Mining Contest
 Read rules from [here](https://github.com/tearust/teaproject/wiki/%5ENewbie-Mining-Contest-Getting-Started-Guide%5E)
 
+[Mining Contestant Checklist](https://github.com/tearust/teaproject/wiki/Mining-Contest:-Competitor-Checklist)
+
 ## More information about mining contest
 
 [TEA Browser Wallet](https://github.com/tearust/teaproject/wiki/TEA-Browser-Wallet)
