@@ -58,6 +58,8 @@ Everything you need to know about [[ Mining ]]
 
 Everything you need to know about [[TApps]]
 
+[FAQ](https://github.com/tearust/teaproject/wiki/Mining-Contest:-FAQ)
+
 
 # Announcements
 
