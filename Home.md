@@ -70,6 +70,13 @@ Everything you need to know about [[TApps]]
 
 # How to get CML NFT?
 
+## Individual investors
+
+## Institutional investors
+ 
+
+
+
 # When Main-net is alive?
 
 It depends on the progress of the project. You can see from every epoch that the product is advancing rapidly. Starting from Epoch7, our test-net should be running continuously. If everything goes well, we hope that main-net will go alive in the first quarter of 2022. However, this expectation may change at any time.
