@@ -1,5 +1,11 @@
 # Staking to CML
-Staking is a way of earning mining revenue without having to setup a mining machine. CML that's staked to an active mining machine earns a percentage of that miner's rewards, either TEA revenue or TApp token dividend rewards. A few issues to note for potential stakers:
+Staking is a way of earning mining revenue without having to setup a mining machine. CML that's staked to an active mining machine earns a percentage of that miner's rewards, either TEA revenue or TApp token dividend rewards. 
+
+To stake either a defrosted CML seed or 1000T to an open staking slot, locate the CML you want to stake to from the **Mining Camellia** page and click the corresponding **Stake** icon:
+
+<img width="1105" alt="Screen Shot 2021-11-29 at 10 42 04 AM" src="https://user-images.githubusercontent.com/86096370/143933704-462e457f-fbe9-448f-9575-206484f502ac.png">
+
+A few issues to note for potential stakers:
 
 - The lower the staking slot, the higher percentage of rewards that's earned. This means that those who stake the earliest can gain a larger percentage of the rewards.
 - Users can only stake to A & B CML mining machines, and not to C CML machines. 
