@@ -12,23 +12,10 @@ Becoming a layer-1 validator is hardware-intensive and requires the following:
 
 <img width="574" alt="Screen Shot 2021-11-24 at 2 13 57 PM" src="https://user-images.githubusercontent.com/86096370/143319480-715cbd80-aa44-4e33-b968-20174744c0d6.png">
 
-1. Bring Up the Validator Node
+- Restart docker so changes take affect. From the `delegator-resources` directory, execute the following command:
+`./tools.sh restart`
 
-`docker-compose up -d`
-
-2. Generate new keys using `subkey`
-- Use the `--fast` flag to get the dependencies without needing to install the Substrate and Subkey binary:
-
-`curl https://getsubstrate.io -sSf | bash -s`
-
-- Now install only `subkey`, at a specific version:
-
-```
-apt-get install cargo
-cargo install --force subkey --git https://github.com/paritytech/substrate --version 2.0.1 --locked
-```
-
-- Generate your key:
+- Generate new keys using the `subkey` command. 
 
 `subkey generate`
 
