@@ -1,5 +1,5 @@
-# A COFFEE loan is necessary to get started in the mining contest
-To redeem your CML coupons and plant your CML into mining machines, you'll need COFFEE and some TEA. To get COFFEE, you'll need to borrow it by taking out a COFFEE loan. To get an initial amount of TEA, you'll need to exchange some of your COFFEE for TEA. 
+# A COFFEE loans are no longer necessary to get started in the mining contest
+COFFEE was created to give a value equivalency to TEA by allowing the two to be exchanged during the mining contests. Contestants no longer need to take out a COFFEE loan to exchange it for TEA. Contestants now use their crypto assets to purchase CML vouchers to exchange for CML (contest CML) and mine TEA (contest TEA).
 
 # COFFEE Loans
 You can now borrow COFFEE with some limitations, and you can [convert your borrowed COFFEE into TEA](https://github.com/tearust/teaproject/wiki/TEA-and-COFFEE) at the prevailing exchange rate. But take note that this is a debt: COFFEE has a compound interest rate of 0.02% per 100 blocks (this number is subject to be changed by the DAO.)
