@@ -1,13 +1,15 @@
 This an FAQ for the TEA Project's mining contest. You can find the latest rules on our [Telegram](https://t.me/teaprojectorg).
 
 #### How are the assets evaluated?
-
-Your total T currency + your total COFFEE valued in USD + value of your TApp tokens - your debt.
-This calculation is converted to TEA at the current exchange rate and posted to the leader board. The winners will be those with the highest value of assets in their wallet at the end of the epoch.
+The leader board calculation is as follows:
+Your total T currency + value of your TApp tokens - Genesis loan debt.
+The winners will be those with the highest value of assets in their wallet at the end of the epoch.
 
 #### How many winners will be chosen per epoch?
 
 The winning contestants will be everyone who has earned more in assets beyond a certain cutoff point. The cutoff point will be selected in such a way that there will be multiple winners but not everybody who enters the contest will win. For example, in epochs 3 - 5, the cutoff was set at the top 20 finishers.
+
+Once the mining contest moves to a continuous model where assets rollover, there will no longer be a cutoff. Contestants can trade in their assets at set intervals during the contest or choose to rollover their assets into the next period.
 
 #### How do you distribute the award?
 
@@ -51,9 +53,9 @@ You can access the hosted wallet and see the assets in your account by going to 
 
 We reserve the right to blacklist contestants that try to cheat using multiple accounts, etc. Please keep in mind that you're being rewarded for testing our mining setup and we ask that you strategize using a single miner account so we can get useful data.
 
-#### Are the TEA and COFFEE in the contest real tokens?
+#### Are the TEA and CML in the contest real tokens?
 
-No, they are part of the simulation. COFFEE is a fictitious alternative to TEA that you may exchange your tokens into and designed to gauge how well an alternative interest-earning asset would compare to your mining profits. **Note** that the COFFEE interest rate can fluctuate throughout the competition. Even though these two coins are fictitious for the purposes of our mining contest, the USDT rewards at the end of the contest are real.
+No, they are part of the simulation. CML and TEA during the competition should be thought of as "contest CML" and "contest TEA" which have no relation to mainnet CML or TEA. Even though these two coins are fictitious for the purposes of our mining contest, the USDT rewards at the end of the contest are real.
 
 #### Are the mining machines real?
 
