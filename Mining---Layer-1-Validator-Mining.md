@@ -25,7 +25,7 @@ To access layer-1 of our remote server through https://polkadot.js.org/apps , a 
 ```
 ssh -L 9944:127.0.0.1:9944 -L 9933:127.0.0.1:9933 -N -T root@222.222.222.222
 ```
-Note the username and IP in "root@222.222.222.222" should be replaced with your server's username and IP address。
+Note the username and IP in `root@222.222.222.222` should be replaced with your server's username and IP address.
 
 After the ssh tunnel is established successfully, we can access layer-1 of our server through https://polkadot.js.org/apps/?rpc=ws%3A%2F%2F127.0.0.1%3A9944#/explorer
 
@@ -56,11 +56,11 @@ Output will be like the following which we'll use as an example to assign the ke
 
 <img width="1325" alt="grandpa-key" src="https://user-images.githubusercontent.com/86096370/143934558-3303bbb2-da1b-48b6-a862-acef58e1fd64.png">
 
-**2.** Navigate to the [rpc page](https://polkadot.js.org/apps/?rpc=ws%3A%2F%2F127.0.0.1%3A9944#/rpc) and insert Grandpa key like this:
+**2.** Navigate to the [rpc page](https://polkadot.js.org/apps/?rpc=ws%3A%2F%2F127.0.0.1%3A9944#/rpc) and insert the Grandpa key:
 
 <img width="1658" alt="图片" src="https://user-images.githubusercontent.com/3713930/142984330-986d103e-2a5a-4d61-96d7-7c90278f4a18.png">
 
-Again be careful that there is no extra white space.
+Again be careful that there's no extra white space.
 
 # 6. Connect to the validator staking page
-You can connect to the [Polkadot staking page here](https://polkadot.js.org/apps/?rpc=wss%3A%2F%2Fwallet.teaproject.org%2Fwss1#/staking).
+You can connect to the [Polkadot staking page here](https://polkadot.js.org/apps/?rpc=ws%3A%2F%2F127.0.0.1%3A9944#/staking).
