@@ -2,7 +2,10 @@
 Staking is a way of earning mining revenue without having to setup a mining machine. CML that's staked to an active mining machine earns a percentage of that miner's rewards, either TEA revenue or TApp token dividend rewards. A few issues to note for potential stakers:
 
 - The lower the staking slot, the higher percentage of rewards that's earned. This means that those who stake the earliest can gain a larger percentage of the rewards.
-- Users can only stake to A & B CML mining machines, and not to C CML machines.
+- Users can only stake to A & B CML mining machines, and not to C CML machines. 
+
+# Why Can't Users Stake to C CML?
+C CML miners currently only earn [Availability Attestation rewards](https://github.com/tearust/teaproject/wiki/Mining---Availability-Attestation), a service which allows them to be online or offline as they wish. These are much less stringent requirements compared to a B CML that must always be online to host TApps or else suffer penalties. This means C CML machines aren't always online, and they only earn direct fees from providing an ancillary service to the network. Because these C CML are not actively providing a service to others, there's no revenue to share with stakers.
 
 # Staking Percentages
 Note that starting with epoch 5, miners will earn a larger share of the TApp hosting and public service mining rewards: 
