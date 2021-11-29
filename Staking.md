@@ -1,3 +1,9 @@
+# Staking to CML
+Staking is a way of earning mining revenue without having to setup a mining machine. CML that's staked to an active mining machine earns a percentage of that miner's rewards, either TEA revenue or TApp token dividend rewards. A few issues to note for potential stakers:
+
+- The lower the staking slot, the higher percentage of rewards that's earned. This means that those who stake the earliest can gain a larger percentage of the rewards.
+- Users can only stake to A & B CML mining machines, and not to C CML machines.
+
 # Staking Percentages
 Note that starting with epoch 5, miners will earn a larger share of the TApp hosting and public service mining rewards: 
 - 50% will go to the miner
