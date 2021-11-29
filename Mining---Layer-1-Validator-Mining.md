@@ -5,26 +5,18 @@ Becoming a layer-1 validator is hardware-intensive and requires the following:
 - **Storage** - A NVMe solid state drive. Should be reasonably sized to deal with blockchain growth. Starting around 80GB - 160GB will be okay for the first six months of Polkadot, but will need to be re-evaluated every six months.
 - **Memory** - 64GB. 
 
-# Setting Up Validator Staking Rewards
+# Set Up Your Machine for Validator Staking Rewards
+- This setup guide should only be used after you've already setup your machine for [CML mining](https://github.com/tearust/teaproject/wiki/Mining-With-Your-Own-Hardware) by running the miner installation script.
 
-1. Create the config and data directories:
-```
-sudo mkdir -p /opt/data/
-sudo mkdir -p /opt/compose/ 
-```
-
-2. Download the docker file:
-`curl -O https://raw.githubusercontent.com/tearust/delegator-resources/master/docker-compose.yaml`
-
-3. Add `--validator` as an argument line to `tea-camellia`:
+- `cd` into the `delegator-resources` subdirectory containing your mining machine installation scripts and edit the `docker-compose.yaml` file by adding `--validator` as an argument line to `tea-camellia`:
 
 <img width="574" alt="Screen Shot 2021-11-24 at 2 13 57 PM" src="https://user-images.githubusercontent.com/86096370/143319480-715cbd80-aa44-4e33-b968-20174744c0d6.png">
 
-4. Bring Up the Validator Node
+1. Bring Up the Validator Node
 
 `docker-compose up -d`
 
-5. Generate new keys using `subkey`
+2. Generate new keys using `subkey`
 - Use the `--fast` flag to get the dependencies without needing to install the Substrate and Subkey binary:
 
 `curl https://getsubstrate.io -sSf | bash -s`
@@ -40,7 +32,7 @@ cargo install --force subkey --git https://github.com/paritytech/substrate --ver
 
 `subkey generate`
 
-6. Add key to the keystore
+3. Add key to the keystore
 
 Follow the [guide here](https://docs.substrate.io/tutorials/v3/private-network/#add-keys-to-the-keystore) to insert the `grandpa` private key.
 
