@@ -100,3 +100,4 @@ The eventual launch date of the main-net depends on the progress of the project.
 - [Reddit](https://www.reddit.com/user/teaprojectorg/)
 - [Medium blog](https://teaproject.medium.com)
 - [Telegram](https://t.me/teaprojectorg)
+- [Discord](https://discord.com/invite/MafFErSa)
