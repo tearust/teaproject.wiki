@@ -63,3 +63,5 @@ No they are simulated. But starting in epoch 5, we will require miners to secure
 
 The TEA Project requires mining machines to have TPM chips on-board and run a specially designed NixOS. At this early stage, you cannot use your existing PC for mining even though your PC already has a TPM chip on the motherboard. Initially, AWS Nitro will be the first approved mining machine. The next available will be IoT mining machines such as a customized Raspberry Pi.
 
+#### A page I had bookmarked is now missing?
+Because epochs change, some information in the wiki is no longer relevant and becomes outdated. In an effort to keep the wiki useful, we will delete these pages from the wiki though you may find some of them still in [our archive](https://github.com/tearust/teaproject/issues/106).
