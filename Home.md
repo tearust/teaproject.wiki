@@ -25,9 +25,9 @@ Consumers are a special case since they may not know the TEA Project at all whil
 
 Please get to know more according to your own interests:
 
-[[Basic Concepts for Miners]]
+[Basic Concepts for Miners](https://github.com/tearust/teaproject/wiki/TEA-Mining)
 
-[[Basic Concepts for Investors]]
+[Basic Concepts for Investors](https://github.com/tearust/teaproject/wiki/Investors)
 
 [[Basic Concepts for Developers]]
 
