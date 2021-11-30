@@ -34,7 +34,7 @@ You can use the `subkey generate` command located in the `delegator-resources` d
 
 **1.** Generate your sr25519 **BABE** key by running the following command:
 
-`subkey generate --scheme ed25519` 
+`subkey generate --scheme sr25519` 
 
 Output will be like the following which we'll use as an example to assign the keystore in the Polkadot{.js} wallet:
 
@@ -48,7 +48,7 @@ Be careful about any extra white space, otherwise the inserted key might not be 
 
 # 5. Insert Grandpa key
 
-**1.** Generate your sr25519 **Grandpa** key by running the following command:
+**1.** Generate your ed25519 **Grandpa** key by running the following command:
 
 `subkey generate --scheme ed25519` 
 
@@ -63,4 +63,4 @@ Output will be like the following which we'll use as an example to assign the ke
 Again be careful that there's no extra white space.
 
 # 6. Connect to the validator staking page
-You can connect to the [Polkadot staking page here](https://polkadot.js.org/apps/?rpc=ws%3A%2F%2F127.0.0.1%3A9944#/staking).
+You can connect to the [Polkadot staking page here](https://polkadot.js.org/apps/?rpc=ws%3A%2F%2F127.0.0.1%3A9944#/staking) and apply to be a validator using the BABE key generated earlier.
