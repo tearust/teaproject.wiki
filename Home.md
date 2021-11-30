@@ -76,8 +76,16 @@ Unlike TEA token, CML is NFT(non fungible token) or a special software license. 
 # How to get CML NFT?
 
 ## Individual investors
+TEA Project won't do airdrop but it will distribute CML to community contributor through mining contests. 
+
+Starting epoch 7, each week all mining contestants are able to choose to sell their TEA(mined TEA from mining contest) to TEA project team and get CML NFT which can be used to plant when main-net goes alive. 
+
+See more details in [[Epoch 7 Mining Contest Rules]]
+
 
 ## Institutional investors
+
+
 
 # When is main-net live?
 
