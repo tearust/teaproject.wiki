@@ -68,7 +68,10 @@ Everything you need to know about [[TApps]]
 
 ## TEA Token
 
+TEA tokens are not created out of nothing from ICO or Genesis Block. With the same philosophy as Bitcoin, each TEA is mined by miner. Therefore, before TEA project main-net goes alive, except for small amount of TEA to enable the first basic transaction on the TEA network  (such as 0.01T), there is no TEA token in the world. The design of TEA makes it become a legal utility token, which also makes it easier to get an approval from SEC and it can be legally used in various commercial transactions. Short answer, there is no way to get TEA now. Because TEA does not exist! When TEA project main-net goes alive, miners will start to get TEA rewards through TEA mining (e.g. public services). At this time, miners can continue to invest or sell TEA in the market according to their own financial plan. At that time, TEA can be bought. Please be noted that the miners not TEA Project development team sell TEA tokens which they earn from their mining job. TEA Project development team does not own TEA. They also need to mine TEA as other miners do. 
+
 ## CML
+Unlike TEA token, CML is NFT(non fungible token) or a special software license. Each CML has different lifecycle like each tree is different in nature. After a miner purchased a frozen CML. Once CML is unfrozen, the miner can plant this CML on a mining machine to start mining to get TEA tokens. All CML is developed by ELK Insight LLC (US) and authorize them to TEA Project Inc（Singapore). There are total 10,000 CML in genesis block: 1000 A type; 3000 B type and 6000 C type. 
 
 # How to get CML NFT?
 
@@ -76,9 +79,9 @@ Everything you need to know about [[TApps]]
 
 ## Institutional investors
 
-# When is mainnet live?
+# When is main-net live?
 
-The eventual launch date of the mainnet depends on the progress of the project. You can see from every epoch that the product is advancing rapidly. Starting from Epoch7, our testnet should be running continuously. If everything goes well, we hope that the mainnet will go live in the first quarter of 2022. However, this expectation may change at any time.
+The eventual launch date of the main-net depends on the progress of the project. You can see from every epoch that the product is advancing rapidly. Starting from Epoch7, our test-net should be running continuously. If everything goes well, we hope that the mainnet will go live in the first quarter of 2022. However, this expectation may change at any time.
 
 
 # TEA Project Social Media Links
