@@ -1,11 +1,14 @@
 Welcome to the TEA Project's Wiki
 
 # About this Wiki
-The organization of this wiki is based on short headings and links so that the reader can quickly get a simple answer. For more details, you need to click on the link reference.
+The organization of this wiki is based on short headings and links so that the reader can quickly get a simple answer. For more details, you need to click on the link reference. We also encourage the TEA Project community to contribute and maintain this wiki, but please read the [[ Code of Conduct ]] to familiarize yourself with wiki etiquette. 
 
-We encourage the TEA Project community to contribute and maintain this wiki. Please read [[ Code of Conduct ]] to familiarize yourself with wiki etiquette. 
+# Announcements
+[![Mining contest](https://user-images.githubusercontent.com/86096370/129148347-fd5c7b2c-fe25-4f8f-8b2a-ae312d5bae26.png?raw=true)](https://github.com/tearust/teaproject/wiki/Mining-Contest:-Competitor's-Checklist)
 
-# Basic concepts of TEA Project
+- **Epoch 6 mining contest is live** - [Learn more about our epoch 6 mining contest](https://github.com/tearust/teaproject/wiki/Epoch-6).
+
+# Basic concepts of the TEA Project
 TEA Project includes a lot of innovative concepts which might be difficult to understand at once. Therefore, we need this wiki to help community members understand these concepts. 
 
 We will introduce a few concepts below:
@@ -29,7 +32,7 @@ Please get to know more according to your own interests:
 
 [Basic Concepts for Investors](https://github.com/tearust/teaproject/wiki/Investors)
 
-[[Basic Concepts for Developers]]
+[Basic Concepts for Developers](https://github.com/tearust/teaproject/wiki/Developers)
 
 # Mining Contests
 
@@ -77,11 +80,6 @@ Everything you need to know about [[TApps]]
 
 The eventual launch date of the mainnet depends on the progress of the project. You can see from every epoch that the product is advancing rapidly. Starting from Epoch7, our testnet should be running continuously. If everything goes well, we hope that the mainnet will go live in the first quarter of 2022. However, this expectation may change at any time.
 
-# Announcements
-
-[![Mining contest](https://user-images.githubusercontent.com/86096370/129148347-fd5c7b2c-fe25-4f8f-8b2a-ae312d5bae26.png?raw=true)](https://github.com/tearust/teaproject/wiki/Mining-Contest:-Competitor's-Checklist)
-
-- **Epoch 6 mining contest is live** - [Learn more about our epoch 6 mining contest](https://github.com/tearust/teaproject/wiki/Epoch-6).
 
 # TEA Project Social Media Links
 
