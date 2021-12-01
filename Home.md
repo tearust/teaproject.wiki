@@ -34,6 +34,8 @@ Please get to know more according to your own interests:
 
 - [Basic Concepts for Developers](https://github.com/tearust/teaproject/wiki/Developers)
 
+## FAQ
+
 # Mining Contests
 
 ## Read before starting
