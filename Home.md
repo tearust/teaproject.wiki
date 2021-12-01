@@ -28,11 +28,11 @@ Consumers are a special case since they may not know the TEA Project at all whil
 
 Please get to know more according to your own interests:
 
-[Basic Concepts for Miners](https://github.com/tearust/teaproject/wiki/TEA-Mining)
+- [Basic Concepts for Miners](https://github.com/tearust/teaproject/wiki/TEA-Mining)
 
-[Basic Concepts for Investors](https://github.com/tearust/teaproject/wiki/Investors)
+- [Basic Concepts for Investors](https://github.com/tearust/teaproject/wiki/Investors)
 
-[Basic Concepts for Developers](https://github.com/tearust/teaproject/wiki/Developers)
+- [Basic Concepts for Developers](https://github.com/tearust/teaproject/wiki/Developers)
 
 # Mining Contests
 
@@ -40,56 +40,52 @@ Please get to know more according to your own interests:
 All contestants must read and agree to the [[Mining Contest Disclosure Agreement]].
 
 ## Rules of mining contest
-Read the mining contest rules [here](https://github.com/tearust/teaproject/wiki/%5ENewbie-Mining-Contest-Getting-Started-Guide%5E).
-
-[Mining Contestant Checklist](https://github.com/tearust/teaproject/wiki/Mining-Contest:-Competitor-Checklist)
+Read the mining contest rules [here](https://github.com/tearust/teaproject/wiki/%5ENewbie-Mining-Contest-Getting-Started-Guide%5E) and follow the [Mining Contestant Checklist](https://github.com/tearust/teaproject/wiki/Mining-Contest:-Competitor-Checklist).
 
 ## More information about mining contest
 
-[TEA Browser Wallet](https://github.com/tearust/teaproject/wiki/TEA-Browser-Wallet)
+- [TEA Browser Wallet](https://github.com/tearust/teaproject/wiki/TEA-Browser-Wallet)
 
-[CML Coupons](https://github.com/tearust/teaproject/wiki/CML-Coupons)
+- [CML Coupons](https://github.com/tearust/teaproject/wiki/CML-Coupons)
 
-[CML Migration(Transfer)](https://github.com/tearust/teaproject/wiki/CML-Migration-(Transfer))
+- [CML Migration(Transfer)](https://github.com/tearust/teaproject/wiki/CML-Migration-(Transfer))
 
-[Genesis Loans](https://github.com/tearust/teaproject/wiki/Genesis-TEA-Loans)
+- [Genesis Loans](https://github.com/tearust/teaproject/wiki/Genesis-TEA-Loans)
 
-[Marketplace Auctions](https://github.com/tearust/teaproject/wiki/Marketplace-Auctions)
+- [Marketplace Auctions](https://github.com/tearust/teaproject/wiki/Marketplace-Auctions)
 
-[Staking](https://github.com/tearust/teaproject/wiki/Staking)
+- [Staking](https://github.com/tearust/teaproject/wiki/Staking)
 
-Everything you need to know about [[TEA Mining]]
+- Everything you need to know about [[TEA Mining]]
 
-Everything you need to know about [[TApps]]
+- Everything you need to know about [[TApps]]
 
-[FAQ](https://github.com/tearust/teaproject/wiki/Mining-Contest:-FAQ)
+- [FAQ](https://github.com/tearust/teaproject/wiki/Mining-Contest:-FAQ)
 
 # Where to buy TEA token and CML?
 
 ## TEA Token
 
-TEA tokens are not created out of nothing from ICO or Genesis Block. With the same philosophy as Bitcoin, each TEA is mined by miner. Therefore, before TEA project main-net goes alive, except for small amount of TEA to enable the first basic transaction on the TEA network  (such as 0.01T), there is no TEA token in the world. The design of TEA makes it become a legal utility token, which also makes it easier to get an approval from SEC and it can be legally used in various commercial transactions. Short answer, there is no way to get TEA now. Because TEA does not exist! When TEA project main-net goes alive, miners will start to get TEA rewards through TEA mining (e.g. public services). At this time, miners can continue to invest or sell TEA in the market according to their own financial plan. At that time, TEA can be bought. Please be noted that the miners not TEA Project development team sell TEA tokens which they earn from their mining job. TEA Project development team does not own TEA. They also need to mine TEA as other miners do. 
+TEA tokens are not created from thin air, such as from an ICO or a genesis block. With the same philosophy as Bitcoin, each TEA is mined by a miner. Therefore, before the TEA project mainnet goes live, except for small amount of TEA to enable the first basic transactions on the TEA network  (such as 0.01T), no TEA tokens exist in the world. The design of TEA facilitates it becoming a legal utility token, which also makes it easier to get approval from the SEC. This will help ensure that it can be legally used in various commercial transactions. In short, there's no way to get TEA right now because TEA does not exist! When the TEA project mainnet goes live, miners will start to get TEA rewards through TEA mining (e.g. public services). At this time, miners can continue to invest or sell their TEA in the market according to their own financial objectives. At this point, TEA can be bought from these early miners wishing to cash out some of their mined TEA. Please note that it's the miners (not TEA Project development team) who are selling these TEA tokens which they've earned from completing mining jobs. The TEA Project development team does not own any TEA and will also need to mine TEA just as other miners do. 
 
 ## CML
-Unlike TEA token, CML is NFT(non fungible token) or a special software license. Each CML has different lifecycle like each tree is different in nature. After a miner purchased a frozen CML. Once CML is unfrozen, the miner can plant this CML on a mining machine to start mining to get TEA tokens. All CML is developed by ELK Insight LLC (US) and authorize them to TEA Project Inc（Singapore). There are total 10,000 CML in genesis block: 1000 A type; 3000 B type and 6000 C type. 
+Unlike TEA tokens, CML is an NFT (non-fungible token) and also functions as a special software license. Each CML has a different lifecycle just as each tree is different in nature. After a miner purchases frozen CML, they must wait for it to defrost to mine with it. Once their CML is defrosted, the miner can plant this CML into a mining machine to start mining to harvest TEA tokens. All CML are developed by ELK Insight LLC (US) and authorizes them to TEA Project Inc（Singapore). There are a total 10,000 CML in the genesis block: 1000 A type; 3000 B type and 6000 C type. 
 
 # How to get CML NFT?
 
 ## Individual investors
-TEA Project won't do airdrop but it will distribute CML to community contributor through mining contests. 
+The TEA Project won't do an airdrop but it will distribute CML to community contributors through mining contests. 
 
-Starting epoch 7, each week all mining contestants are able to choose to sell their TEA(mined TEA from mining contest) to TEA project team and get CML NFT which can be used to plant when main-net goes alive. 
-
-See more details in [[Epoch 7 Mining Contest Rules]]
+Starting in epoch 7, each week all mining contestants are able to choose to sell their TEA (mined TEA from mining contest) to TEA project team and get CML NFT which can be used to plant when the mainnet goes live. See more details in [[Epoch 7 Mining Contest Rules]].
 
 
 ## Institutional investors
-In June 2021, TEA Project completed its seed-round funding. Some top investors including Hashkey get 10% CML as investors. TEA Project will start series A funding soon. If you're interested in investing our project, please contact us at info@teaproject.org
+In June 2021, the TEA Project completed its seed-round funding. Some top investors including Hashkey get 10% CML as investors. The TEA Project will start series A funding soon. If you're interested in investing our project, please contact us at info@teaproject.org
 
 
-# When is main-net live?
+# When will the mainnet be live?
 
-The eventual launch date of the main-net depends on the progress of the project. You can see from every epoch that the product is advancing rapidly. Starting from Epoch7, our test-net should be running continuously. If everything goes well, we hope that the mainnet will go live in the first quarter of 2022. However, this expectation may change at any time.
+The eventual launch date of the mainnet depends on the progress of the project. You can see from every epoch that the product is advancing rapidly. Starting from Epoch7, our testnet should be running continuously. If everything goes well, we hope that the mainnet will go live in the first quarter of 2022. However, this expectation may change at any time.
 
 
 # TEA Project Social Media Links
