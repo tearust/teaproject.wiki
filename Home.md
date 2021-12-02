@@ -34,9 +34,14 @@ Please get to know more according to your own interests:
 
 - [Basic Concepts for Developers](https://github.com/tearust/teaproject/wiki/Developers)
 
-## FAQ
+# FAQ
+- [How does the TEA network handle attacks?](https://github.com/tearust/teaproject/wiki/FAQ:-DDoS-or-Other-Attacks-Against-Miners)
+- [Mining Contest FAQ](https://github.com/tearust/teaproject/wiki/Mining-Contest:-FAQ)
 
 # Mining Contests
+- [Mining Contest: Competitor Checklist](https://github.com/tearust/teaproject/wiki/Mining-Contest:-Competitor-Checklist)
+- [Mining Contest Getting Started Guide](https://github.com/tearust/teaproject/wiki/%5ENewbie-Mining-Contest-Getting-Started-Guide%5E)
+- [Epochs](https://github.com/tearust/teaproject/wiki/Epochs)
 
 ## Read before starting
 All contestants must read and agree to the [[Mining Contest Disclosure Agreement]].
