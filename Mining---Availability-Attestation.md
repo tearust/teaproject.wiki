@@ -24,12 +24,18 @@ C CML performing AA is rewarded by reporting on a B CML mining machine that's go
 - **B CML never go offline**: Ideally we'd like to have 100% uptime from our B CML hosting miners, but that would leave no opportunity to report offline B CML machines for the C Availability Attestation miners. We deal with this scenario by implementing a **fisherman algorithm** where B CML are randomly selected to be fishermen. A healthy mining B CML will not respond to an AA request if it's been chosen as a fisherman, making it look *as if they are unreachable**. The C CML will report this B CML, and other B CML will verify and send a layer1 tx to layer1 to confirm that the C CML report was correct. It will not send a normal report confirmation in this instance (which would knock the reported B CML offline), and instead reward the C CML for doing its job.
 
 # Availability Attestation Reward Amounts
-The AA reward for C CML is a (base reward rate) * (current C CML performance) / (peak C CML performance). There are two base reward rates: 
+The AA reward for C CML is given by the following function:
+
+`(base reward rate) * (current C CML performance) / (peak C CML performance)` 
+
+Note that there are two different base reward rates:
 
 - The base reward rate for a successful offline report.
 - The base reward rate for a successful "fisherman" report. 
 
-A successful offline report will be rewarded more than a successful fisherman report. For example, if the base reward rate for a successful offline report was 100T, and the fisherman base reward rate was 1T, then a C CML with power level 5000 (peak power level of 10,000) at the time of the report would earn the following:
+A successful offline report is rewarded a higher amount compared to a successful fisherman report.
+
+For example, if the base reward rate for a successful offline report was 100T, and the fisherman base reward rate was 1T, then a C CML with power level 5000 (peak power level of 10,000) at the time of the report would earn the following:
 
 - 100T*.5 = 50T for a successful offline report.
 - 1T*.5 = .5T for a successful fisherman report.
