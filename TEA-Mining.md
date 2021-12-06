@@ -21,4 +21,6 @@
 
 - [Mining: Staked TApp Tokens](https://github.com/tearust/teaproject/wiki/Mining:-Staked-TApp-Tokens)
 
+- [Mining: Withdraw TEA Funds from Controller Account](https://github.com/tearust/teaproject/wiki/Mining:-Withdraw-TEA-Funds-from-Controller-Account)
+
 - [Staking](https://github.com/tearust/teaproject/wiki/Staking)
