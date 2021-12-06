@@ -7,7 +7,7 @@ Competitors can join the contest using the the signup form linked below:
 | Epoch 3  | _Completed_            |
 | Epoch 4  | _Completed_            |
 | Epoch 5  | _Completed_            |
-| Epoch 6  | -Completed_ |
+| Epoch 6  | _Completed_ |
 
 The signup form](https://wallet.teaproject.org/#/leader_board) is available in the TEA browser wallet - click on the **Register for competition** button. You can use the signup form to register for test epochs as well, check on the latest status by visiting [our Telegram group](https://t.me/teaprojectorg).
 
