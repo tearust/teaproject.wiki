@@ -118,7 +118,7 @@ But if you see log messages as in the following screenshot (note the "Syncing ..
 
 then your machine is still syncing up to the latest block. Do NOT host any applications just yet. Check again after a few minutes or hours.
 
-# Once You're Miner is Synced Up, Your TEA Mining Machine Can Host TApps 
+# Your TEA Mining Machine Can Host TApps Once It's Synced-up
 
 Visit [the TApps list](https://wallet.teaproject.org/#/tapps_list) to find a TApp you want to host. Miners earn a larger share of the TApp and public service mining rewards compared to stakers: 
 
