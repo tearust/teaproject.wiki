@@ -100,7 +100,7 @@ The success link is confirmation that your miner was installed correctly. Click 
 
 <img width="1101" alt="St-7" src="https://user-images.githubusercontent.com/86096370/137788054-7e218b4c-c60e-4705-a5cd-6ae52366f654.png">
 
-####   How to determine if your node is completely synced-up?
+##   How to Determine if Your Node is Completely Synced-up?
 
 You will need to login (ssh) to your node and type in the following command:
 
