@@ -20,3 +20,6 @@ Note: 9944 and 9933 should be open if you want to be a [validator](https://githu
 ## Adapter
 - 8000
 - (optional) 5011
+
+## Client
+- 5998
