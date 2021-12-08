@@ -100,7 +100,26 @@ The success link is confirmation that your miner was installed correctly. Click 
 
 <img width="1101" alt="St-7" src="https://user-images.githubusercontent.com/86096370/137788054-7e218b4c-c60e-4705-a5cd-6ae52366f654.png">
 
-# You Can Now Host TApps With Your TEA Mining Machine
+####   How to determine if your node is completely synced-up?
+
+You will need to login (ssh) to your node and type in the following command:
+
+`sudo docker logs -f -n 10 delegate-layer1`
+
+If you can see the output like the following screenshot (note the "Imported" lines in the log): </div>
+ 
+![c_1](https://user-images.githubusercontent.com/86096370/145257305-f37c27c1-9081-4abd-873c-ae86b6926cee.png)
+
+then your machine has completed syncing and is ready to host applications.</div>
+
+But if you see log messages as in the following screenshot (note the "Syncing .... target:.....best:... finalized #..." line):
+
+![c_2](https://user-images.githubusercontent.com/86096370/145257308-12d41e9f-ae3c-404d-8663-1bf0cec4bef9.png)
+
+then your machine is still syncing up to the latest block. Do NOT host any applications just yet. Check again after a few minutes or hours.
+
+# Once You're Miner is Synced Up, Your TEA Mining Machine Can Host TApps 
+
 Visit [the TApps list](https://wallet.teaproject.org/#/tapps_list) to find a TApp you want to host. Miners earn a larger share of the TApp and public service mining rewards compared to stakers: 
 
 - 50% of the mining rewards will go to the miner.
