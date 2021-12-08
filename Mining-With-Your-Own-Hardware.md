@@ -100,7 +100,11 @@ The success link is confirmation that your miner was installed correctly. Click 
 
 <img width="1101" alt="St-7" src="https://user-images.githubusercontent.com/86096370/137788054-7e218b4c-c60e-4705-a5cd-6ae52366f654.png">
 
-##   How to Determine if Your Node is Completely Synced-up?
+## IMPORTANT: Your Node Must Be Completely Synced-up Before Hosting
+
+Please read carefully before hosting any applications. Failure to do so could result in penalties.
+
+After you activate your newly planted CML, you still need to wait for your new node to sync up with the blockchain's latest block. Depending on your network speed, this sync-up may take up to a few minutes to several hours. Your node cannot provide any hosting services while negotiating the sync even though the status shows "active". If you host any application and your node hasn't yet synced, your node may be marked as "offline" which will result in a penalty.
 
 You will need to login (ssh) to your node and type in the following command:
 
