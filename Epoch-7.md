@@ -1,6 +1,6 @@
 # Epoch 7
 
-Epoch 7 continue to require contestants to pay to purchase contest CML seeds. 
+Epoch 7 continue to require contestants to pay to purchase contest CML seeds. Click [Purchase form](https://forms.gle/jeBkBn8wDj1np92eA).
 
 In epoch 7:
 
