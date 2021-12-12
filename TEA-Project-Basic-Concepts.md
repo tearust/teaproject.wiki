@@ -1,4 +1,4 @@
-# Basic concepts of the TEA Project
+
 TEA Project includes a lot of innovative concepts which might be difficult to understand at once. Therefore, we need this wiki to help community members understand these concepts. 
 
 We will introduce a few concepts below:
