@@ -1,1 +1,1 @@
-[TEA Project Home](teaproject.org)  
+| [TEA Project Web](teaproject.org) | [Twitter](https://twitter.com/teaprojectorg)| [Medium Blog](https://teaproject.medium.com/) | [TEA Web Wallet](wallet.teaproject.org) | [Telegram](https://t.me/teaprojectorg) | [中文维基](https://github.com/tearust/Chinese-wiki/wiki) | 
