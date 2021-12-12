@@ -13,7 +13,7 @@ In epoch 7:
 - Contestants can now transfer funds and [CML Coupons](https://github.com/tearust/teaproject/wiki/CML-Coupons).
 - epoch 7 is planned to run continuously until the team decide to stop. Any update happens during epoch 7, contestants should be able to see the notification on the My CML. When update notified, click to see the instruction. Follow the instructions to update. Ignore the update notification or fail to update will result in forced offline after the grace period.
 - TEA Party won't be available in the beginning of epoch 7 but will be added later. 
-- epoch 7 won't give out USDT reward. Each week, contestants are eligible to be rewarded with mainnet CML coupon. 
+- epoch 7 won't give out USDT reward. Each week, contestants are eligible for being rewarded with mainnet CML coupon. 
 - The team has right to change rules and epoch CML price during this epoch. 
 
 
