@@ -1,10 +1,10 @@
 # Epoch 7
 
-Epoch 7 continue to require contestants to pay to purchase CML seeds. 
+Epoch 7 continue to require contestants to pay to purchase contest CML seeds. 
 
 In epoch 7:
 
-- Contestants will purchase CML coupons redeemable for seeds using their own crypto and can use [Genesis TEA loans](https://github.com/tearust/teaproject/wiki/Genesis-TEA-Loans) to obtain TEA funds necessary for staking slots and interacting with TApps. 
+- Contestants will purchase contest CML coupons redeemable for seeds using their own crypto and can use [Genesis TEA loans](https://github.com/tearust/teaproject/wiki/Genesis-TEA-Loans) to obtain TEA funds necessary for staking slots and interacting with TApps. 
 - [Mining](https://github.com/tearust/teaproject/wiki/Mining) involves [setting up actual mining hardware](https://github.com/tearust/teaproject/wiki/Mining-With-Your-Own-Hardware).
 - C CML can earn [Availability Attestation rewards](https://github.com/tearust/teaproject/wiki/Mining---Availability-Attestation) by monitoring the availability of B CML. An added benefit of running a C CML miner is that there's no need for a public IP and there's therefore no need to rent a cloud server. A typical home computer with a residential internet connection is sufficient to mine with a Type C CML.
 - [PoS staking and mining](https://support.polkadot.network/support/solutions/articles/65000168057-how-do-i-stake-nominate-on-polkadot-) are possible in layer-1, the same as Polkadot. Miners wishing to earn through PoS can [use this url](https://polkadot.js.org/apps/?rpc=wss%3A%2F%2Fwallet.teaproject.org%2Fwss1#/staking).
@@ -18,7 +18,7 @@ In epoch 7:
 
 
 # Epoch 7 - CML prices
-The contest CML can now be purchased directly by contestants. Contestants can send BUSDT to the wallet listed on the registration form for the CML they want. Further purchases can be done by contacting us at our [Telegram group](https://t.me/teaprojectorg). Note that these only exist for the epoch they were issued on and aren't the mainnet CML that will be issued later.
+The contest CML can now be purchased directly by contestants. [Purchase form](https://forms.gle/jeBkBn8wDj1np92eA)Contestants can send BUSDT to the wallet listed on the registration form for the CML they want. Further purchases can be done by contacting us at our [Telegram group](https://t.me/teaprojectorg). Note that these only exist for the epoch they were issued on and aren't the mainnet CML that will be issued later.
 
 The pricing is as follows:
 
