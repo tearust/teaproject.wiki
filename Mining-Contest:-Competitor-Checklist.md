@@ -1,5 +1,5 @@
 # Competitor's Guide to Getting Started
-Competitors can join the contest using the the signup form linked below:
+Competitors can join the contest using the the signup form on [the leader board page](https://wallet.teaproject.org/#/leader_board) in the TEA browser wallet - click on the **Register for competition** button. After that, contestants can purchase contest CML using the form below:
 
 | Epoch  | Signup Form |
 | ------------- | ----------------------- |
@@ -8,8 +8,9 @@ Competitors can join the contest using the the signup form linked below:
 | Epoch 4  | _Completed_            |
 | Epoch 5  | _Completed_            |
 | Epoch 6  | _Completed_ |
+| Epoch 7  | [Purchase form](https://forms.gle/jeBkBn8wDj1np92eA) |
 
-The signup form](https://wallet.teaproject.org/#/leader_board) is available in the TEA browser wallet - click on the **Register for competition** button. You can use the signup form to register for test epochs as well, check on the latest status by visiting [our Telegram group](https://t.me/teaprojectorg).
+The signup form can be used to register for test epochs as well, check on the latest status by visiting [our Telegram group](https://t.me/teaprojectorg).
 
 Competitors will need to first install the polkadot{.js} extension and setup a wallet account.
 
