@@ -35,7 +35,7 @@ If not all the mainnet coupons are redeemed by the end of the week, the remainin
 
 # Do I need to send all my assets for the reward mainnet coupon?
 
-You can, but we do not recommend you do so. You will need enough funding to continue mining or investing. Unless you decided to stop the contest. Your assets will stay in your wallet and roll over to the next week. It will not expire unless some serious bugs cause we have to stop the test net.
+You can, but we do not recommend you do so. You will need enough funding to continue mining or investing. Unless you decided to stop the contest. Your assets will stay in your wallet and roll over to the next week. It will not expire unless some serious bugs cause we have to stop the test net. If that happens, contestants will have time to exchange their assets for CML coupons if the epoch needs to be stopped prematurely.
 
 # What can I do if I only have a fraction of the mainnet coupon?
 
