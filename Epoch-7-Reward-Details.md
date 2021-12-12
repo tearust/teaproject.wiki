@@ -1,4 +1,4 @@
-In the beginning of epoch 7, 3 mainnet CML coupons will be rewarded to contestants each week. (1 mainnet coupon can redeem 1 mainnet type C CML; 2 mainnet coupons can redeem 1 mainnet type B CML; 4 mainnet coupons can redeem 1 mainnet type CML). 
+In the beginning of epoch 7, 3 mainnet CML coupons will be rewarded to contestants each week. (1 mainnet coupon can redeem 1 mainnet type C CML; 2 mainnet coupons can redeem 1 mainnet type B CML; 4 mainnet coupons can redeem 1 mainnet type A CML). 
 
 - At end of each week, percentage of contestant's TEA assets out of total contestants' asset will be used to calculate how many mainnet CML coupon each contestant is eligible for. (For example, Bob's TEA asset is 10% of total contestants' asset at end of week 1, he is eligible for getting 0.1x3 = 0.3 mainnet CML coupon)
 
