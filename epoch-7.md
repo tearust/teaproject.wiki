@@ -22,5 +22,5 @@ The contest CML can now be purchased directly by contestants. Contestants can se
 
 The pricing is as follows:
 
-Type B: 20 USDT
-Type C: 15 USDT
+- Type B: 20 USDT
+- Type C: 15 USDT
