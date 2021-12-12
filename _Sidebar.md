@@ -1,3 +1,3 @@
-Announcement
+### Announcement
 
 - [[Mining Competition]]
