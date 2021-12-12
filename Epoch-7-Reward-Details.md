@@ -1,33 +1,37 @@
-# What is the reward?
-A temporary mainnet coupon. Whoever owns this mainnet coupon can redeem the real CML coupon when the mainnet starts.
+# What is the competition reward?
+Rewards for epoch 7 will be mainnet CML Coupons. Whoever owns these mainnet coupons can redeem them for real CML coupon when the mainnet starts.
 
-1 mainnet coupon can redeem 1 mainnet type C CML; 2 mainnet coupons can redeem 1 mainnet type B CML; 4 mainnet coupons can redeem 1 mainnet type A CML.
+The exchange rate is as follows:
 
-All the mainnet CML NFTs have the defrost schedule of "team", not "investor". 
+- 1 mainnet coupon can be redeemed for 1 mainnet type C CML.
+- 2 mainnet coupons can be redeemed for 1 mainnet type B CML.
+- 4 mainnet coupons can be redeemed for 1 mainnet type A CML.
 
-# When and how much the reward is issued?
-Every week, 3 mainnet CML coupons will be rewarded to the contest. All contestants share this reward. The number is subject to change based on the contestant number and total assets in the contest. We start from 3 at the beginning of epoch7. 
+Contestants will be redeeming these vouchers for mainnet CML NFTs that have the defrost schedule of "team", not "investor". 
 
-# How the buy-back rate is calculated?
+# What is the reward distribution schedule?
+Every week, 3 mainnet CML coupons will be rewarded to contest participants. All contestants share this reward. The number is subject to change based on the number of contestants and the total amount of TEA assets during the epoch. We'll start with 3 mainnet CML Coupons at the beginning of epoch 7. 
+
+# How is the buy-back rate calculated?
 
 At end of each week, a snapshot of the total assets is taken. A buy-back rate is calculated and posted to the telegram channel. 
 ```
-rate = (total TEA assets in the contest at the time of the snapshot ) / (number of mainnet CML coupons)
+Buy-back rate = (total TEA assets in the contest at the time of the snapshot ) / (number of mainnet CML coupons)
 ```
-For example, if at the end of the first week, there are 30000TEA in total assets (for all contestants). then the rate is 0.00001.
+For example, if at the end of the first week, there are 30000TEA in total assets (for all contestants), then the rate is 0.0001 mainnet CML coupon per asset value (measured in TEA) in any contestant's wallet.
 
-Anyone can transfer any amount of TEA to NPC address **5D2od84fg3GScGR139Li56raDWNQQhzgYbV7QsEJKS4KfTGv** then notify NPC for reward. NPC will send the reward mainnet coupon to the **same** sender address. 
+Anyone can transfer any amount of TEA to NPC address **5D2od84fg3GScGR139Li56raDWNQQhzgYbV7QsEJKS4KfTGv** and then notify NPC to receive their reward. NPC will send the reward mainnet coupon to the **same** sender address. 
 
 # Rate expiration
 
-As long as the new rate is posted (next week), the old rate will be expired immediately. You will need to use the new rate.
+Whenever a new rate is posted, the old rate will immediately no longer be valid. The new rate will be the prevailing rate until a new buy-back rate is posted.
 
 # Running out of the reward
-Every week, the total of the mainnet coupon is a fixed number. At the time of the snapshot, the total assets can covert all the reward (eg. 3 coupons at the beginning). But there is a chance that more TEA assets are generated during the following week, there could be someone trying to redeem the mainnet coupon but all of the coupon for this week has run out. In this case, he cannot get a reward this week. The rate is no longer valid after the reward coupon runs out. The new rate is set at the beginning of next week.
+Every week, the total of the mainnet coupon is a fixed number. At the time of the snapshot, the total assets can convert all the reward (eg. 3 coupons at the beginning). But there is a chance that more TEA assets are generated during the following week, so there could be someone trying to redeem the mainnet coupon but all of the coupon for the present week has already run out. In this case, they cannot get a reward in the current week. Generally speaking, the buy-back rate is no longer valid after the reward coupons are completely exchanged for during the week. Contestants will have to wait until the new rate is set at the beginning of the next week.
 
 # Remaining mainnet coupons that not redeemed
 
-If not all the mainnet coupons are redeemed by the end of the week. When new week stars, the remaining coupons are slashed. They will not be rolled over to the next week.
+If not all the mainnet coupons are redeemed by the end of the week, the remaining coupons are slashed when new week stars. They will not be rolled over to the next week.
 
 # Do I need to send all my assets for the reward mainnet coupon?
 
@@ -44,14 +48,14 @@ For example, if you have 5.352 mainnet coupons, you can redeem to any of the com
 - one B, four C
 - .... any other combination
 
-But the 0.352 won't be redeemed. You can sell it to someone who needs the 0.352 to make it up to an integer. Or you buy from others to make your coupon to 6
+But the 0.352 won't be redeemed. You can sell it to someone who needs the 0.352 to make it up to an integer. Or you buy from others to bring your coupon up to 6.
 
 # Where I can see my rewarded mainnet CML coupon?
 
 TEA Project will keep a tracking record of mainnet CML coupon earned by account address (i.e. Polkdot wallet address). Please note that if you change your account address later, TEA Project won't be responsible for transfering your mainnet CML coupon to your new address. 
 
-This process may be updated to automatic later. But at this moment, we will start with the manual process.
+This process may be updated to be automatic later. But at this moment, we will start with the manual process.
 
-# Rules is subject to change without notice
+# Rules are subject to change without notice
 
-TEA Project team has a right to change this rule and the amount of rewards during epoch 7. 
+TEA Project team has a right to change any of rules and the amount of rewards during epoch 7. 
