@@ -1,3 +1,3 @@
-### Announcement
+## Wiki
 
-- [[Mining Competition]]
+* [Home](https://github.com/tearust/teaproject/wiki)
