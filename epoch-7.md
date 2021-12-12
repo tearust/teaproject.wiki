@@ -11,7 +11,7 @@ In epoch 7:
 - Contestants can use any Youtube video to create TEAflucener TApp but only video approved by Sudo will get tips which means if your video doesn't get an approval from Sudo, your TApp won't receive any tips(i.e. revenue).  
 - There are two constraints for anyone creating a TApp: **1)** there is a 100T non-refundable deposit for creating a TApp and **2)** the contestant has 24 hours to get the TApp hosted. If the TApp isn't hosted within 24 hours, the TApp is manually taken back from the user ready to be deployed by someone else and the user loses their 100T deposit. 
 - Contestants can now transfer funds and [CML Coupons](https://github.com/tearust/teaproject/wiki/CML-Coupons).
-- epoch 7 won't stop until the team decide to stop. Any update happens during epoch 7, contestants should be able to see the notification on the My CML. When update notified, click to see the instruction. Follow the instructions to update. Ignore the update notification or fail to update will result in forced offline after the grace period.
+- epoch 7 is planned to run continuously until the team decide to stop. Any update happens during epoch 7, contestants should be able to see the notification on the My CML. When update notified, click to see the instruction. Follow the instructions to update. Ignore the update notification or fail to update will result in forced offline after the grace period.
 - TEA Party won't be available in the beginning of epoch 7 but will be added later. 
 - epoch 7 won't give out USDT reward. Each week, contestants are eligible to be rewarded with mainnet CML coupon. 
 - The team has right to change rules and epoch CML price during this epoch. 
