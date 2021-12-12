@@ -6,5 +6,5 @@ The organization of this wiki is based on short headings and links so that the r
 ### How to navigate this Wiki
 Click sidebar and go to contents you want to read 
 
-## [Announcement]()
+## [Announcement](https://github.com/tearust/teaproject/wiki/Announcement)
 
