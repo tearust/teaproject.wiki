@@ -29,9 +29,9 @@ Whenever a new rate is posted, the old rate will immediately no longer be valid.
 # Running out of the reward
 Every week, the total of the mainnet coupon is a fixed number. At the time of the snapshot, the total assets can convert all the reward (eg. 3 coupons at the beginning). But there is a chance that more TEA assets are generated during the following week, so there could be someone trying to redeem the mainnet coupon but all of the coupon for the present week has already run out. In this case, they cannot get a reward in the current week. Generally speaking, the buy-back rate is no longer valid after the reward coupons are completely exchanged for during the week. Contestants will have to wait until the new rate is set at the beginning of the next week.
 
-# Remaining mainnet coupons that not redeemed
+# Remaining mainnet coupons roll over to the next week
 
-If not all the mainnet coupons are redeemed by the end of the week, the remaining coupons are slashed when new week stars. They will not be rolled over to the next week.
+If not all the mainnet coupons are redeemed by the end of the week, the remaining coupons are rolled over to the next week. When the new week starts, these rolled-over CML mainnet coupons will be added to the 3 allotted for the new week.
 
 # Do I need to send all my assets for the reward mainnet coupon?
 
