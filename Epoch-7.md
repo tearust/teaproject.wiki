@@ -18,7 +18,7 @@ In epoch 7:
 
 
 # Epoch 7 - CML prices
-The contest CML can now be purchased directly by contestants. Click[Purchase form](https://forms.gle/jeBkBn8wDj1np92eA). Contestants can send BUSDT to the wallet listed on the registration form for the CML they want. Further purchases can be done by contacting us at our [Telegram group](https://t.me/teaprojectorg). Note that these only exist for the epoch they were issued on and aren't the mainnet CML that will be issued later.
+The contest CML can now be purchased directly by contestants. Click [Purchase form](https://forms.gle/jeBkBn8wDj1np92eA). Contestants can send BUSDT to the wallet listed on the registration form for the CML they want. Further purchases can be done by contacting us at our [Telegram group](https://t.me/teaprojectorg). Note that these only exist for the epoch they were issued on and aren't the mainnet CML that will be issued later.
 
 The pricing is as follows:
 
