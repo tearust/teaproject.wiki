@@ -8,10 +8,10 @@ Click sidebar and go to contents you want to read <img width="483" alt="Screen S
 
 
 
-## Announcement!
+### Announcement!
 
 - **Epoch 7 mining contest is live** - [Learn more about our epoch 7 mining contest](https://github.com/tearust/teaproject/wiki/Epoch-7).
 
-## Where to start?
+### Where to start?
 
 - [Newbie Guideline](https://github.com/tearust/teaproject/wiki/%5ENewbie-Mining-Contest-Getting-Started-Guide%5E)
