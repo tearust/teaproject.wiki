@@ -6,7 +6,7 @@ The organization of this wiki is based on short headings and links so that the r
 ### How to navigate this Wiki
 Click sidebar and go to contents you want to read.
 
-## [Announcement!](https://github.com/tearust/teaproject/wiki/Announcement)
+## Announcement!
 
 - **Epoch 7 mining contest is live** - [Learn more about our epoch 7 mining contest](https://github.com/tearust/teaproject/wiki/Epoch-7).
 
