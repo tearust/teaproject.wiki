@@ -10,7 +10,7 @@ Unlike TEA tokens, CML is an NFT (non-fungible token) and also functions as a sp
 ## Individual investors
 The TEA Project won't do an airdrop but it will distribute CML to community contributors through mining contests. 
 
-Starting in epoch 7, each week all mining contestants are able to choose to sell their TEA (mined TEA from mining contest) to TEA project team and get CML NFT which can be used to plant when the mainnet goes live. See more details in [Epoch 7 Mining Contest Rules](https://github.com/tearust/teaproject/wiki/Epoch-7).
+Starting in epoch 7, each week all mining contestants are able to choose to sell their TEA (mined TEA from mining contest) to TEA project team and get mainnet CML coupon which can be used to redeem for CML NFT and plant when the mainnet goes live. See more details in [Epoch 7 Mining Contest Rules](https://github.com/tearust/teaproject/wiki/Epoch-7).
 
 
 ## Institutional investors
