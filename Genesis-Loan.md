@@ -2,4 +2,4 @@ Genesis Loan is a loan using CML seeds (including frozen ones) as collateral. A 
 - **C CML seed** - 1500T
 - **B CML seed** - 3000T
 
-More info about Genesis loan, check [here]().
+More info about Genesis loan, check [here](https://github.com/tearust/teaproject/wiki/Genesis-TEA-Loans).
