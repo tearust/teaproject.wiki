@@ -1,4 +1,4 @@
-## Wiki
+## Index
 
 * [Home](https://github.com/tearust/teaproject/wiki)
 * [Announcement](https://github.com/tearust/teaproject/wiki/Announcement)
