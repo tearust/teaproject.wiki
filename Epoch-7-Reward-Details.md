@@ -20,7 +20,7 @@ Buy-back rate = (total TEA assets in the contest at the time of the snapshot ) /
 ```
 For example, if at the end of the first week, there are 30000TEA in total assets (for all contestants), then the rate is 0.0001 mainnet CML coupon per asset value (measured in TEA) in any contestant's wallet.
 
-Anyone can transfer any amount of TEA to NPC address **5D2od84fg3GScGR139Li56raDWNQQhzgYbV7QsEJKS4KfTGv** and then notify NPC to receive their reward. NPC will send the reward mainnet coupon to the **same** sender address. 
+Anyone can transfer any amount of TEA to NPC address **5D2od84fg3GScGR139Li56raDWNQQhzgYbV7QsEJKS4KfTGv** and then [notify NPC](https://docs.google.com/forms/d/e/1FAIpQLSdLSD7JPA_9xF4qzYMM3gyUPqWJ_smiC3v28YQR0tq5Y07ZhA/viewform) to receive their reward. NPC will send the reward mainnet coupon to the **same** sender address. 
 
 # Rate expiration
 
@@ -50,9 +50,9 @@ For example, if you have 5.352 mainnet coupons, you can redeem to any of the com
 
 But the 0.352 won't be redeemed. You can sell it to someone who needs the 0.352 to make it up to an integer. Or you buy from others to bring your coupon up to 6.
 
-# Where I can see my rewarded mainnet CML coupon?
+# Where can I see the rewarded mainnet CML Coupons?
 
-TEA Project will keep a tracking record of mainnet CML coupon earned by account address (i.e. Polkdot wallet address). Please note that if you change your account address later, TEA Project won't be responsible for transfering your mainnet CML coupon to your new address. 
+The TEA Project will keep a track record of mainnet CML coupons earned by each account address (i.e. Polkdot wallet address) which [can be viewed here](https://docs.google.com/spreadsheets/d/1NifxSCNpPxS0FAwDa3BKtXUrkos29ZdAwGb-XPF6xLE/edit?usp=sharing). Please note that if you change your account address later, TEA Project won't be responsible for transfering your mainnet CML coupon to your new address. 
 
 This process may be updated to be automatic later. But at this moment, we will start with the manual process.
 
