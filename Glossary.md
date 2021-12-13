@@ -4,3 +4,6 @@
 - [Staking](https://github.com/tearust/teaproject/wiki/What-is-staking%3F)
 - [Hosting](https://github.com/tearust/teaproject/wiki/Mining:-Host-and-Unhost-TApps)
 - [TApp](https://github.com/tearust/teaproject/wiki/TApps)
+- [Mining Contest](https://github.com/tearust/teaproject/wiki/Mining-Contest)
+- [Bonding curve](https://github.com/tearust/teaproject/wiki/Bonding-curve)
+- [Theta](https://github.com/tearust/teaproject/wiki/Bonding-Curve-Theta#theta-as-tapp-creator)
