@@ -78,15 +78,15 @@ In the modal popup, fill in the following boxes:
 
 # 4. Purchase Contest CML
 
-Now that you've signed up for the contest, it's time to purchase some contest CML. CML is what you'll use to generate TEA revenue. The more TEA revenue you generate, the higher on the leader board you'll be. Your total TEA value in your wallet (which includes TApp tokens) is weighed proportional to the overall amount of TEA in the system and used to determine your reward. For example, if your wallet value is 1000T and there is a total of 10,000T in the system, then you'll earn 10% of the weekly $1000 prize amount ($100).
+Now that you've signed up for the contest, it's time to purchase some contest CML. CML is what you'll use to generate TEA revenue. The more TEA revenue you generate, the higher on the leader board you'll be. Your total TEA value in your wallet (which includes TApp tokens) is weighed proportional to the overall amount of TEA in the system and used to determine your reward. For example, if your wallet value is 1000T and there is a total of 10,000T in the system, then you'll be eligible for getting 10% of the weekly prize.
 
 Let's go ahead and purchase the contest CML tokens by using the **Buy CML** link at the top of the [contest checklist](https://github.com/tearust/teaproject/wiki/Mining-Contest:-Competitor-Checklist).
+￼
+
+![image](https://user-images.githubusercontent.com/12605218/145863567-07a1fafa-403e-4c9a-8a6b-c8b0d9732856.png)￼
 
 
-
-![Screen Shot 2021-11-23 at 11 01 49 PM](https://user-images.githubusercontent.com/86096370/143190610-7f8f9219-3332-4f4f-a51b-52de91913c55.png)
-
-
+￼
 - Any fields with a **red \*** are required. Pay particular attention to the checkboxes for selecting your B and C contest CML. You can use both for mining, with the B CML being more powerful and able to host TApps, the decentralized apps running on the TEA network. Add up however many B and C contest CML you've selected and move on to the next step in the form to pay for them. (Remember, this is for contest CML and not mainnet CML).
 
 - The form asks you to transfer the total for your contest CML using USDT on the Binance Smart Chain to the following address: 0x01aAfA86B5f360fa31450664Df1Eed7cC92D2826
