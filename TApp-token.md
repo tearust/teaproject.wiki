@@ -1,0 +1,1 @@
+Each TApp issues TApp token via bonding curve. TApp token can be purchased from or sold to TApp bonding curve. TApp token holders are eligible for TApp dividend distribution. 
