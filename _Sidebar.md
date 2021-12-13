@@ -7,4 +7,5 @@
 * [Whitepaper]()
 * [Tech documents]()
 * [TEA Project FAQ](https://github.com/tearust/teaproject/wiki/FAQ)
+* [Glossary]()
 * [Social Media Links](https://github.com/tearust/teaproject/wiki/Social-Media)
