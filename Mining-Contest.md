@@ -27,4 +27,4 @@ Read the mining contest rules [here](https://github.com/tearust/teaproject/wiki/
 
 - Everything you need to know about [[TApps]]
 
-- [FAQ](https://github.com/tearust/teaproject/wiki/Mining-Contest:-FAQ)
+- [FAQ](https://github.com/tearust/teaproject/wiki/Mining-Contest-FAQ-(updated-for-epoch-7))
