@@ -83,8 +83,7 @@ Now that you've signed up for the contest, it's time to purchase some contest CM
 Let's go ahead and purchase the contest CML tokens by using the **Buy CML** link at the top of the [contest checklist](https://github.com/tearust/teaproject/wiki/Mining-Contest:-Competitor-Checklist).
 ￼
 
-![image](https://user-images.githubusercontent.com/12605218/145863567-07a1fafa-403e-4c9a-8a6b-c8b0d9732856.png)￼
-
+<img width="500" alt="purchase form" src="https://user-images.githubusercontent.com/12605218/145863567-07a1fafa-403e-4c9a-8a6b-c8b0d9732856.png">
 
 ￼
 - Any fields with a **red \*** are required. Pay particular attention to the checkboxes for selecting your B and C contest CML. You can use both for mining, with the B CML being more powerful and able to host TApps, the decentralized apps running on the TEA network. Add up however many B and C contest CML you've selected and move on to the next step in the form to pay for them. (Remember, this is for contest CML and not mainnet CML).
