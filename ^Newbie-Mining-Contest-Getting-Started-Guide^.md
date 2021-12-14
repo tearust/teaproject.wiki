@@ -69,12 +69,11 @@ The next step is to actually register for the mining contest. From the **Leader 
 In the modal popup, fill in the following boxes:
 
 
-<img width="996" alt="Screen Shot 2021-11-23 at 10 43 37 PM" src="https://user-images.githubusercontent.com/86096370/143188187-35c5e462-d706-40a3-8603-6a9182952e8a.png">
+<img width="949" alt="Screen Shot 2021-12-13 at 3 28 55 PM" src="https://user-images.githubusercontent.com/86096370/145908449-e5263ff8-0c13-47ee-9fae-6438084916db.png">
 
 
 - The first box, listed as **user** above, is your Polkadot wallet address you just copied.
-- **ERC20 address** is the address you will receive rewards at. We currently use the Binance Smart Chain to distribute rewards so make sure to have the [BSC chain added to your Metamask](https://academy.binance.com/en/articles/connecting-metamask-to-binance-smart-chain) or Web3 wallet.
-- **Email address** is for receiving payment receipts and contest notifications. Make sure to use a valid email address so you can be notified how to claim your contest rewards.
+- **Email address** is for receiving reward receipts and contest notifications. Make sure to use a valid email address so you can be notified regarding your contest rewards.
 
 # 4. Purchase Contest CML
 
