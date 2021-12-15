@@ -63,7 +63,9 @@ Output will be like the following which we'll use as an example to assign the ke
 Again be careful that there's no extra white space.
 
 **After insert grandpa key you should restart to let the changes take effect, the restart steps are: **
+
 From the `delegator-resources` directory, execute the following command:
+
 `./tools.sh restart`
 
 # 6. Connect to the validator staking page
