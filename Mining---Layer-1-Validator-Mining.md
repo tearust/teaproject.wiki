@@ -13,13 +13,7 @@ First `cd` into the `delegator-resources` subdirectory containing your mining ma
 
 <img width="574" alt="Screen Shot 2021-11-24 at 2 13 57 PM" src="https://user-images.githubusercontent.com/86096370/143319480-715cbd80-aa44-4e33-b968-20174744c0d6.png">
 
-# 2. Restart docker so changes take affect 
-
-From the `delegator-resources` directory, execute the following command:
-
-`./tools.sh restart`
-
-# 3. Use SSH to make a tunnel
+# 2. Use SSH to make a tunnel
 
 To access layer-1 of our remote server through https://polkadot.js.org/apps , a simple way is use ssh tunnel like this:
 ```
@@ -29,7 +23,7 @@ Note the username and IP in `root@222.222.222.222` should be replaced with your 
 
 After the ssh tunnel is established successfully, we can access layer-1 of our server through https://polkadot.js.org/apps/?rpc=ws%3A%2F%2F127.0.0.1%3A9944#/explorer
 
-# 4. Insert BABE key
+# 3. Insert BABE key
 You can use the `subkey generate` command located in the `delegator-resources` directory to generate your required keys for validator mining. You'll then add these keys to the keystore of the user running layer-1.
 
 **1.** Generate your sr25519 **BABE** key by running the following command:
@@ -46,7 +40,7 @@ Output will be like the following which we'll use as an example to assign the ke
 
 Be careful about any extra white space, otherwise the inserted key might not be what you expect.
 
-# 5. Insert Grandpa key
+# 4. Insert Grandpa key
 
 **1.** Generate your ed25519 **Grandpa** key by running the following command:
 
@@ -62,7 +56,7 @@ Output will be like the following which we'll use as an example to assign the ke
 
 Again be careful that there's no extra white space.
 
-**After inserting the grandpa key you should restart to let the changes take effect, the restart steps are: **
+# 5. Restart docker so changes take affect 
 
 From the `delegator-resources` directory, execute the following command:
 
