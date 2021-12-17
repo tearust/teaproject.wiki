@@ -1,9 +1,7 @@
-# Hardware Prerequisites for Layer-1 Mining
-Becoming a layer-1 validator is hardware-intensive and requires the following:
+# Prerequisites for Layer-1 Mining
+Becoming a layer-1 validator has the same hardware requirements as CML mining, notably a minimum of 2GB of ram. 
 
-- **CPU** - Intel Core i7-7700K CPU @ 4.20GHz
-- **Storage** - A NVMe solid state drive. Should be reasonably sized to deal with blockchain growth. Starting around 80GB - 160GB will be okay for the first six months of Polkadot, but will need to be re-evaluated every six months.
-- **Memory** - 64GB. 
+Beyond that, please note that PoS validator mining on a substrate-based blockchain is more difficult than setting up a CML miner on our layer-2. Also note that your deposit will be slashed if you're unsuccessful in keeping your validator online. There are many ways to earn TEA from mining to staking to holding TApp tokens. If the reader has any difficulty in following the steps below, they shouldn't feel compelled to try to attempt validator mining.
 
 # Set Up Your Machine for Validator Staking Rewards
 - This setup guide should only be used after you've already setup your machine for [CML mining](https://github.com/tearust/teaproject/wiki/Mining-With-Your-Own-Hardware) by running the miner installation script.
