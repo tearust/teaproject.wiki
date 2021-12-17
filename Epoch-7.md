@@ -24,3 +24,21 @@ The pricing is as follows:
 
 - Type B: 20 USDT
 - Type C: 15 USDT
+
+# Epoch 7 - TApp consume actions
+
+When consumers use a TApp this brings TEA into that TApp's token bonding curve. During testing epochs, we only have miners and TApps without consumers so we must try different schemes to simulate TApp usage. TApp demand brings TApp token payouts in the form of dividends to TApp developers, investors, and curators.
+
+The consume action payouts for epoch 7 TApps will be as follows:
+
+1. **Referral TApps:** This is new for epoch 7. Each contestant will have their own TApp with a referral code tied to it. Anytime they entice someone else to join the TEA mining contest using their referral code, this will trigger a consume action in their TApp at a rate of $1 spend = 100T of consume action for every $1 their referral spends purchasing contest CML. Every time their referral uses the referral code the referral's TApp will benefit through a consume action.
+
+- Note that the contestant making the referral can sell the TApp token immediately to get the all the TEA out for their starting funds (instead of taking out a Genesis collateral loan).
+- Self-referrals are allowed, so every purchase of contest CML a contestant makes will create a consume action in their TApp. Technically speaking, if no referral code is given then the purchase will fund the purchaser's TApp if it has been created. If it's the first such consume action into the user's TApp (i.e. the user is first entering the contest), then the user must create their referral TApp and then contacts us for us to manually consume the referral amount into their TApp token bonding curve.
+
+2. **TEAfluencer TApps:** These will continue to be tie consume actions to YouTube video views, but they will be at a reduced rate in epoch 7.
+
+- The videos must relate to the TEA Project and must be approved by the Sudo account for tip outs to occur.
+- The consume action payouts for TEA Project-related YouTube videos will be as follows: 1T per view with a 25T cap that resets every 1000 blocks. There's no minimal tip amount for TEAfluencer TApps in epoch 7 (i.e. if a particular video gets 0 views in a 1000 block period, then it won't receive any tip for those 1000 blocks).
+
+3. **TEA Party TApps:** TBA.
