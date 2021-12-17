@@ -11,7 +11,7 @@ Once a TApp using the **TEAfluencer Social Influencer** template is running on t
 
 The tip amount is administratively set for each epoch. 
 
-- In epoch 5-6, YouTube videos earned 100T per new view (2500T cap per tipping round) with a minimum of 100T paid out even if there were no views during each 1000 block round.
+- In epochs 5 & 6, YouTube videos earned 100T per new view (2500T cap per tipping round) with a minimum of 100T paid out even if there were no views during each 1000 block round.
 - In epoch 7.1, the payout was reduced to 1T per view with a 25T cap that resets every 1000 blocks and no minimal tip amount guaranteed.
 
 "New" is the current number minus the previous number. Previous number is the number when it was at last tipping block.
