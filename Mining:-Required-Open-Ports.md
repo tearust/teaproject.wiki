@@ -1,6 +1,6 @@
-Your mining machine will require the following ports to be open in order to mine on the TEA network. You can check which ports are open on your machine using a tool like `nmap` or `netstat`:
+Your mining machine will require the following ports to be open in order to mine on the TEA network. You can check which ports are open on your machine using a tool like `nmap`:
 
-`sudo netstat -plunt`
+`sudo nmap localhost`
 
 ## Layer1
 - 30333
