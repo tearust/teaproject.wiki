@@ -36,6 +36,8 @@ The consume action payouts for epoch 7 TApps will be as follows:
 - Note that the contestant making the referral can sell the TApp token immediately to get the all the TEA out for their starting funds (instead of taking out a Genesis collateral loan).
 - Self-referrals are allowed, so every purchase of contest CML a contestant makes will create a consume action in their TApp. Technically speaking, if no referral code is given then the purchase will fund the purchaser's TApp if it has been created. If it's the first such consume action into the user's TApp (i.e. the user is first entering the contest), then the user must create their referral TApp and then contacts us for us to manually consume the referral amount into their TApp token bonding curve.
 
+In the Google form, you can leave the **Referral code** portion blank if you wish to earn a self-referral.  
+
 2. **TEAfluencer TApps:** These will continue to be tie consume actions to YouTube video views, but they will be at a reduced rate in epoch 7.
 
 - The videos must relate to the TEA Project and must be approved by the Sudo account for tip outs to occur.
