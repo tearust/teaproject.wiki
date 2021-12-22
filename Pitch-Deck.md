@@ -1,5 +1,24 @@
-<object data="https://teaproject.org/pdf/Pitch_deck.pdf" type="application/pdf" width="700px" height="700px">
-    <embed src="https://teaproject.org/pdf/Pitch_deck.pdf">
-        <p>This browser does not support PDFs. Please download the Pitch Deck to view it: <a href="https://teaproject.org/pdf/Pitch_deck.pdf">Download PDF</a>.</p>
-    </embed>
-</object>
+The PDF of the Pitch Deck is also available [by clicking here](https://teaproject.org/pdf/Pitch_deck.pdf).
+
+![1](https://user-images.githubusercontent.com/86096370/147145027-e2a7679a-f54e-44dc-aac1-d781c95b946f.jpg)
+![2](https://user-images.githubusercontent.com/86096370/147145033-2bd528dc-b965-4e5a-add2-d0ed48149872.jpg)
+![3](https://user-images.githubusercontent.com/86096370/147145036-f1b3cbfe-666d-4549-8ba3-59391ca4faac.jpg)
+![4](https://user-images.githubusercontent.com/86096370/147145040-eac1b5ef-dcc1-4de1-b72f-6093d535f71b.jpg)
+![5](https://user-images.githubusercontent.com/86096370/147145043-476b0ac6-334e-4d24-b1c4-6d7bb4836e28.jpg)
+![6](https://user-images.githubusercontent.com/86096370/147145046-12b7d157-204f-423b-8904-5a2036ab0002.jpg)
+![7](https://user-images.githubusercontent.com/86096370/147145048-1de9e634-a554-42f1-b477-42d35c80e527.jpg)
+![8](https://user-images.githubusercontent.com/86096370/147145052-f79ad819-f3cb-445c-927c-f75438f25ddc.jpg)
+![9](https://user-images.githubusercontent.com/86096370/147145054-e68b5750-95ed-42f8-8efd-5f974b632167.jpg)
+![10](https://user-images.githubusercontent.com/86096370/147145055-cf0c449b-2806-4f7f-835e-aa31b57a56d6.jpg)
+![11](https://user-images.githubusercontent.com/86096370/147145057-03919929-c169-4e3c-a4b1-50ca2dc90e38.jpg)
+![12](https://user-images.githubusercontent.com/86096370/147145058-b2738b83-68ba-4bbd-9841-3d44397bbe24.jpg)
+![13](https://user-images.githubusercontent.com/86096370/147145059-5c93c165-998c-453e-872a-e17728685d6c.jpg)
+![14](https://user-images.githubusercontent.com/86096370/147145061-21e1331a-d373-4bc3-b267-33e724ee4d12.jpg)
+![15](https://user-images.githubusercontent.com/86096370/147145062-e10308cd-a42c-4f86-8a27-a28f78a8ce77.jpg)
+![16](https://user-images.githubusercontent.com/86096370/147145063-2d3c8c09-3220-4cba-81d1-f8179ee210d6.jpg)
+![17](https://user-images.githubusercontent.com/86096370/147145064-7d82eaaf-6326-47e1-aeea-95d4374c1fc1.jpg)
+![18](https://user-images.githubusercontent.com/86096370/147145067-d1db7da1-4962-4412-8251-4e71aa054129.jpg)
+![19](https://user-images.githubusercontent.com/86096370/147145068-14cc97d0-ee98-425a-92bb-0f319ab9e02d.jpg)
+![20](https://user-images.githubusercontent.com/86096370/147145069-cb4e2206-7a8d-4bc9-a2f6-a6176cfc7673.jpg)
+![21](https://user-images.githubusercontent.com/86096370/147145071-7563538f-dd3a-425e-aa81-3f21c7978545.jpg)
+![22](https://user-images.githubusercontent.com/86096370/147145073-9ebfe28c-3acd-4f76-837a-9de9fe83c472.jpg)
