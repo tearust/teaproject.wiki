@@ -6,7 +6,7 @@
 * [Everything about Mining Contest](https://github.com/tearust/teaproject/wiki/Mining-Contest)
 * [Whitepaper]()
 * [Tech documents]()
-* [Pitch Deck]()
+* [Pitch Deck](https://github.com/tearust/teaproject/wiki/Pitch-Deck)
 * [TEA Project FAQ](https://github.com/tearust/teaproject/wiki/FAQ)
 * [Glossary](https://github.com/tearust/teaproject/wiki/Glossary)
 * [Social Media Links](https://github.com/tearust/teaproject/wiki/Social-Media)
