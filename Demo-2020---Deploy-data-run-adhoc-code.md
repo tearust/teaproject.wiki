@@ -2,7 +2,7 @@
 In our first easy start demo. You run an existing dApp to detect a pre-deployed image using Tensorflow algorithm. 
 Now you can try to deploy your image and use the same algorithm to detect.
 
-To learn more about what is ad-hoc, please go to [Advanced demo](Advanced_demo.md).
+To learn more about what is ad-hoc, please go to [Advanced demo](https://github.com/tearust/teaproject/wiki/Demo-2020-Advanced-Demo).
 
 # Deploy your image
 Click <a href="t-rust.com:8080/ipfs/QmY2rEeBf325KhCiNsKrsi8EUZDqiEMxarfUmCRQir6HRY/">Data dpeloyment tool</a> to start. If you are behind the China Great Firewall, please use the [Chinese local IPFS server IP](http://81.70.96.136:8080/ipfs/QmY2rEeBf325KhCiNsKrsi8EUZDqiEMxarfUmCRQir6HRY) instead.
