@@ -203,7 +203,7 @@ Next we will prepare the node WebUI to read node status and send transactions to
 
 Because we use the default `9944` websocket port for normal node, we can operate node [polkadot official WebUI](http://polkadot.js.org/apps/) without extra configs. 
 
-## Apply delegate
+## Apply to be a delegator
 
 In the Node WebUI we creat a `requestDelegate` extrinsic first. Note there are three parameters:
 
@@ -269,4 +269,4 @@ The `tiger - 58.66%` is the classification result for the image using tensorflow
 
 ## Resources
 
-Refer to the [substrate_demo_sequence diagram](Run_task_on_other_blockchain_sequence.md), we can get a general idea of the whole process.
+Refer to the [substrate_demo_sequence](https://github.com/tearust/teaproject/wiki/Demo-2020-Run-task-on-other-blockchain-sequence) to get a general idea of the whole process.
