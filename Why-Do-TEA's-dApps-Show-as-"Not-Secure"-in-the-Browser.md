@@ -2,7 +2,7 @@ A longer form of this post is [available on our blog](https://teaproject.medium.
 
 # Why Do TEA's dApps Show as "Not Secure" in the Browser
 
-The short answser is that we don't need https because we don't transfer any secrets in plain text between you and anyone else.
+The short answer is that we don't need https because we don't transfer any secrets in plain text between you and anyone else.
 
 In most browsers, if a webserver runs an https server, it's considered "Secure". If a server runs an http server, it's considered "Not Secure". 
 
