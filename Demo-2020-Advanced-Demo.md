@@ -1,4 +1,4 @@
-Assuming you have done the [Easy Start Demo](Easy_start.md) first. If not, please try that first. Many concepts and workflows are the same as Easy Start, and we will ignore them.
+Assuming you have done the [Easy Start Demo](https://github.com/tearust/teaproject/wiki/Demo-2020-Easy-start) first. If not, please try that first. Many concepts and workflows are the same as Easy Start, and we will ignore them.
 
 # Deploy or ad-hoc?
 
