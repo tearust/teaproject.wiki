@@ -16,10 +16,10 @@ On the other hand, if someone deployed an image, but you developed a newer versi
 Please follow the sequence, try the first demo first. The second demo's instruction is much simpler since many steps are the same as the first one.
 
 ## Deploy data first, then run the code ad-hoc
-Follow the instructions [here](https://github.com/tearust/teaproject/wiki/Demo-2020---Deploy-data-run-adhoc-code)
+Follow the instructions [here](https://github.com/tearust/teaproject/wiki/Demo-2020---Deploy-data-run-adhoc-code).
 
 ## Deploy code first, then run the data ad-hoc
-Follow the instructions [here](https://github.com/tearust/teaproject/wiki/Demo-2020---Deploy-code-run-adhoc-data)
+Follow the instructions [here](https://github.com/tearust/teaproject/wiki/Demo-2020---Deploy-code-run-adhoc-data).
 
 ## Run task on another blockchain
 Follow the instructions [here](https://github.com/tearust/teaproject/wiki/Demo-2020-Run-task-on-other-blockchain) and the code is [here](https://github.com/tearust/teaproject/wiki/Demo-2020-Run-task-on-other-blockchain-sequence).
