@@ -1,6 +1,6 @@
 The overall introduction to this demo is [on our blog](https://medium.com/@teaproject/tensorflow-image-recognition-demo-40a5ab44944e) and includes a video overview. Note that some of the IPFS content links may no longer be hosted.
 
-Assuming you have done the [Easy Start Demo](https://github.com/tearust/teaproject/wiki/Demo-2020-Easy-start) first. If not, please try that first. Many concepts and workflows are the same as Easy Start, and we will ignore them.
+Assuming you have done the [Easy Start Demo](https://github.com/tearust/teaproject/wiki/Demo-2020-Easy-start) first. You can also read the [Easy Start Demo guide](https://github.com/tearust/teaproject/wiki/Demo-2020-Easy-start-intro) where many concepts and workflows are introduced.
 
 # Deploy or ad-hoc?
 
