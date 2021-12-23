@@ -1,7 +1,7 @@
 # Competitor's Guide to Getting Started
 Competitors can join the contest using the the signup form on [the leader board page](https://wallet.teaproject.org/#/leader_board) in the TEA browser wallet - click on the **Register for competition** button. After that, contestants can purchase contest CML using the form below:
 
-| Epoch  | Signup Form |
+| Epoch  | Purchase Form |
 | ------------- | ----------------------- |
 | Epoch 2.1  | _Completed_            |
 | Epoch 3  | _Completed_            |
