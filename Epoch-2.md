@@ -35,6 +35,6 @@ Users can stake either 1 CML or 1000T per staking slot. To start staking, select
 
 ![](https://github.com/tearust/tea-docs/blob/main/res/Try_the_demo/demo-cml.png)
 
-You can either select one of your non-staked and defrosted CML for staking, or leave the CML unselected and the system will automatically take [//TEA]1000 for your staked amount. The slot index is a slippage tolerance setting and can be safely ignored for now:
+You can either select one of your non-staked and defrosted CML for staking, or leave the CML unselected and the system will automatically take 1000T for your staked amount. The slot index is a slippage tolerance setting and can be safely ignored for now:
 
 ![](https://github.com/tearust/tea-docs/blob/main/res/Try_the_demo/demo-staking.png)
