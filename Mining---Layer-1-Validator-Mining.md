@@ -30,6 +30,7 @@ First `cd` into the `delegator-resources` subdirectory containing your mining ma
 <img width="574" alt="Screen Shot 2021-11-24 at 2 13 57 PM" src="https://user-images.githubusercontent.com/86096370/143319480-715cbd80-aa44-4e33-b968-20174744c0d6.png">
 
 You will then need to restart your docker:
+
 `./tools.sh restart`
 
 After docker has restarted, you can generate your session key: 
