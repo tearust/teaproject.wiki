@@ -11,9 +11,11 @@ When setting up your miner you can prepare it to be a validator by adding the 'i
 `sh -c "$(curl -fsSL https://raw.githubusercontent.com/tearust/delegator-resources/epoch7/install.sh)" "" "init" "true"`
 
 After docker has finished installing, you can generate your session key: 
+
 `./tools.sh sessionkey`
 
-If call RPC successfully, you should see returns like the following:
+If RPC was called successfully, you should see output like the following:
+
 ```
 {"jsonrpc":"2.0","result":"<your session key>","id":1}
 ```
@@ -31,9 +33,11 @@ You will then need to restart your docker:
 `./tools.sh restart`
 
 After docker has restarted, you can generate your session key: 
+
 `./tools.sh sessionkey`
 
-If call RPC successfully, you should see returns like the following:
+If RPC was called successfully, you should see output like the following:
+
 ```
 {"jsonrpc":"2.0","result":"<your session key>","id":1}
 ```
