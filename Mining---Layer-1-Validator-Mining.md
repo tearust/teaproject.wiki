@@ -4,9 +4,8 @@ Becoming a layer-1 validator has the same hardware requirements as CML mining, n
 Beyond that, please note that PoS validator mining on a substrate-based blockchain is more difficult than setting up a CML miner on our layer-2. Also note that your deposit will be slashed if you're unsuccessful in keeping your validator online. There are many ways to earn TEA from mining to staking to holding TApp tokens. If the reader has any difficulty in following the steps below, they shouldn't feel compelled to try to attempt validator mining.
 
 # Set Up Your Machine for Validator Staking Rewards
-- This setup guide should only be used after 
 
-# 1. Option A: Add 'init' argument to starting validator script
+## 1. Option A: Add 'init' argument to starting validator script
 When setting up your miner you can prepare it to be a validator by adding the 'init' command line parameter to the installation script. For example, this would be the command to setup your miner as a validator in epoch 7:
 
 `sh -c "$(curl -fsSL https://raw.githubusercontent.com/tearust/delegator-resources/epoch7/install.sh)" "" "init" "true"`
@@ -21,7 +20,7 @@ If call RPC successfully, you should see returns like the following:
 
 The "result" value is your session key of the layer-1 node.
 
-# 1. Option B: Edit your layer-1 configuration file (Optional)
+## 1. Option B: Edit your layer-1 configuration file (Optional)
 Use this option if you've already setup your machine for [CML mining](https://github.com/tearust/teaproject/wiki/Mining-With-Your-Own-Hardware) and have already run the miner installation script. 
 
 First `cd` into the `delegator-resources` subdirectory containing your mining machine installation scripts and edit the `docker-compose.yaml` file by adding `--validator` as an argument line to `tea-camellia`:
@@ -41,5 +40,5 @@ If call RPC successfully, you should see returns like the following:
 
 The "result" value is your session key of the layer-1 node.
 
-# 2. Connect to the validator staking page
+## 2. Connect to the validator staking page
 You can connect to the [Polkadot staking page here](https://polkadot.js.org/apps/?rpc=wss%3A%2F%2Fwallet.teaproject.org%2Fwss1#/staking) to register as a validator using the session key (aka rotate key) generated in step 1.
