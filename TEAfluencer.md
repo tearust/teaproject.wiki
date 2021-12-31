@@ -1,2 +1,28 @@
 ### What is TEAfluencer?
 TEAfluencer is a type of TApp that runs on layer2 of the TEA Project. TEAfluencer is a great platform for influencers (i.e. Youtubers) to engage with their fans/subscribers in a way that benefits both parties: influencers leverage the built-in bonding curve (on the TApp) to gain curator marketing by providing monetary incentives for their fans/audiences to market their work for them. The bonding curve also rewards influencers (creators) with passive income, set through dividends.
+
+### What they can get (referral bonus)
+Referrer: 
+Anyone, especially crypto influencers, can be a referrer. 
+After receiving a special referral code from TEA Project (TEA Project will set up a special referral TApp for you) referrers can start bringing people into the community.
+Once a referee participates in a mining contest by purchasing testnet CML, TEA Project will pay the referrer half of their money spent on CML. 
+For example, if the referee spends 100 USDT, the referer will get 50 USDT
+This rule applies to the first ten referees who purchase. 
+
+Referee: 
+When anyone uses a referral code to purchase testnet CML, TEA Project will provide a bonus to referral TApp whose referral code is being used
+For example, if a referee spends 120 USDT on a purchase via referral code, TEA Project will invest 12,000 T (120*100) into the referrer’s TApp.
+The referee can invest in this TApp beforehand to benefit from this bonus. 
+
+Refer-an-influencer:
+For those who aren’t influencers, but have access to many influences, can also participate in this program!
+Those who refer-an-influencer can earn half of what the influencers earn
+Example: Bob knows Lucy is an influencer, and refers TEA Project to her
+Through Lucy’s referrals to her fans, she earns 100 TEA.
+Bob can earn half of Lucy’s total earnings, in this case, 50 TEA
+
+### How the bonus is calculated
+### What do they need to do?
+### What we can help (AMA, interview, co-marketing etc)
+### Tutorial on creating a Teafluncer app (step by step)
+### Detail rules
