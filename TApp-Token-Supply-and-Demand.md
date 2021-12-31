@@ -37,10 +37,5 @@ There is a chance that a TApp is not popular and cannot earn enough money from c
 
 There's also an option for TApp creators where hosts share TApp token revenue when the TApp does well but doesn't receive anything otherwise. This payout model has no expenses and potentially unlimited upside for miners. The only drawback is that there's no guaranteed regular payouts for miners using the TApp token revenue model for hosts.
 
-#### Epoch 5 Consume Actions
-In epoch 5, the consume action automatically happens every 1000 blocks. The following amount of TApp tokens are purchased and distributed to hosters and TApp token investors according to the following formula:
-
-- YouTube TEAfluencer TApp:  100T worth of tokens per view, max of 2500T per 1000 blocks. Minimum of 10T per 1000 blocks.
-
 
 
