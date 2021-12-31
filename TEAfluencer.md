@@ -1,5 +1,5 @@
 ## What is TEAfluencer?
-TEAfluencer is a type of TApp that runs on layer2 of the TEA Project. TEAfluencer is a great platform for influencers (i.e. Youtubers) to engage with their fans/subscribers in a way that benefits both parties: influencers leverage the built-in bonding curve (on the TApp) to gain curator marketing by providing monetary incentives for their fans/audiences to market their work for them. The bonding curve also rewards influencers (creators) with passive income, set through dividends.
+TEAfluencer is a type of TApp that runs on layer2 of the TEA Project. TEAfluencer is a great platform for influencers (e.g. Youtubers) to engage with their fans/subscribers in a way that benefits both parties: influencers leverage the built-in bonding curve (on the TApp) to gain curator marketing by providing monetary incentives for their fans/audiences to market their work for them. The bonding curve also rewards influencers (creators) with passive income, set through dividends.
 
 ## Referral program
 
