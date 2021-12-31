@@ -24,6 +24,9 @@ TEAfluencer is a type of TApp that runs on layer2 of the TEA Project. TEAfluence
 
 
 ## What do they need to do?
+### Sales person: 
+
+### Referee: 
 ## What we can help (AMA, interview, co-marketing etc)
 ## Tutorial on creating a Teafluncer app (step by step)
 ## Detail rules
