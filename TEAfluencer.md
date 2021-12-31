@@ -15,7 +15,7 @@ TEAfluencer is a type of TApp that runs on layer2 of the TEA Project. TEAfluence
 > * For example, if a referee spends 120 USDT on a purchase via referral code, TEA Project will invest 12,000 T (120*100) into the referrer’s TApp.
 > * The referee can invest in this TApp beforehand to benefit from this bonus. 
 
-### Sales (refer-an-influencer):
+### Sales person (refer-an-influencer):
 * For those who aren’t influencers, but have access to many influences, can also participate in this program!
 * Those who refer-an-influencer can earn the same as what the influencers earn
 > * Example: Bob knows Lucy is an influencer, and refers TEA Project to her
