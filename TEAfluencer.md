@@ -9,6 +9,7 @@ TEAfluencer is a type of TApp that runs on layer2 of the TEA Project. TEAfluence
 * Once a new participant (referee) joins a mining contest from the influencer's code and purchases testnet CML, TEA Project will pay the influencer half of the participant's money spent on CML. 
 > * For example, if the participant spends 100 USDT, the influencer will get 50 USDT
 > * TEA Project will also tip the TApp, which benefits the owner and investors of the TApp (influencers and the TApp's investors)
+* * * TEA tips [100*participant spendings] into the TApp. In the above example, TEA will tip 10,000 T
 
 
 ### Sales person (refer-an-influencer):
