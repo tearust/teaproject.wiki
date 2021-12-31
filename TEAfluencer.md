@@ -4,7 +4,7 @@ TEAfluencer is a type of TApp that runs on layer2 of the TEA Project. TEAfluence
 ## Referral program
 
 ### Influencer (referrer): 
-* Anyone, especially crypto influencers, can be a referrer. 
+* Anyone can be a referrer. 
 * After receiving a special referral code from TEA Project (TEA Project will set up a special referral TApp for you) referrers can start bringing people into the community.
 * Once a referee participates in a mining contest by purchasing testnet CML, TEA Project will pay the referrer half of their money spent on CML. 
 > * For example, if the referee spends 100 USDT, the referer will get 50 USDT
