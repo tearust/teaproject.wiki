@@ -20,7 +20,7 @@ Buy-back rate = (total TEA assets in the contest at the time of the snapshot ) /
 ```
 For example, if at the end of the first week, there are 30000TEA in total assets (for all contestants), then the rate is 0.0001 mainnet CML coupon per asset value (measured in TEA) in any contestant's wallet.
 
-Anyone can transfer any amount of TEA to NPC address **5D2od84fg3GScGR139Li56raDWNQQhzgYbV7QsEJKS4KfTGv** and then [notify NPC](https://docs.google.com/forms/d/e/1FAIpQLSdLSD7JPA_9xF4qzYMM3gyUPqWJ_smiC3v28YQR0tq5Y07ZhA/viewform) to receive their reward. NPC will send the reward mainnet coupon to the **same** sender address. 
+Anyone can transfer any amount of TEA to NPC address **5CcrQQwmkxpstBTg74RmET2kRSxNwRcMfMnPsmzZAWkQTZX8** and then [notify NPC](https://docs.google.com/forms/d/e/1FAIpQLSdLSD7JPA_9xF4qzYMM3gyUPqWJ_smiC3v28YQR0tq5Y07ZhA/viewform) to receive their reward. NPC will send the reward mainnet coupon to the **same** sender address. 
 
 # Rate expiration
 
