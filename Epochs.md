@@ -6,3 +6,4 @@
 - [Epoch 5](https://github.com/tearust/teaproject/wiki/Epoch-5) introduced cloud computing-based mining to the TEA Project's mining contest.
 - [Epoch 6](https://github.com/tearust/teaproject/wiki/Epoch-6) did away with COFFEE as contestants now had to use their own crypto funds to purchase CML contest vouchers. A new type of social networking TApp called [TEA Party](https://github.com/tearust/teaproject/wiki/TApp:-TEA-Party) is also available to create.
 - [Epoch 7](https://github.com/tearust/teaproject/wiki/Epoch-7) introduces weekly redemptions for mainnet CML vouchers as we move beyond USDT rewards.
+- [Epoch 8](https://github.com/tearust/teaproject/wiki/Epoch-8) has the goal of making the block size smaller by reducing tipping frequency and moving more logic from layer-1 to layer-2 as we work to get our layer-1 as streamlined as possible as we look forward to becoming a parachain in the Dotsama ecosystem.
