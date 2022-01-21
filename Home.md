@@ -14,4 +14,4 @@ Click sidebar and go to contents you want to read <img width="483" alt="Screen S
 
 ### Where to start?
 
-- [Newbie Guideline](https://github.com/tearust/teaproject/wiki/%5ENewbie-Mining-Contest-Getting-Started-Guide%5E)
+- [Newbie Guide](https://github.com/tearust/teaproject/wiki/%5ENewbie-Mining-Contest-Getting-Started-Guide%5E)
