@@ -1,6 +1,6 @@
 # Epoch 8
 
-Epoch 7 continues to require contestants to pay to purchase contest CML seeds. The contest seeds can be bought using the [purchase form](https://forms.gle/Lhn95oV2YEXiUnxB7).
+Epoch 7 continues to require contestants to pay to purchase contest CML seeds. The contest seeds can be bought using the [purchase form](https://forms.gle/9McACwtEeyX4GXov6).
 
 In epoch 8:
 
