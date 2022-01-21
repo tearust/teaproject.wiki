@@ -9,7 +9,7 @@ Competitors can join the contest using the the signup form on [the leader board 
 | Epoch 5  | _Completed_            |
 | Epoch 6  | _Completed_ |
 | Epoch 7  | _Completed_ |
-| Epoch 8  | [Purchase form](https://forms.gle/Lhn95oV2YEXiUnxB7) |
+| Epoch 8  | [Purchase form](https://forms.gle/9McACwtEeyX4GXov6) |
 
 The signup form can be used to register for test epochs as well, check on the latest status by visiting [our Telegram group](https://t.me/teaprojectorg).
 
