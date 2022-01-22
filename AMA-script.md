@@ -49,8 +49,7 @@ Yes, but this video is more than one year old. Our current contest is more inter
 That’s true, watching youtube video is usually easier than reading documents. This is our YouTube channel link: https://www.youtube.com/channel/UChYmd52JIe0zTdIdXHLK7WQ
 Not only does creating such videos make money, but watching them makes money too?
 This TEAfluencer video tells why and how: https://www.youtube.com/watch?v=K3HABowFwhg
-Spark has created a TEAfluencer app too! The TApp is called “Torah Network” with app ID#8. Let’s see how it goes.
-I personally invested a little TEA into Spark’s TApp, I hope all of us can make some money from it.
+
 
 ### Any exchange listing?
 Kevin:
@@ -66,7 +65,7 @@ The idea is that the TEA ecosystem participants support each other. Miners searc
 To make money in the TEA Project, one can start with CML, our NFT. You can then either mine with CML or stake the CML to another person’s mining machine to earn a share of the revenue.
 Each TApp also has tokens for it, so if you believe in the TApp you can invest in it by purchasing its TApp token.
 Kevin:
-Of course, you will need some patience to read the wiki. Or, you can watch the YouTube video as Spark recommended.
+Of course, you will need some patience to read the wiki. Or, you can watch the YouTube video recommended.
 I know there are some projects that boom because of fomo. Fomo won’t last too long. A well designed token economy that drives consumption demands lasts forever.
 
 ### What’s the competitors out there to compete with you guys?
