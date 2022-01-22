@@ -9,5 +9,6 @@
 * [Pitch Deck](https://github.com/tearust/teaproject/wiki/Pitch-Deck)
 * [TEAfluencer](https://github.com/tearust/teaproject/wiki/TEAfluencer)
 * [TEA Project FAQ](https://github.com/tearust/teaproject/wiki/FAQ)
+* [TEA Project AMA scripts]()
 * [Glossary](https://github.com/tearust/teaproject/wiki/Glossary)
 * [Social Media Links](https://github.com/tearust/teaproject/wiki/Social-Media)
