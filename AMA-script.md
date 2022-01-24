@@ -39,7 +39,7 @@ One simple example that we made more than a year ago. If you want someone to pro
 George:
 We now have testnet mining where miners compete for mainnet CML vouchers. CML is our NFT that is necessary for mining machines to function on the TEA network. Those interested in mining can join our Telegram group: https://t.me/teaprojectorg
 Kevin:
-As George said. we are running testnet to distribute our NFT token. Everyone can join the contest. If you use a coupon code “TORAH”, you will get additional TEA bonus when you start. See our “referral program” in the wiki: https://github.com/tearust/teaproject/wiki/Epoch-7#epoch-7---tapp-consume-actions
+As George said. we are running testnet to distribute our NFT token. Everyone can join the contest. 
 
 ### How to understand the TEA Project quickly — are there videos?
 George:
