@@ -42,6 +42,7 @@ Knowing nothing but it still makes money. Sounds good, right?
 The TEA Project allows users to trust their data to decentralized miners without fear of privacy breaches. This makes it an ideal platform for anywhere personal information needs to be protected, from home-based IoT devices to patient health records.
 Kevin:
 One simple example that we made more than a year ago. If you want someone to process your picture but do not want him to see the picture, how? TEA can do that.
+
 ### How do we participate in the mining?
 
 **George:**
@@ -61,8 +62,7 @@ That’s true, watching youtube video is usually easier than reading documents. 
 Not only does creating such videos make money, but watching them makes money too?
 This TEAfluencer video tells why and how: https://www.youtube.com/watch?v=K3HABowFwhg
 
-
-### Any exchange listing?
+### Is the mainnet live? Any exchange listing?
 **Kevin:**
 There is one more important thing before being listed on an exchange. We want to distribute our initial tokens to community members.
 
