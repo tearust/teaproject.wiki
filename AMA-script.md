@@ -87,7 +87,7 @@ I know there are some projects that boom because of fomo. Fomo won’t last too 
 **Kevin:**
 
 The first and biggest is Amazon / Google Cloud.
-Our friends are projects like IPFS and Polkadot.
+Our friends are projects like IPFS and Coming.chat.
 There are many other decentralized computing projects, such as ICP, OASIS, but we run very differently on both technology and tokenomics.
 If any of you are a key opinion leader, or sometimes we call them influencers, TEAfluencer would be a good tool you can use.
 The best way to learn is to join the contest and practice on your own.
