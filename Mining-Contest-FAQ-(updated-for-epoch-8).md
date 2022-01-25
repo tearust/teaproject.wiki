@@ -58,4 +58,4 @@ This process may be updated to be automatic later. But at this moment, we will s
 
 # Rules are subject to change without notice
 
-TEA Project team has a right to change any of rules and the amount of rewards during epoch 7. 
+TEA Project team has a right to change any of rules and the amount of rewards during epoch 8. 
