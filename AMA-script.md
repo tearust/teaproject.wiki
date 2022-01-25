@@ -93,6 +93,11 @@ If any of you are a key opinion leader, or sometimes we call them influencers, T
 The best way to learn is to join the contest and practice on your own.
 And this is the ONLY way to get the token of the TEA Project.
 
+*** Bonus questions for Audiences:
+1. Is TEA Project a layer 2 blockchain project?
+2. Is mainnet of TEA Project alive？
+3. Is TEA Project built on Ethereum? 
+
 
 
 
