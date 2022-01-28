@@ -64,11 +64,14 @@ In the modal popup, fill in the following boxes:
 
 Now that you've signed up for the contest, it's time to purchase some contest CML. CML is what you'll use to generate TEA revenue. The more TEA revenue you generate, the higher on the leader board you'll be. Your total TEA value in your wallet (which includes TApp tokens) is weighed proportional to the overall amount of TEA in the system and used to determine your reward. For example, if your wallet value is 1000T and there is a total of 10,000T in the system, then you'll be eligible for getting 10% of the weekly prize.
 
-Let's go ahead and purchase the contest CML tokens. You can either use the link directly in the wallet, or you can use the link at the top of the [contest checklist](https://github.com/tearust/teaproject/wiki/Mining-Contest:-Competitor-Checklist).
+Let's go ahead and purchase the contest CML tokens. You can either use the link directly in the wallet, or you can use the link at the top of the [contest checklist](https://github.com/tearust/teaproject/wiki/Mining-Contest:-Competitor-Checklist):
+
 ￼
 <img width="589" alt="Screen Shot 1" src="https://user-images.githubusercontent.com/86096370/151626947-3cd1a9c1-95a6-406d-90f4-58bd0d695890.png">
+
 <img width="604" alt="Screen Shot 2" src="https://user-images.githubusercontent.com/86096370/151626951-e6eb19d4-c753-4617-bf68-1b41fc313e4f.png">
 ￼
+
 - Any fields with a **red \*** are required. As far as how many B and C contest CML to purchase, you can use both for mining, with the B CML being more powerful and able to host TApps, the decentralized apps running on the TEA network. C CML are ideal in the contest to use for Genesis loans in exchange for TEA tokens. Add up however many B and C contest CML you've selected and move on to the next step in the form to pay for them. (Remember, this is for contest CML and not mainnet CML).
 
 - The form asks you to transfer the total for your contest CML using USDT on the Binance Smart Chain to the following address: 0x01aAfA86B5f360fa31450664Df1Eed7cC92D2826
@@ -77,7 +80,7 @@ Let's go ahead and purchase the contest CML tokens. You can either use the link 
 
 # 5. Wait for your Contest CML Coupons to Arrive in your Wallet
 
-After you have paid for your contest CML, it will take some time for us to manually transfer the CML to your wallet so keep an eye on your email for the notification. When you receive the CML vouchers, you can go back to the **My assets** tab in the TEA browser wallet and redeem them.
+After you have paid for your contest CML, it will take some time for us to manually transfer the CML to your wallet so keep an eye on your email or Telegram (whichever you filled out in the form) for the notification. When you receive the CML vouchers, you can go back to the **My assets** tab in the TEA browser wallet and redeem them.
 
 # 6. There is Now B and C CML in your Wallet
 You've now bought your contest CML and redeemed the vouchers for them, and now you have B and C CML in your wallet. You can use one or more of these seeds to [take out Genesis loans](https://github.com/tearust/teaproject/wiki/Genesis-TEA-Loans). These loans are useful to gain the initial 1000T needed for a mining slot, but remember to pay them off within 3 days (or renew the loans) else you'll lose your collateral seed.
