@@ -6,55 +6,40 @@ Congratulations for making it this far and joining the TEA Project as we refine 
 This is necessary to interact with our [TEA browser wallet](https://wallet.teaproject.org) which you'll be using throughout the contest. The [mining contest competitor checklist](https://github.com/tearust/teaproject/wiki/Mining-Contest:-Competitor-Checklist#install-the-polkadotjs-extension) has a section detailing how to install the Polkadot{.js} extension.
 
 # 2. Login and Start Interacting with the TEA Browser Wallet
-You can now visit the [TEA browser wallet](https://wallet.teaproject.org) and make sure you're on the **Welcome** tab:
+You can now visit the [TEA browser wallet](https://wallet.teaproject.org) and we'll sign up for the mining competition by clicking on the **Miner**:
+
+<img width="1438" alt="Screen Shot 2022-01-28 at 1 27 37 PM" src="https://user-images.githubusercontent.com/86096370/151624102-801bf7ea-e923-44ff-9c1b-1388c2ffee66.png">
+
+There are four links we'll need to follow in order to join the mining contest as labeled below:
+
+<img width="1122" alt="Screen Shot 2022-01-28 at 1 32 27 PM" src="https://user-images.githubusercontent.com/86096370/151624912-293473f5-b91b-4b45-b3cf-749d8c0002c1.png">
 
 
-<img width="1199" alt="1" src="https://user-images.githubusercontent.com/86096370/143185098-111442e3-22c1-4d1d-b435-ae3dca3baf52.png">
+1. Install the polkadot{.js} wallet (already done).
+2. Get some initial contest TEA for gas using the faucet.
+3. Register for the contest via the Leader board.
+4. Purchase contest CML using the purchase form.
 
+Since we've already completed step 1, let's start with step 2 and work down from there.
 
-We'll follow the **Signing up for the mining competition** checklist one by one:
+## 2. Use the Faucet for Your Initial TEA
+Let's login to the TEA browser wallet and add some test TEA to our account.
 
+Click the **Select account** button and then select the Polkadot wallet account you want to use from the dropdown:
 
-<img width="1199" alt="2" src="https://user-images.githubusercontent.com/86096370/143185103-f2fd4ee3-b0bd-4d05-9997-e2c589e7b1de.png">
+<img width="1098" alt="Screen Shot 2022-01-28 at 1 42 03 PM" src="https://user-images.githubusercontent.com/86096370/151625662-fb8a5112-5c1a-4295-9d92-33d26d61ff9e.png">
 
+Now that we've logged in, let's use the faucet to add some TEA for transactions. Make sure you're in the **My assets** section of the TEA browser wallet and copy your Polkadot wallet address:
 
-We've already done the first item and installed the polkadot{.js} wallet, so let's do the second step which says to login to the TEA browser wallet and top up our account.
+<img width="1424" alt="Screen Shot 2022-01-28 at 1 45 01 PM" src="https://user-images.githubusercontent.com/86096370/151625918-142602e9-ce5f-4693-b9d1-75db641d65cd.png">
 
-Click the **Select account** button:
+Click on the **Faucet** button:
 
-
-<img width="1182" alt="Screen Shot 2021-11-23 at 10 26 01 PM" src="https://user-images.githubusercontent.com/86096370/143186357-9a2c7f26-4d52-474e-9895-0eb3f0dd7e21.png">
-
-
-and then select the Polkadot wallet account you want to use from the dropdown:
-
-
-<img width="1158" alt="Screen Shot 2021-11-23 at 10 26 36 PM" src="https://user-images.githubusercontent.com/86096370/143186361-a0c98fd5-fd10-473b-8d07-a807c9156470.png">
-
-
-Now that we've logged in, let's use the faucet to add some TEA for transactions. Make sure you're in the **My assets** section of the TEA browser wallet:
-
-
-<img width="1197" alt="1" src="https://user-images.githubusercontent.com/86096370/143187189-ed726c8c-aa7e-4910-9f71-9e86910380ec.png">
-
-
-Copy your Polkadot wallet address:
-
-
-<img width="1198" alt="2" src="https://user-images.githubusercontent.com/86096370/143187195-d87837a7-483e-49b3-b94f-151e16268215.png">
-
-
-Click on the **Top up** button:
-
-
-<img width="1203" alt="3" src="https://user-images.githubusercontent.com/86096370/143187198-d6bb0eb5-8603-4079-8e46-4f59c7584d02.png">
-
+<img width="1432" alt="Screen Shot 2022-01-28 at 1 46 14 PM" src="https://user-images.githubusercontent.com/86096370/151626071-024a72aa-df8c-41d5-900f-22f5c613b36b.png">
 
 Paste in your wallet address and confirm:
 
-
 <img width="1207" alt="4" src="https://user-images.githubusercontent.com/86096370/143187200-63019557-e96c-481e-b21a-e540ac9d37b9.png">
-
 
 Congratulations, you've now logged into the TEA browser wallet and have enough gas for your first transactions on the blockchain.
 
@@ -79,13 +64,12 @@ In the modal popup, fill in the following boxes:
 
 Now that you've signed up for the contest, it's time to purchase some contest CML. CML is what you'll use to generate TEA revenue. The more TEA revenue you generate, the higher on the leader board you'll be. Your total TEA value in your wallet (which includes TApp tokens) is weighed proportional to the overall amount of TEA in the system and used to determine your reward. For example, if your wallet value is 1000T and there is a total of 10,000T in the system, then you'll be eligible for getting 10% of the weekly prize.
 
-Let's go ahead and purchase the contest CML tokens by using the **Buy CML** link at the top of the [contest checklist](https://github.com/tearust/teaproject/wiki/Mining-Contest:-Competitor-Checklist).
+Let's go ahead and purchase the contest CML tokens. You can either use the link directly in the wallet, or you can use the link at the top of the [contest checklist](https://github.com/tearust/teaproject/wiki/Mining-Contest:-Competitor-Checklist).
 ￼
-
-<img width="500" alt="purchase form" src="https://user-images.githubusercontent.com/12605218/145863567-07a1fafa-403e-4c9a-8a6b-c8b0d9732856.png">
-
+<img width="589" alt="Screen Shot 1" src="https://user-images.githubusercontent.com/86096370/151626947-3cd1a9c1-95a6-406d-90f4-58bd0d695890.png">
+<img width="604" alt="Screen Shot 2" src="https://user-images.githubusercontent.com/86096370/151626951-e6eb19d4-c753-4617-bf68-1b41fc313e4f.png">
 ￼
-- Any fields with a **red \*** are required. Pay particular attention to the checkboxes for selecting your B and C contest CML. You can use both for mining, with the B CML being more powerful and able to host TApps, the decentralized apps running on the TEA network. Add up however many B and C contest CML you've selected and move on to the next step in the form to pay for them. (Remember, this is for contest CML and not mainnet CML).
+- Any fields with a **red \*** are required. As far as how many B and C contest CML to purchase, you can use both for mining, with the B CML being more powerful and able to host TApps, the decentralized apps running on the TEA network. C CML are ideal in the contest to use for Genesis loans in exchange for TEA tokens. Add up however many B and C contest CML you've selected and move on to the next step in the form to pay for them. (Remember, this is for contest CML and not mainnet CML).
 
 - The form asks you to transfer the total for your contest CML using USDT on the Binance Smart Chain to the following address: 0x01aAfA86B5f360fa31450664Df1Eed7cC92D2826
 
