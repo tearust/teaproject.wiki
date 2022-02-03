@@ -3,8 +3,8 @@
 
 Why does the TEA Project exist?
 
-- 1.1 Our vision to achieve fast, decentralized Web3 dApps.
-- 1.2 How TEA Project fulfills this role (multiple layers + trusted computing).
+- **1.1 Our vision to achieve fast, decentralized Web3 dApps.**
+- **1.2 How TEA Project fulfills this role.** Multiple layers + trusted computing.
 
 ### [2. Different layers of the TEA Project](https://github.com/tearust/teaproject/wiki/Whitepaper#the-tea-projects-two-layer-setup-for-faster-dapps)
 
@@ -27,8 +27,8 @@ Why does the TEA Project exist?
 
 ### [5. Ecosystem Development](https://github.com/tearust/teaproject/wiki/Whitepaper#5-ecosystem-development)
 
-- 5.1 How bonding curve impact developers and miners and its value for fundraising.
-- 5.2 The 3-phase rollout: miners, developers, and finally consumers.
+- 5.1 **The bonding curve**. Its impact on developers and miners and its value for fundraising.
+- 5.2 **The 3-phase rollout.** How we onboard miners, developers, and finally consumers.
 
 ### [6. Conclusion](https://github.com/tearust/teaproject/wiki/Whitepaper#6-conclusion)
 
@@ -37,7 +37,7 @@ Why does the TEA Project exist?
 
 The TEA Project provides a platform where rich, decentralized applications can run at native speeds across a decentralized network of computing nodes. It solves the Blockchain Trilemma by offering a scalable, decentralized, and secure blockchain without compromising any aspect.
 
-![](./_1-trilemna.png)
+![_1-trilemna](https://user-images.githubusercontent.com/86096370/152271973-9509025b-918a-4fb7-a814-9300315d452e.png)
 
 The TEA Project builds on many emerging projects and paradigms which in and of themselves are not sufficient to solve the Blockchain Trilemma. Blockchains like Ethereum provide a world computer where smart contracts can run in a decentralized manner. They are further augmented by Web3 innovations like IPFS, a peer-2-peer file system that stores files decentralized. But smart contracts by themselves cannot currently run complex algorithms. Attempts to do so have shown smart contracts to be too slow or too expensive as they lack the processing power compared to modern cloud computers. A layer-2 solution would be needed to offload the computation tasks as long as it could provide a similar trust level as the layer-1 blockchain. By combining blockchain with IPFS and trusted hardware (TPM and GPS modules), the TEA Project achieves scalable speed without compromising security or decentralization. 
 
@@ -84,7 +84,7 @@ In the current cloud computing model, trust is needed between developers, cloud 
 
 Let's assume that a consumer has valuable and sensitive data such as health data output from wearable tech. It needs an algorithm to make sense of the data, and computing power to run the code. There are algorithms (code) created by developers that can do this job very well. The consumer wants to run the code with their data as input. Additionally, you don’t trust the developers or service providers who host the code due to concerns about possible data breaches.
 
-![](./1.Example_TEA_Use_Case.png)
+![1 Example_TEA_Use_Case](https://user-images.githubusercontent.com/86096370/152272001-cad17599-5c68-4fd6-ae27-510970fffb6e.png)
 
 A tensorflow app like the one shown above can now be built in a way that respects the privacy of all participants. 
 
@@ -109,7 +109,7 @@ TEA stands for **T**rusted **E**xecution and **A**ttestation. The TEA Project us
 
 The TEA Project aims to build a platform that allows code and data to run inside TEA modules with complete trust. The technologies built into the TEA platform protects the data and makes sure:
 
--  The computation is based on the expected code and expected data. No one can alter the input code, the input data, or the output result.
+- The computation is based on the expected code and expected data. No one can alter the input code, the input data, or the output result.
 - The computation's result is correct given the computing environment is verified and there's no data breach during the whole process.
 
 The TEA Project has made completely trustable nodes on its layer-2 possible through the following factors:
@@ -156,7 +156,7 @@ We chose Substrate because it's modern, fast, release-ready, and written in Rust
 ## The Delegation Chain Builds the Trust Chain Between TEA's Layer-1 & Layer-2
 The delegation chain is a network protocol between each TEA node's HSM to transfer trusted computing tasks securely. It uses multiple parties to conduct remote attestation to ensure that data is only transferred among verified trusted hardware modules.
 
-![](./3.Layer-1-Delegation.png)
+![3 Layer-1-Delegation](https://user-images.githubusercontent.com/86096370/152272234-24086e94-45cc-4941-8be9-bfbebe7ec825.png)
 
 -   A client sends secure data or code to a trusted TEA node as a delegator. If the client doesn't trust any other nodes, they would be best served to own a TEA node to act as a delegator for their own data or code.
 -   A delegator will be looking for qualified executors among all the TEA nodes in the IPFS p2p network. Remote attestation is done between each node before exchanging any sensitive information.
@@ -242,8 +242,7 @@ Once a node is trusted, it can carry out computations for TEA Project apps withi
 
 The TEA Project's roadmap for supporting various Root of Trust (RoT) verification chains depends on the underlying hardware.
 
-![](1.tea-project-hardware-support.png)
-
+<img width="1182" alt="1 tea-project-hardware-support" src="https://user-images.githubusercontent.com/86096370/152272308-a0b04c91-e10c-4c83-bf39-4c0577f60b20.png">
 
 # 3.2 Proof of Time/GPS
 ## Transaction Consensus Using Time
@@ -283,7 +282,7 @@ The design of the TEA Project's layer-2 consensus ensures that even if transacti
 
 Because it takes time for a delegator to package up a transaction and create its hash, this transaction doesn't have a timestamp of when it was sent out.
 
-![](./4.tx-hash-no-timestamp-when-sent.png)
+![4 tx-hash-no-timestamp-when-sent](https://user-images.githubusercontent.com/86096370/152272358-9933d18c-8baa-4d25-972e-dd074ad73d43.png)
 
 You can imagine the delegator sealing the envelope of the transaction before sending it out to other replicas on the network. Since the envelope is sealed, there's no way to include the sent timestamp within the envelope.
 
@@ -356,7 +355,7 @@ Any node in the TEA network doesn't know what computing tasks will be assigned t
 ## Staking into CML Mining Machines
 Miners are able to earn TEA tokens by running public service jobs (like remote attestation) and executing customer compute tasks as assigned by the TEA network. This income is shared with investors who decide to invest funds into the mining machine.
 
-Each Camellia has a stack of “stake slots” investors can stake their CML or TEA into. The stakers therefore have a claim on a percentage that the mining machine earns as mining revenue. This allows non-techncial users (or uses who don't have the space or bandwidth to run a mining machine) to earn TEA revenue by participating in mining without having to setup and administer a mining machine.
+Each Camellia has a stack of “stake slots” investors can stake their CML or TEA into. The stakers therefore have a claim on a percentage that the mining machine earns as mining revenue. This allows non-technical users (or uses who don't have the space or bandwidth to run a mining machine) to earn TEA revenue by participating in mining without having to setup and administer a mining machine.
 
 The position of the stake slots gives different weights to each staker when distributing revenue. The lower the index of the staker (the closer it is to the bottom), the higher the weight it gets in revenue. The staking slot with index zero is dedicated to the miner themselves and is the most productive. This is the only staking slot that cannot unstake unless the miner sells their Camellia. Other stakers above the zero-slot can unstake their stake slots at any trading window. However, once they unstake, the upper slots will all slide down to fill up the space left by the departed staker.
 
@@ -373,7 +372,7 @@ The genesis block contains 10,000 CML to be distributed as follows:
 - Community / team / reserve kept by the TEA Project DAO: 60% (6000 CML).
 
 #### TEA Supply
-There's only a miniscule amount of TEA in the genesis block for the purpose of paying the initial gas. Beyond that, all TEA is generated through mining rewards awarded to CML-planted mining nodes. TEA supply is reduced when someone buys CML through an open bidding process. After the miner or investor purchases CML, the TEA used in the purchase is burned by the DAO.
+There's only a minuscule amount of TEA in the genesis block for the purpose of paying the initial gas. Beyond that, all TEA is generated through mining rewards awarded to CML-planted mining nodes. TEA supply is reduced when someone buys CML through an open bidding process. After the miner or investor purchases CML, the TEA used in the purchase is burned by the DAO.
 
 ## Links for More Information
 - [How the TEA Ecosystem Supports the TEA Token Economy](https://teaproject.medium.com/video-guide-tea-project-tokenomics-deca56db1fd5)
@@ -387,13 +386,13 @@ The TEA Project offers decentralized app developers the ability to raise funding
 Whoever holds a TApp's tokens owns some percentage of the project. These tokens represent tokenized ownership of the project and are a claim to revenue dividends distributed to the project's stakeholders. Making a token available for a TApp allows its users to become investors in it.
 
 ## TApp Tokens: Bonding Curves
-TApp tokens follow a bonding curve where price programatically increases as supply increases. A TApp's tokens can be traded into its bonding curve (buy or sell) at any time for TEA tokens. These tokens can also be traded outside of the Tea Project as a standard ERC20 token.
+TApp tokens follow a bonding curve where price programmatically increases as supply increases. A TApp's tokens can be traded into its bonding curve (buy or sell) at any time for TEA tokens. These tokens can also be traded outside of the Tea Project as a standard ERC20 token.
 
 Every bonding curve has a **Theta** value, which is the percent of every token buy or consume event that's used to fund the development of the TApp. If **theta** is set at .2 (20%), then 1 - .20 = .8 is used to fund the sell side of the bonding curve (80%). The smaller the number for **theta**, the closer the buy and sell prices are on the bonding curve.
 
 An important innovation, the bonding curve design makes sure that there's a reserve fund backing the TApp tokens. This ensures that everybody who buys into the bonding curve can sell their tokens back into it. The sell line will take time to move higher compared to the buy line for a token purchase at any point in time, which incentivizes investors to hold the token.
 
-![](./5.TEA-Project-Bonding-Curve.png)
+<img width="815" alt="5 TEA-Project-Bonding-Curve" src="https://user-images.githubusercontent.com/86096370/152272613-f3193228-e599-405b-9932-a79be1ced67e.png">
 
 The area between the blue **sell** and the green **buy** curves in the graphic above is the portion that goes to developers from any funds going into the bonding curve. This is considered the developer's **funding pool**, a floating source of capital that is used to pay developers, licensing costs, or any other expenses related to the development of the TApp. As an example, a TApp's creators might have a bonding curve where the token's price = supply^2 with a theta of 0.03, meaning that 3% of every TApp token buy or consume event into the app for their own development expenses and salaries. The other portion, (1 - .03) = 97%, is put directly into the reserve pool and bonded directly into the bonding curve.
 
@@ -416,7 +415,7 @@ Consumers of TApps are likewise incentivized to promote TApps they find useful. 
 The TApp token economy acts as another path towards onboarding new users into the TEA Project's ecosystem. Consumers interested in TApps will exchange ETH to buy TEA which in turn will support the TEA token price and grow the TEA economy.
 
 ## 5.2 The 3-Phase Rollout
-The TEA Project will use a 3-phase rollout that encompasses miners, developers, and consumers in exactly that order. A strong mining community must be developed to provide the infrastructure before developers are onboarded. Simularly, developers must develop compelling apps before consumers can be enticed to enter the ecosystem.
+The TEA Project will use a 3-phase rollout that encompasses miners, developers, and consumers in exactly that order. A strong mining community must be developed to provide the infrastructure before developers are onboarded. Similarly, developers must develop compelling apps before consumers can be enticed to enter the ecosystem.
 
 Each demographic will be encouraged to enter the TEA Project through a variety of methods.
 
