@@ -1,3 +1,4 @@
+# Table of Contents
 ### [1. Overview](https://github.com/tearust/teaproject/wiki/Whitepaper#1-overview)
 
 Why does the TEA Project exist?
@@ -24,12 +25,12 @@ Why does the TEA Project exist?
 - **4.2 CML's role in ecosystem**
 - **4.3 TEA's role in ecosystem**
 
-### 5.Ecosystem Development
+### [5. Ecosystem Development](https://github.com/tearust/teaproject/wiki/Whitepaper#5-ecosystem-development)
 
 - 5.1 How bonding curve impact developers and miners and its value for fundraising.
 - 5.2 The 3-phase rollout: miners, developers, and finally consumers.
 
-### 6.Ending
+### [6. Conclusion](https://github.com/tearust/teaproject/wiki/Whitepaper#6-conclusion)
 
 # 1. Overview
 # 1.1 How the TEA Project Solves an Essential Need of Web3
