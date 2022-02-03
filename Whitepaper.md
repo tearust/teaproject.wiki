@@ -6,7 +6,7 @@ Why does the TEA Project exist?
 - **1.1 Our vision to achieve fast, decentralized Web3 dApps.**
 - **1.2 How TEA Project fulfills this role.** Multiple layers + trusted computing.
 
-### [2. Different layers of the TEA Project](https://github.com/tearust/teaproject/wiki/Whitepaper#the-tea-projects-two-layer-setup-for-faster-dapps)
+### [2. Different layers of the TEA Project](https://github.com/tearust/teaproject/wiki/Whitepaper#2-the-tea-projects-two-layer-setup-for-faster-dapps)
 
  This section explains the technical framework of the TEA Project.
 
