@@ -25,7 +25,7 @@ Why does the TEA Project exist?
 - **4.2 CML's role in ecosystem**
 - **4.3 TEA's role in ecosystem**
 
-### [5. Ecosystem Development](https://github.com/tearust/teaproject/wiki/Whitepaper#5-ecosystem-development)
+### [5. Ecosystem Development](https://github.com/tearust/teaproject/wiki/Whitepaper#5-ecosystem-development-1)
 
 - 5.1 **The bonding curve**. Its impact on developers and miners and its value for fundraising.
 - 5.2 **The 3-phase rollout.** How we onboard miners, developers, and finally consumers.
