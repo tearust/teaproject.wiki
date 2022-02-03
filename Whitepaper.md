@@ -103,7 +103,8 @@ The TEA Project will have an SDK available to help shorten development time on o
 
 Our [TEA Project Whiteboard Explainer Videos](https://www.youtube.com/watch?v=DSmnP_kgcig&list=PLOhw_qkI0ILVpx0OaY74httLWfK9De9Gb) are also helpful to understand the TEA Project ecosystem and how the various parts work together.
 
-## The TEA Project's Two Layer Setup for Faster Dapps
+
+# 2. The TEA Project's Two Layer Setup for Faster Dapps
 
 TEA stands for **T**rusted **E**xecution and **A**ttestation. The TEA Project uses consensus not to confirm the result of the dApp's code; it instead uses consensus to verify the execution environment where the code was run. The TEA Project's philosophy is that **if the execution environment, code, and input data are trusted, then the execution result can also be trusted.**   
 
