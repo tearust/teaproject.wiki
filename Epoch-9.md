@@ -1,6 +1,6 @@
 ## Epoch 9: Bringing Back COFFEE
 
-Starting in epoch 9 of our testnet mining contest, contestants will no longer use USD to buy CML seeds directly. Instead, COFFEE will return as a proxy for USD. Users who want to join the mining competition will pay USD to get COFFEE for use in our testnet. The COFFEE can then be exchanged for TEA, which is what's needed to interact with TApps and mine on the TEA Project platform. For example, COFFEE can be exchanged for TEA to buy CML from the marketplace. 
+Starting in epoch 9 of our testnet mining contest, contestants will no longer use USD to buy testnet CML seeds directly. Instead, COFFEE will return as a proxy for USD. Users who want to join the mining competition will pay USD to get COFFEE for use in our testnet. The COFFEE can then be exchanged for testnet TEA, which is what's needed to interact with TApps and mine on the TEA Project platform. For example, COFFEE can be exchanged for testnet TEA to buy testnet CML from the marketplace. 
 
 We've designed the tokens to offer a similar experience to what users will face after the mainnet launches:
 
@@ -8,13 +8,13 @@ We've designed the tokens to offer a similar experience to what users will face 
 - COFFEE can be thought of as the stablecoin funds that have been successfully bridged over into the TEA Project ecosystem. This is currently a manual process that will be automated by bridges when the mainnet launches.
 - COFFEE can be used to purchase testnet TEA just as bridged-USD can be used to purchase mainnet TEA.
 - Testnet CML can only be purchased with testnet TEA (not COFFEE), similar to the mainnet where bridged-USD can't be directly used to purchase mainnet CML (users must exchange to TEA first).
-- Similarly, TApp tokens can only be purchased with testnet TEA.
+- Similarly, testnet TApp tokens can only be purchased with testnet TEA.
 
 ## Starting in Epoch 9, COFFEE is Backed by Stablecoin
 
-We previously used COFFEE as a stand-in for USD in earlier mining competitions (epochs 2 - 5). In these earlier contests, the COFFEE token wasn't backed by anything. COFFEE would dump early in the competition and TEA's price (relative to COFFEE) would skyrocket as potential miners would take out COFFEE loans and exchange it for TEA. The new design offers better stability for the COFFEE price and more closely mimics the action of market participants when the mainnet launches. 
+We previously used COFFEE as a stand-in for USD in earlier mining competitions (epochs 2 - 5). In these earlier contests, the COFFEE token wasn't backed by anything. COFFEE would dump early in the competition and TEA's price (relative to COFFEE) would skyrocket as potential miners would take out COFFEE loans and exchange it for testnet TEA. The new design offers better stability for the COFFEE price and more closely mimics the action of market participants when the mainnet launches. 
 
 - Miners must use their USDT to purchase COFFEE (1:1 exchange rate).
-- Miners can also sell CML or TEA back to COFFEE. They can then put in a form request to get their USD back.
+- Miners can also sell (testnet) CML or TEA back to COFFEE. They can then put in a form request to get their USD back.
 - Contestants can only withdraw COFFEE back to USD if there are funds in the initial pool. While the exchange ratio may dip, it will never exceed 1:1. After the exchange, the amount of COFFEE used in the transaction will be burned.
 - Testnet TEA will still be used to exchange for mainnet CML vouchers.
