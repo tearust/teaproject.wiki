@@ -60,32 +60,12 @@ In the modal popup, fill in the following boxes:
 - The first box, listed as **user** above, is your Polkadot wallet address you just copied.
 - **Email address** is for receiving reward receipts and contest notifications. Make sure to use a valid email address so you can be notified regarding your contest rewards.
 
-# 4. Purchase Contest CML
+# 4. Trade Your USD for COFFEE
+Participants in the TEA Project mining competition will exchange USD (USDT or BUSD on the BNB Chain) for COFFEE in a 1:1 ratio. The actual form for initiating this transaction is [linked in our competitor checklist](https://github.com/tearust/teaproject/wiki/Mining-Contest:-Competitor-Checklist). This is a manual process so allow some time for the conversion.
 
-Now that you've signed up for the contest, it's time to purchase some contest CML. CML is what you'll use to generate TEA revenue. The more TEA revenue you generate, the higher on the leader board you'll be. Your total TEA value in your wallet (which includes TApp tokens) is weighed proportional to the overall amount of TEA in the system and used to determine your reward. For example, if your wallet value is 1000T and there is a total of 10,000T in the system, then you'll be eligible for getting 10% of the weekly prize.
+Once the COFFEE has been sent to your wallet you will need to exchange it for TEA to interact with the platform. After exchanging for TEA, users will be able to purchase CML through the marketplace. Users can use their CML to start mining or they can use one or more of their CML seeds to [take out Genesis loans](https://github.com/tearust/teaproject/wiki/Genesis-TEA-Loans). These loans are useful to gain the initial 1000T needed for a mining slot, but remember to pay them off within 3 days (or renew the loans) else you'll lose your collateral seed.
 
-Let's go ahead and purchase the contest CML tokens. You can either use the link directly in the wallet, or you can use the link at the top of the [contest checklist](https://github.com/tearust/teaproject/wiki/Mining-Contest:-Competitor-Checklist):
-
-￼
-<img width="589" alt="Screen Shot 1" src="https://user-images.githubusercontent.com/86096370/151626947-3cd1a9c1-95a6-406d-90f4-58bd0d695890.png">
-
-<img width="604" alt="Screen Shot 2" src="https://user-images.githubusercontent.com/86096370/151626951-e6eb19d4-c753-4617-bf68-1b41fc313e4f.png">
-￼
-
-- Any fields with a **red \*** are required. As far as how many B and C contest CML to purchase, you can use both for mining, with the B CML being more powerful and able to host TApps, the decentralized apps running on the TEA network. C CML are ideal in the contest to use for Genesis loans in exchange for TEA tokens. Add up however many B and C contest CML you've selected and move on to the next step in the form to pay for them. (Remember, this is for contest CML and not mainnet CML).
-
-- The form asks you to transfer the total for your contest CML using USDT on the Binance Smart Chain to the following address: 0x01aAfA86B5f360fa31450664Df1Eed7cC92D2826
-
-- After sending the amount to the above address, paste in the receipt for your transaction from bscscan.com. You can retrieve this URL from the **Activity** tab of your Metamask wallet.
-
-# 5. Wait for your Contest CML Coupons to Arrive in your Wallet
-
-After you have paid for your contest CML, it will take some time for us to manually transfer the CML to your wallet so keep an eye on your email or Telegram (whichever you filled out in the form) for the notification. When you receive the CML vouchers, you can go back to the **My assets** tab in the TEA browser wallet and redeem them.
-
-# 6. There is Now B and C CML in your Wallet
-You've now bought your contest CML and redeemed the vouchers for them, and now you have B and C CML in your wallet. You can use one or more of these seeds to [take out Genesis loans](https://github.com/tearust/teaproject/wiki/Genesis-TEA-Loans). These loans are useful to gain the initial 1000T needed for a mining slot, but remember to pay them off within 3 days (or renew the loans) else you'll lose your collateral seed.
-
-# 7. Start Generating TEA Revenue
+# 5. Start Generating TEA Revenue
 1. The first way to generate TEA revenue is through TEA mining. When you have at least 1000T from taking out a Genesis loan, you can start [mining TEA](https://github.com/tearust/teaproject/wiki/Mining-With-Your-Own-Hardware). B CML mining machines earn the most revenue and will require a virtual machine running in the cloud. C CML mining machines can be [run from home computers](https://github.com/tearust/teaproject/wiki/Mining-With-Your-Own-Hardware---Virtual-Machines#planting-c-cml-into-a-virtual-machine). 
 
 2. Mining is a technically involved process that might not be attractive to all contestants. For less tech-savvy users, [staking](https://github.com/tearust/teaproject/wiki/Staking) is another way of earning TEA revenue from B & C CML in a user's wallet.
