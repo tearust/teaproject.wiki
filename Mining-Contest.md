@@ -6,9 +6,6 @@
 ## Read before starting
 All contestants must read and agree to the [[Mining Contest Disclosure Agreement]].
 
-## Rules of mining contest
-Read the mining contest rules [here](https://github.com/tearust/teaproject/wiki/%5ENewbie-Mining-Contest-Getting-Started-Guide%5E) and follow the [Mining Contestant Checklist](https://github.com/tearust/teaproject/wiki/Mining-Contest:-Competitor-Checklist).
-
 ## More information about mining contest
 
 - [TEA Browser Wallet](https://github.com/tearust/teaproject/wiki/TEA-Browser-Wallet)
