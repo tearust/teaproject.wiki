@@ -2,11 +2,11 @@
 
 * [Home](https://github.com/tearust/teaproject/wiki)
 * [Announcement](https://github.com/tearust/teaproject/wiki/Announcement)
+* [Epochs](https://github.com/tearust/teaproject/wiki/Epochs)
 * [TEA Project Basic Concepts](https://github.com/tearust/teaproject/wiki/TEA-Project-Basic-Concepts)
 * [Everything about Mining Contest](https://github.com/tearust/teaproject/wiki/Mining-Contest)
 * [Litepaper](https://teaproject.org/pdf/Litepaper.pdf)
 * [Whitepaper](https://github.com/tearust/teaproject/wiki/Whitepaper)
-* [Tech documents]()
 * [Pitch Deck](https://github.com/tearust/teaproject/wiki/Pitch-Deck)
 * [TEAfluencer](https://github.com/tearust/teaproject/wiki/TEAfluencer)
 * [TEA Project FAQ](https://github.com/tearust/teaproject/wiki/FAQ)
