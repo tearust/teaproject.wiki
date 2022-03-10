@@ -21,3 +21,19 @@ We previously used COFFEE as a stand-in for USD during mining competitions epoch
 - Miners can also sell (testnet) CML or TEA back to COFFEE. They can then put in a form request to get their USD back.
 - Contestants can only withdraw COFFEE back to USD if there are funds in the initial pool. While the exchange ratio may dip, it will never exceed 1:1. After the exchange, the amount of COFFEE used in the transaction will be burned.
 - Testnet TEA will still be used to exchange for mainnet CML vouchers.
+
+## Cashout Methods
+This new model is to test out the token economy when contestants are allowed to exchange their TEA and exit the competition for other assets, i.e. exchange game assets for real world assets. There are two assets contestants can cash out their TEA for:
+
+- Mainnet CML vouchers.
+- USDT through COFFEE using a [Google Form](https://docs.google.com/forms/d/1_wbqN42zFyFcAgz5beR4DtBwvK9bvUWvGHkFqOHNcVA/edit?ts=621ea253) (manual process).
+
+Note that the team will give out 3 mainnet coupons per week just like epoch 8 but we now have a hard cap of 6 mainnet CML vouchers outstanding at any one time. 
+
+Contestants can exchange TEA for COFFEE and then cash out for USDT at anytime (as long as there's USDT still in the initial pool) using the Google Form linked above. The COFFEE / USDT exchange rate will fluctuate according to demand but the value of COFFEE will never exceed 1 USDT.
+
+## Changes to TApps
+
+- TEA Party returns with private messaging and layer-1 notifications.
+- Teafluencer will remain in epoch 9 with a tighter cap on tipping. Also no existing YouTube videos will be approved, they must be new videos.
+- [Referral TApps](https://github.com/tearust/teaproject/wiki/Epoch-7#epoch-7---tapp-consume-actions) will be removed
