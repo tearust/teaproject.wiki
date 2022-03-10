@@ -1,3 +1,6 @@
+Updated epoch 9 rules and block rewards schedule has been published to [our Medium](https://teaproject.medium.com/tea-project-epoch-9-rules-and-rewards-d863f74d9cd1).
+
+
 ## Epoch 9: Bringing Back COFFEE
 
 Starting in epoch 9 of TEA Project's testnet mining contest, contestants will no longer use USD to buy testnet CML seed vouchers directly. Instead, COFFEE will instead return to the contest as a proxy for USD. Users who want to join the mining competition will pay USD to get COFFEE for use in our testnet. The COFFEE can then be exchanged for testnet TEA, which is needed to interact with TApps and mine on the TEA Project platform. For example, COFFEE can be exchanged for testnet TEA to buy testnet CML from the marketplace. 
