@@ -76,15 +76,19 @@ You'll need to fill in the machine id, Polkadot wallet address (SSS8), and the m
 
 <img width="1129" alt="Screen Shot 2021-11-09 at 6 41 12 PM" src="https://user-images.githubusercontent.com/86096370/141040357-1b056c36-fa58-427d-8627-1a0d6a17cb50.png">
 
-#### Click the copy script button to copy the install script command to your clipboard
+#### Copy the install scripts to your clipboard
 
-<img width="1221" alt="Screen Shot 2021-11-09 at 6 48 50 PM" src="https://user-images.githubusercontent.com/86096370/141040689-a0b62700-a629-4988-8f1d-4e63d0efcb4f.png">
+There are two install scripts that you must run one after the other:
 
-#### Use your terminal application to ssh into your droplet and run the installation script
+<img width="1152" alt="Screen Shot 2022-03-10 at 12 10 27 PM" src="https://user-images.githubusercontent.com/86096370/157746661-fd6c5571-778d-4395-98a2-59b86078ba86.png">
 
-Paste the script and press `return`. The script will download and install various packages and should complete within a minute.
+#### Use your terminal application to ssh into your droplet and run the installation scripts
+
+Paste the 1st script and press `return`. The script will download and install various packages and should complete within a minute.
 
 <img width="687" alt="St-4" src="https://user-images.githubusercontent.com/86096370/137788045-a7376b43-1a6f-45d6-9a1c-0014f1b7d9d7.png">
+
+Wait for the first install script to finish and then go back and run the second installation script.
 
 #### After the installation has finished, click "Verify my miner" in the TEA browser wallet
 
