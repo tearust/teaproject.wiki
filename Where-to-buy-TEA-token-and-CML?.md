@@ -14,4 +14,4 @@ Starting in epoch 7, each week all mining contestants are able to choose to sell
 
 
 ## Institutional investors
-In June 2021, the TEA Project completed its seed-round funding. Some top investors including Hashkey get 10% CML as investors. The TEA Project will start series A funding soon. If you're interested in investing our project, please contact us at info@teaproject.org
+In June 2021, the TEA Project completed its seed-round funding. Some top investors including Hashkey get 10% of the total TEA pre-allocation as investors. The TEA Project will start series A funding soon. If you're interested in investing our project, please contact us at info@teaproject.org
