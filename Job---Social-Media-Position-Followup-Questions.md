@@ -11,11 +11,3 @@ The TEA Project currently keeps a social media presence on 3 main platforms: Twi
 
 4. Looking at our social media accounts, there are obviously other platforms which we're currently not active on. Which platform would you suggest for the TEA Project to pursue to onboard new users? If the team doesn't see the promise in the platform you've recommended, how would you structure a test campaign to show the benefits of being active on the new platform?
 
-Zoom Call questions:
-1. Please briefly share your experience related to this job?
-
-2. In your opinion, what's a priority for TEA Project's social media initiatives?
-
-3. What type of content did you create to advertise your business, as a social media manager?
-
-4. Social media trends evolve quickly, and producing relevant posts is a key part of the social media manager role. How do you stay up-to-date on which trends, challenges and memes are currently popular and implement them in your own content?
