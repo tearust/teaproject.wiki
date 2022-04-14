@@ -22,6 +22,8 @@ There are four links we'll need to follow in order to join the mining contest as
 Since we've already completed step 1, let's start with step 2 and work down from there.
 
 ## 2. Use the Faucet for Your Initial TEA
+#### Note that starting in epoch 9 the faucet will be deprecated as everyone who joins the TEA test mining contest by buying COFFEE through the Google form will get some free initial TEA at the time of purchase. 
+
 Let's login to the TEA browser wallet and add some test TEA to our account.
 
 Click the **Select account** button and then select the Polkadot wallet account you want to use from the dropdown:
