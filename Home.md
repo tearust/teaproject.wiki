@@ -10,7 +10,7 @@ Click the sidebar to go to the page you want to read <img width="483" alt="Scree
 
 ### Announcement!
 
-- Epoch 9 mining contest is on!(https://github.com/tearust/teaproject/wiki/Epoch-9).
+- [Epoch 9 mining contest is on!](https://github.com/tearust/teaproject/wiki/Epoch-9).
 
 ### Where to start?
 
