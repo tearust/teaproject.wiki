@@ -16,7 +16,7 @@ There are four links we'll need to follow in order to join the mining contest as
 
 
 1. Install the polkadot{.js} wallet (already done).
-~~2. Get some initial contest TEA for gas using the faucet.~~ No longer necessary: starting in epoch 9 the faucet will be deprecated as everyone who joins the TEA test mining contest by buying COFFEE through the Google form will get some free initial TEA at the time of purchase. 
+2. ~~Get some initial contest TEA for gas using the faucet.~~ No longer necessary: starting in epoch 9 the faucet will be deprecated as everyone who joins the TEA test mining contest by buying COFFEE through the Google form will get some free initial TEA at the time of purchase. 
 3. Register for the contest via the Leader board.
 4. Purchase contest CML using the purchase form.
 
