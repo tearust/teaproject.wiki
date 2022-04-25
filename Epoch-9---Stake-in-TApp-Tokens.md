@@ -1,7 +1,7 @@
 ## For new users to the TEA Mining Contest, make sure to buy COFFEE first
 
 Congratulations for your interest in joining the TEA Project's testnet. 
-To get started with TEA project, you first need to purchase COFFEE (the bridge) using USDT on the BNB chain by following 👉 **[this link](https://docs.google.com/forms/d/e/1FAIpQLSfb1fjb_Pyfkfa4zOORoWoZcbWJ61OO5r1Egp2CcYsbdwtIeQ/viewform?ts=621ea246). **👈
+To get started with TEA project, you first need to purchase COFFEE (the bridge) using USDT on the BNB chain by following 👉 [this link](https://docs.google.com/forms/d/e/1FAIpQLSfb1fjb_Pyfkfa4zOORoWoZcbWJ61OO5r1Egp2CcYsbdwtIeQ/viewform?ts=621ea246). 👈
 
 Please note that COFFEE is only for the testnet. 
 
