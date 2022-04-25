@@ -1,6 +1,15 @@
 ## For new users to the TEA Mining Contest, make sure to buy COFFEE first
 
-Congratulations for your interest in joining the TEA Project's testnet. Just a reminder that you'll first need to purchase COFFEE using USDT on the BNB chain. COFFEE can be used to exchange for contest TEA. All references in the guide below are for contest TEA and contest CML. These are not the real TEA & CML that will be launched on mainnet. To increase participation with the project, we reward contestants by allowing them to redeem their contest TEA revenue for mainnet CML vouchers. CML act as a mining license and will allow contest participants the first shot at becoming miners when mainnet launches and block rewards are at their highest. For those not interested in mining, CML can also be sold in the secondary market.
+Congratulations for your interest in joining the TEA Project's testnet. 
+To get started with TEA project, you first need to purchase COFFEE (the bridge) using USDT on the BNB chain by following 👉 **[this link](https://docs.google.com/forms/d/e/1FAIpQLSfb1fjb_Pyfkfa4zOORoWoZcbWJ61OO5r1Egp2CcYsbdwtIeQ/viewform?ts=621ea246). **👈
+
+Please note that COFFEE is only for the testnet. 
+
+COFFEE:USDT=1:1; it can be cashed out anytime at the same rate. 
+
+COFFEE can be used to exchange for contest TEA token. 
+
+
 
 # 1. Install the Polkadot{.js} Wallet Extension
 This is necessary to interact with our [TEA browser wallet](https://wallet.teaproject.org) which you'll be using throughout the contest. The [mining contest competitor checklist](https://github.com/tearust/teaproject/wiki/Mining-Contest:-Competitor-Checklist#install-the-polkadotjs-extension) has a section detailing how to install the Polkadot{.js} extension.
