@@ -1,39 +1,27 @@
 ## For new users to the TEA Mining Contest, make sure to buy COFFEE first
 
-Congratulations for your interest in joining the TEA Project's testnet. 
-To get started with TEA project, you first need to purchase COFFEE (the bridge) using USDT on the BNB chain by following 👉 [this link](https://docs.google.com/forms/d/e/1FAIpQLSfb1fjb_Pyfkfa4zOORoWoZcbWJ61OO5r1Egp2CcYsbdwtIeQ/viewform?ts=621ea246). 👈
-
-Please note that COFFEE is only for the testnet. 
-
-COFFEE:USDT=1:1; it can be cashed out anytime at the same rate. 
-
-COFFEE can be used to exchange for contest TEA token. 
-
-
+Congratulations for your interest in joining the TEA Project's testnet. This guide is focused on those who wish to join the contest through staking and making investments in TApps (through TApp tokens).
 
 # 1. Install the Polkadot{.js} Wallet Extension
 This is necessary to interact with our [TEA browser wallet](https://wallet.teaproject.org) which you'll be using throughout the contest. The [mining contest competitor checklist](https://github.com/tearust/teaproject/wiki/Mining-Contest:-Competitor-Checklist#install-the-polkadotjs-extension) has a section detailing how to install the Polkadot{.js} extension.
 
-# 2. Login and Start Interacting with the TEA Browser Wallet
-You can now visit the [TEA browser wallet](https://wallet.teaproject.org) and we'll sign up for the mining competition by clicking on the **Miner**:
+# 2. Buy COFFEE
+To get started with TEA project, you first need to purchase COFFEE (the bridge) using USDT on the BNB chain by following 👉 [this link](https://docs.google.com/forms/d/e/1FAIpQLSfb1fjb_Pyfkfa4zOORoWoZcbWJ61OO5r1Egp2CcYsbdwtIeQ/viewform?ts=621ea246). 👈
 
-<img width="1438" alt="Screen Shot 2022-01-28 at 1 27 37 PM" src="https://user-images.githubusercontent.com/86096370/151624102-801bf7ea-e923-44ff-9c1b-1388c2ffee66.png">
+This is a manual process so allow some time for the conversion.
 
-There are four links we'll need to follow in order to join the mining contest as labeled below:
+Once the COFFEE has been sent to your wallet you will need to exchange it for TEA to interact with the platform. After exchanging for TEA, users will be able to purchase TApp tokens and generate revenue on the platform. Please note that COFFEE is only for the testnet. 
 
-<img width="1122" alt="Screen Shot 2022-01-28 at 1 32 27 PM" src="https://user-images.githubusercontent.com/86096370/151624912-293473f5-b91b-4b45-b3cf-749d8c0002c1.png">
+# 3. Login and Start Interacting with the TEA Browser Wallet
+You can now visit the [TEA browser wallet](https://wallet.teaproject.org) and login to your account. The **Investors** tab will have pertinent information for those who want to compete through buying TApp tokens and through staking. 
 
+<img width="1109" alt="Screen Shot 2022-05-02 at 10 23 34 AM" src="https://user-images.githubusercontent.com/86096370/166297788-12395600-11e9-4754-8f4a-209a9d7396fc.png">
 
-1. Install the polkadot{.js} wallet (already done).
-2. ~~Get some initial contest TEA for gas using the faucet.~~ No longer necessary: starting in epoch 9 the faucet will be deprecated as everyone who joins the TEA test mining contest by buying COFFEE through the Google form will get some free initial TEA at the time of purchase. 
-3. Register for the contest via the Leader board.
-4. Purchase contest CML using the purchase form.
+Those wishing to mine can follow the instructions in the [newbie mining guide](https://github.com/tearust/teaproject/wiki/%5ENewbie-Mining-Contest-Getting-Started-Guide%5E).
 
-Since we've already completed step 1 and step 2 is no longer needed, let's start at step 3 and work down from there.
+# 4. Register for the Competition Via the Leader Board
 
-# 3. Register for the Competition
-
-This step is to actually register for the mining contest. From the **Leader Board** tab, click on the **Register for competition** button:
+The next step is to actually register for the mining contest. From the **Leader Board** tab, click on the **Register for competition** button:
 
 <img width="1207" alt="3" src="https://user-images.githubusercontent.com/86096370/143185105-5f5da08b-841f-418b-a1bd-132b4ea00d75.png">
 
@@ -41,13 +29,11 @@ In the modal popup, fill in the following boxes:
 
 <img width="949" alt="Screen Shot 2021-12-13 at 3 28 55 PM" src="https://user-images.githubusercontent.com/86096370/145908449-e5263ff8-0c13-47ee-9fae-6438084916db.png">
 
-- The first box, listed as **user** above, is your Polkadot wallet address you just copied.
+- The first box, listed as **user** above, is your Polkadot wallet address. You can copy your address using the Polkadot{.js} wallet extension:
+
+<img width="1084" alt="Screen Shot 2022-05-02 at 10 48 56 AM" src="https://user-images.githubusercontent.com/86096370/166298590-11360b79-e9d8-45aa-834a-0c5de8d58f7f.png">
+
 - **Email address** is for receiving reward receipts and contest notifications. Make sure to use a valid email address so you can be notified regarding your contest rewards.
-
-# 4. Trade Your USD for COFFEE
-Participants in the TEA Project mining competition will exchange USD (USDT or BUSD on the BNB Chain) for COFFEE in a 1:1 ratio. The actual form for initiating this transaction is [located here for epoch 9](https://docs.google.com/forms/d/e/1FAIpQLSfb1fjb_Pyfkfa4zOORoWoZcbWJ61OO5r1Egp2CcYsbdwtIeQ/viewform?ts=621ea246). This is a manual process so allow some time for the conversion.
-
-Once the COFFEE has been sent to your wallet you will need to exchange it for TEA to interact with the platform. After exchanging for TEA, users will be able to purchase TApp tokens and generate revenue on the platform. 
 
 # 5. Start Generating TEA Revenue Through Buying TApp Tokens
 
@@ -82,3 +68,9 @@ Clicking the **next** button will initiate the transaction which you'll need to 
 You can always check the amount and current price of the TApp tokens you have by clicking the **my investment in TApps** tab of your assets page:
 
 <img width="1170" alt="4  Screen Shot 2022-04-20 at 8 15 01 PM" src="https://user-images.githubusercontent.com/86096370/164365354-7605684e-eabb-42ea-96f1-df7f6e3a7d2f.png">
+
+# 6. Keep Track of Your Position on the Leader Board
+The goal of these testnet competitions is to increase the total value of your assets. As competitors increase their asset value in contest TEA, they'll have two options to cash out their winnings.
+
+1. Contest TEA can be exchanged for mainnet CML. CML is a valuable NFT that's used as a mining license on the platform.
+2. The COFFEE:USDT exchange rate will always be 1:1. Contestants can therefore exchange their contest TEA back into COFFEE to be cashed out anytime at the same rate. 
