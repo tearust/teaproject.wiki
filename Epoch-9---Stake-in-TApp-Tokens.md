@@ -17,7 +17,7 @@ You can now visit the [TEA browser wallet](https://wallet.teaproject.org) and lo
 
 <img width="1109" alt="Screen Shot 2022-05-02 at 10 23 34 AM" src="https://user-images.githubusercontent.com/86096370/166297788-12395600-11e9-4754-8f4a-209a9d7396fc.png">
 
-Those wishing to mine can follow the instructions in the [newbie mining guide](https://github.com/tearust/teaproject/wiki/%5ENewbie-Mining-Contest-Getting-Started-Guide%5E).
+Those wishing to mine can click on the **Miners** tab in the wallet and follow the instructions in the [newbie mining guide](https://github.com/tearust/teaproject/wiki/%5ENewbie-Mining-Contest-Getting-Started-Guide%5E).
 
 # 4. Register for the Competition Via the Leader Board
 
@@ -74,3 +74,5 @@ The goal of these testnet competitions is to increase the total value of your as
 
 1. Contest TEA can be exchanged for mainnet CML. CML is a valuable NFT that's used as a mining license on the platform.
 2. The COFFEE:USDT exchange rate will always be 1:1. Contestants can therefore exchange their contest TEA back into COFFEE to be cashed out anytime at the same rate. 
+
+The CML mainnet exchange happens every week and is announced in our [Telegram group](https://t.me/teaprojectorg).
