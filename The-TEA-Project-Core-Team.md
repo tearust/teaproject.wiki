@@ -13,7 +13,11 @@ Software engineer Mingzhi Yan graduated from Wuhan University. Prior to TEA Proj
 
 ## George Pornaras
 
-Content marketer [George Pornaras](https://www.linkedin.com/in/george-po/) graduated from the University of Wisconsin, Madison. His past experience includes writing B2B content for cloud computing companies as well as tech startups. He most recently worked as part of a dual China-United States remote team at Luminus, a manufacturer of LED lights.
+Content marketer [George Pornaras](https://www.linkedin.com/in/george-po/) graduated from the University of Wisconsin, Madison. His past experience includes writing B2B content for cloud computing companies as well as tech startups. His most recent work experience prior to the TEA Project was working in a dual China-United States remote team at Luminus, a manufacturer of LED lights.
+
+## Olesia Deineka
+
+Social media manager [Olesia Deineka](https://twitter.com/by_olesia) graduated from Kyiv National University where she earned a journalism degree. Prior to her work with the TEA Project, she has managed social media campaigns for Undock.com and Projectium.Network.
 
 ## The TEA Project Has Full-Time & Part-Time Contributors
 All team members are working full time on the TEA Project. Since the TEA Project is an open source project, there are a large number of part-time and community developers as well as other roles participating. These people are not listed in the core team, however, their IDs can be found on Github.
