@@ -64,9 +64,6 @@ Once the COFFEE has been sent to your wallet you will need to exchange it for TE
 # 5. Start Generating TEA Revenue
 1. The first way to generate TEA revenue is through TEA mining. When you have at least 1000T from taking out a Genesis loan, you can start [mining TEA](https://github.com/tearust/teaproject/wiki/Mining-With-Your-Own-Hardware). B CML mining machines earn the most revenue and will require a virtual machine running in the cloud. C CML mining machines can be [run from home computers](https://github.com/tearust/teaproject/wiki/Mining-With-Your-Own-Hardware---Virtual-Machines#planting-c-cml-into-a-virtual-machine). 
 
-2. Mining is a technically involved process that might not be attractive to all contestants. For less tech-savvy users, [staking](https://github.com/tearust/teaproject/wiki/Staking) is another way of earning TEA revenue from B & C CML in a user's wallet.
+2. Mining is a technically involved process that might not be attractive to all contestants. For less tech-savvy users, [staking](https://github.com/tearust/teaproject/wiki/Epoch-9---Stake-in-TApp-Tokens) is another way of earning TEA revenue.
 
-3. Another method of earning TEA revenue that can be even more lucrative than mining is [investing in TApp tokens](https://github.com/tearust/teaproject/wiki/TApp-Token-Supply-and-Demand). Every TApp can have a token that acts as a stake for token holders towards the revenue that the TApp generates. The mechanism of how a TApp earns revenue for its token holders changes depending on the TApp. For example, [here is the description for how TEAfluencer TApps earn revenue for its token holders](https://github.com/tearust/teaproject/wiki/TApp:-TEAfluencer-Template).
-
-Your reward depends upon how much TEA revenue you generate through mining, staking, and TApp token investing. There are many different strategies for contestants to create their own path to maximize their contest rewards. 
 
