@@ -5,7 +5,7 @@ In 2017, he entered the blockchain industry and determined that it was the best 
 
 ## Roy Yin
 
-A go-to-market leader who is a Web3 enthusiast and believes it will profoundly change today’s internet. He had developed global launch strategies for smart devices while he was in senior management roles at Xiaomi, Apple, and Blackberry. Including 1st Xiaomi smartphone launch in India/Indonesia/Brazil, 1st Blackberry smartphone launch in China, and Apple iPhone/iPad in APAC.
+A go-to-market leader who is a Web3 enthusiast and believes it will profoundly change today’s internet. He had developed global launch strategies for smart devices while he was in senior management roles at Xiaomi, Apple, and Blackberry. Including 1st Xiaomi smartphone launch in India/Indonesia/Brazil, 1st Blackberry smartphone launch in China, and Apple iPhone/iPad launches in APAC.
 
 Since 2017, Roy has started to lead a series of tech startups aiming to improve people’s everyday life, such as remote patient monitoring in the Healthcare sector, NLP (natural language processing) for languages in developing countries (e.g. Hindi/Bangladesh/Swahili/Arabic), and Web 3 infrastructure.
 
