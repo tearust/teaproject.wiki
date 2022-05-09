@@ -1,5 +1,9 @@
 # Getting Started with the Mining Contest
-Congratulations for making it this far and joining the TEA Project as we refine our tech stack and mining economy during these preview rounds. We assume you're just learning about our project and would like to use this guide to help get started with the TEA Project. Just a reminder: these contests happen during the preview rounds and you'll be purchasing COFFEE and buying contest TEA. All references in the guide below are for contest TEA and contest CML. These are not the real TEA & CML that will be launched on mainnet. To increase participation with the project, we reward contestants by allowing them to redeem their TEA revenue for mainnet CML vouchers. These act as a mining license and will allow contest participants the first shot at becoming miners when mainnet launches and block rewards are at their highest.
+Congratulations for making it this far and joining the TEA Project as we refine our tech stack and mining economy during these preview rounds. We assume you're just learning about our project and would like to use this guide to help get started with the TEA Project. Just a reminder: these contests happen during the preview rounds and you'll be purchasing COFFEE and buying contest TEA. All references in the guide below are for contest TEA and contest CML. These are not the real TEA & CML that will be launched on mainnet. 
+
+To increase participation with the project, we reward contestants by allowing them to redeem their TEA revenue for mainnet CML vouchers. 
+
+These act as a mining license and will allow contest participants the first shot at becoming miners when mainnet launches and block rewards are at their highest.
 
 # 1. Install the Polkadot{.js} Wallet Extension
 This is necessary to interact with our [TEA browser wallet](https://wallet.teaproject.org) which you'll be using throughout the contest. The [mining contest competitor checklist](https://github.com/tearust/teaproject/wiki/Mining-Contest:-Competitor-Checklist#install-the-polkadotjs-extension) has a section detailing how to install the Polkadot{.js} extension.
