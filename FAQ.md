@@ -3,9 +3,9 @@ If you're completely new to the TEA Project, familiarize yourself with [the newb
 
 ## How to get started? (as an investor)
 
-You can refer to this newbie tutorial to [start earning TEA ttokens through investing](https://github.com/tearust/teaproject/wiki/Epoch-9---Stake-in-TApp-Tokens).
+You can refer to this newbie tutorial to [start earning TEA tokens through investing](https://github.com/tearust/teaproject/wiki/Epoch-9---Stake-in-TApp-Tokens). In addition to staking in TApps, investors can also [stake to CML mining nodes](https://github.com/tearust/teaproject/wiki/Staking) to earn TEA revenue. 
 
-Basically, the steps are to set up a wallet, buy some coffee with USDT, then use coffee to exchange for TEA tokens. You can then choose a TApp to invest in (staking). Reference the above tutorial for details on each step.
+Basically, the steps are to set up a wallet, buy some coffee with USDT, then use coffee to exchange for TEA tokens. You can then choose a TApp to invest in (purchasing its TApp token) as well as staking to a CML miner. Reference the above tutorials for details on each step.
 
 The earned TEA tokens can be exchanged for CML coupons, which are scarce resources once the mainnet launches. CML are like a license for mining to generate TEA token income.
 
@@ -25,22 +25,23 @@ This CML coupon is a scarce resource. After the mainnet launches, it can be used
 
 ## I've purchased a CML - what can I do with it?
 
-
 CML is an NFT of TEA Project, that serves as a mining license. As we’re currently on testnet, CML can be used only for mining on testnet. 
 Note that after planting into a mining machine, each CML will have a life span of approximately 2 weeks. This is an accelerated schedule specifically for the testnet as mainnet CML will have a lifespan of approximately 2 years.
 
+## What are TApps?
+Decentralized apps (dApps) are known as TApps in the TEA ecosystem. Each TApp has a token associated with it that's issued on a bonding curve, which means early buyers reap more rewards as the supply of the TApp Token increases. 
 
+Miners are also paid out in TApp tokens when they host TApps who've elected to payout in their own tokens. For more information about TApps, visit this [collection of links explaining TApps](https://github.com/tearust/teaproject/wiki/TApps).
 
 ## CML coupons can be exchanged for CML after the mainnet goes online, right?
 
-Yes,
-The actual ratio will be defined prior to mainnet launch. Current plan is 2 CML coupon to get 1 type B (hosting) CML.
+Yes, the actual ratio will be defined prior to the mainnet launch. The current exchange rate is 2 CML coupons for every 1 type B (hosting) CML.
 
-Is COFFEE 1:1 with TEA?
+## Is COFFEE 1:1 with TEA?
 
 No, right now it is around 1:1000 ratio of COFFEE:TEA.
 
-COFFEE:USDT = 1:1
+- COFFEE:USDT = 1:1
 
 ## Where does COFFEE come from?
 
@@ -61,7 +62,8 @@ Currently, all mining is simulated as we’re on testnet. When mainnet starts, o
 
 ## On which network is the TEA token on?
 
-TEA token currently is on the TEA Project testnet. The mainnet target launch date is early 2023.
+TEA token currently is on the TEA Project testnet. The mainnet target launch date is early 2023, more information is available in the [when will the mainnet be live?](https://github.com/tearust/teaproject/wiki/When-will-the-mainnet-be-live%3F) document.
+
 TEA project is a layer2 solution, it will run above multiple blockchains (layer1) in the future. Right now in epoch9, it has its own layer1, a substrate-built blockchain.
 
 ## Can I get more than 1 CML with one TEA Project account? 
@@ -104,16 +106,7 @@ Because epochs change, some information in the wiki is no longer relevant and be
 - [TApp Tokens](https://github.com/tearust/teaproject/wiki/TApp-Token-Supply-and-Demand) 
 - [Mining: Host and Unhost TApps](https://github.com/tearust/teaproject/wiki/Mining:-Host-and-Unhost-TApps)
 - [TEA mining helpful links](https://github.com/tearust/teaproject/wiki/TEA-Mining)
+- [How does the TEA network handle attacks?](https://github.com/tearust/teaproject/wiki/FAQ:-DDoS-or-Other-Attacks-Against-Miners)
 
 Note that all contestants must read and agree to the [Mining Contest Disclosure Agreement](https://github.com/tearust/teaproject/wiki/Mining-Contest-Disclosure-Agreement).
 
-
-
-
-
-- [What is a TApp?](https://github.com/tearust/teaproject/wiki/TApps)
-- [How does the TEA network handle attacks?](https://github.com/tearust/teaproject/wiki/FAQ:-DDoS-or-Other-Attacks-Against-Miners)
-- [Where to buy TEA tokens and CML?](https://github.com/tearust/teaproject/wiki/Where-to-buy-TEA-token-and-CML%3F)
-- [When will the mainnet be live?](https://github.com/tearust/teaproject/wiki/When-will-the-mainnet-be-live%3F)
-- [How to start staking to CML mining nodes](https://github.com/tearust/teaproject/wiki/Staking)
-- [How to start staking to TApps](https://github.com/tearust/teaproject/wiki/Epoch-9---Stake-in-TApp-Tokens)
