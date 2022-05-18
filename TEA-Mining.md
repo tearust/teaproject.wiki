@@ -20,6 +20,8 @@ Note that all contestants must read and agree to the [Mining Contest Disclosure 
 
 - [Marketplace Auctions](https://github.com/tearust/teaproject/wiki/Marketplace-Auctions)
 
+- [TApp Tokens](https://github.com/tearust/teaproject/wiki/TApp-Token-Supply-and-Demand) 
+
 # Mining-related articles in the wiki
 
 - [Mining](https://github.com/tearust/teaproject/wiki/Mining)
