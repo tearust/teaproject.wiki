@@ -13,10 +13,6 @@ Since 2017, Roy has started to lead a series of tech startups aiming to improve 
 
 Content marketer [George Pornaras](https://www.linkedin.com/in/george-po/) graduated from the University of Wisconsin, Madison. His past experience includes writing B2B content for cloud computing companies as well as tech startups. His most recent work experience prior to the TEA Project was working in a dual China-United States remote team at Luminus, a manufacturer of LED lights.
 
-## Olesia Deineka
-
-Social media manager [Olesia Deineka](https://twitter.com/by_olesia) graduated from Kyiv National University where she earned a journalism degree. Prior to her work with the TEA Project, she has managed social media campaigns for Undock.com and Projectium.Network.
-
 ## Jacky Li
 
 Software engineer [Jacky Li](https://www.linkedin.com/in/jacky-li-4039747b/) graduated from the Dalian University of Technology. He has been working with Kevin for more than 10 years dating back to their time together at iHealth Labs. He was in the past a systems architect at HP.
