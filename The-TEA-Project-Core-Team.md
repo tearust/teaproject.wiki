@@ -11,7 +11,7 @@ Since 2017, Roy has started to lead a series of tech startups aiming to improve 
 
 ## George Pornaras
 
-Content marketer [George Pornaras](https://www.linkedin.com/in/george-po/) graduated from the University of Wisconsin, Madison. His past experience includes writing B2B content for cloud computing companies as well as tech startups. His most recent work experience prior to the TEA Project was working in a dual China-United States remote team at Luminus, a manufacturer of LED lights.
+Content marketer [George Pornaras](https://www.linkedin.com/in/george-po/) graduated from the University of Wisconsin, Madison. His past experience includes writing B2B content for cloud computing companies as well as tech startups. His most recent work experience prior to the TEA Project was working as a marketing consultant as part of a dual China-United States team at Luminus, a manufacturer of LED lights.
 
 ## Jacky Li
 
