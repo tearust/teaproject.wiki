@@ -5,7 +5,7 @@
 * [Epochs](https://github.com/tearust/teaproject/wiki/Epochs)
 * [TEA Project Basic Concepts](https://github.com/tearust/teaproject/wiki/TEA-Project-Basic-Concepts)
 * [Everything about Mining Contest](https://github.com/tearust/teaproject/wiki/Mining-Contest)
-* [Litepaper](https://teaproject.org/pdf/Litepaper.pdf)
+* [Litepaper](https://teaproject.org/pdf/litepaper-2022.2.pdf)
 * [Whitepaper](https://github.com/tearust/teaproject/wiki/Whitepaper)
 * [Pitch Deck](https://github.com/tearust/teaproject/wiki/Pitch-Deck)
 * [TEAfluencer](https://github.com/tearust/teaproject/wiki/TEAfluencer)
