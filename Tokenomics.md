@@ -1,9 +1,9 @@
 # The TEA Token Economy
 A healthy token economy is essential in incentivizing behavior that helps support the TEA ecosystem. To this end, we've designed three main types of tokens to help the TEA Project achieve its goals:
 
-1. A utility token
-2. NFTs with mining privileges
-3. Bonding curve tokens
+1. A utility token, **TEA**.
+2. NFTs with mining privileges, **CML** and **state maintainer seat licenses**.
+3. Bonding curve tokens for both **CML** and **TApp** entities.
 
 ## 1. The TEA Utility Token
 Our first token, TEA, is a utility token that will have a 100 million token pre-allocation in the genesis block. TEA is also given as a reward to miners for running public services (e.g. remote attestation) on the TEA network. Note that there's no inflation: the 100 million TEA tokens is a hard cap with mining rewards generated through a taxation process on state maintainer nodes. 
