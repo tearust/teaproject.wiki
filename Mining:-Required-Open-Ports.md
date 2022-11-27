@@ -20,7 +20,7 @@ Or `lsof`:
 - (optional) 5001
 - (optional) 8080
 
-### Orbitdb
+### OrbitDB
 
 ### Adapter
 - 8000
