@@ -12,7 +12,7 @@ You can check which ports are open on your machine using a tool like `nmap`:
 
 Or `lsof`:
 
-- `lsof -I -P -n | grep LISTEN`
+- `lsof -i -P -n | grep LISTEN`
 
 ## Ports Needed by Each Service
 ### IPFS
