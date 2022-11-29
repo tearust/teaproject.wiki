@@ -14,6 +14,10 @@ Or `lsof`:
 
 - `lsof -i -P -n | grep LISTEN`
 
+Or through a public checker:
+
+- https://www.yougetsignal.com/tools/open-ports/
+
 ## Ports Needed by Each Service
 ### IPFS
 - 4001
