@@ -18,7 +18,13 @@ Or `lsof`:
 
 - `lsof -i -P -n | grep LISTEN`
 
-Make sure that the required ports mentioned above are all open.
+Make sure that the required ports mentioned above are all open. 
+
+If not, then you can restart the necessary services for your node with the following command:
+
+`docker-compose start`
+
+All necessary services will be down if you reboot your server so you'll need to restart services after every reboot.
 
 ### Check That Open Ports Are Reachable
 Even if you have the required ports open on your server they may not be reachable. We're going to use a public port checker to test if your server is reachable on port 8000. You can use any port checking service like
@@ -36,9 +42,18 @@ Let's first rule out that DigitalOcean themselves have installed a firewall by c
 
 The next possibility is that you or the Ubuntu template you're using has installed a firewall. The most popular Ubuntu firewall is `ufw`. To check if it's installed, use the following command:
 
-`ufw status`
+`sudo ufw status`
 
-If it returns an `Active` status, then you can delete any rules blocking the necessary ports through the following procedure.
+If it returns an `Active` status, then you have two choices: either stop ufw completely, or delete the rules that are blocking the necessary ports.
+
+### Ufw Option 1: Stop the Service
+To stop the ufw firewall, issue the following command:
+
+`sudo ufw disable`
+
+### Ufw Option 2: Delete Blocking Rules
+
+You can also delete any rules blocking the necessary ports through the following procedure.
 
 1. First list the active rules along with line numbers:
 
@@ -52,6 +67,8 @@ where `{line-#-of-rule}` is replaced by the line number of the offending rule.
 
 For example, `sudo ufw delete 2` to delete the second rule.
 
+### Checking Your Tweaks
+
 Note that some templates for Ubuntu will have different services installed depending on the version number. After each of the steps above, you should go back to the external port checker (such as https://www.yougetsignal.com/tools/open-ports/) and see if your changes have any effect.
 
 If the above steps don't solve the issue, we'd recommend opening a ticket with DigitalOcean and they can help further troubleshoot.
@@ -59,8 +76,8 @@ If the above steps don't solve the issue, we'd recommend opening a ticket with D
 ## Addendum: Ports Needed by Each Service
 ### IPFS
 - 4001
-- (optional) 5001
-- (optional) 8080
+- 5001
+- 8080
 
 ### OrbitDB
 - Same as IPFS
