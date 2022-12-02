@@ -41,9 +41,16 @@ The next possibility is that you or the Ubuntu template you're using has install
 If it returns an `Active` status, then you can delete any rules blocking the necessary ports through the following procedure.
 
 1. First list the active rules along with line numbers:
+
 `sudo ufw status numbered`
+
 2. You can delete any rules blocking a necessary port using the following command:
-`sudo ufw delete {line-#-of-rule}` where `{line-#-of-rule}` is replaced by the line number of the offending rule. For example, `sudo ufw delete 2` to delete the second rule.
+
+`sudo ufw delete {line-#-of-rule}` 
+
+where `{line-#-of-rule}` is replaced by the line number of the offending rule. 
+
+For example, `sudo ufw delete 2` to delete the second rule.
 
 Note that some templates for Ubuntu will have different services installed depending on the version number. After each of the steps above, you should go back to the external port checker (such as https://www.yougetsignal.com/tools/open-ports/) and see if your changes have any effect.
 
