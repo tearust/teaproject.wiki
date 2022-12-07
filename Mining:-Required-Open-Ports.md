@@ -29,7 +29,7 @@ The above checks on port 8000.
 If your ports are not open, then you can restart the necessary services for your node by restarting Docker:
 
 ```
-cd delegator-resources
+cd ~/delegator-resources
 docker-compose start
 ```
 
