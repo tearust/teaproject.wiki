@@ -26,9 +26,12 @@ If you need to check if a specific port is open, you can use the following comma
 
 The above checks on port 8000.
 
-If your ports are not open, then you can restart the necessary services for your node with the following command:
+If your ports are not open, then you can restart the necessary services for your node by restarting Docker:
 
-`docker-compose start`
+```
+cd delegator-resources
+docker-compose start
+```
 
 Note that all necessary services will be down if you reboot your server so you'll need to restart services after every reboot.
 
