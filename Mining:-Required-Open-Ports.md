@@ -1,3 +1,5 @@
+**Note**: most people will just need to [restart services](https://github.com/tearust/teaproject/wiki/Mining%3A-Required-Open-Ports#restart-services) to fix their issue.
+
 Your CML node will require the following ports to be open in order to be an active host on the TEA network: 
 
 - 4001 
@@ -25,6 +27,8 @@ If you need to check if a specific port is open, you can use the following comma
 `sudo netstat -plnt | grep 8000`
 
 The above checks on port 8000.
+
+### Restart Services
 
 If your ports are not open, then you can restart the necessary services for your node by restarting Docker:
 
