@@ -37,6 +37,8 @@ cd ~/delegator-resources
 docker-compose start
 ```
 
+In general, you'd use `docker-compose down` to stop your Docker container and `docker-compose up -d`  to start it
+
 Note that all necessary services will be down if you reboot your server so you'll need to restart services after every reboot.
 
 ### Check That Open Ports Are Reachable
